@@ -1,48 +1,241 @@
 {
- "edition": "2026-11-27",
- "generated": "2026-11-27T21:57:59.957Z",
+ "edition": "2026-11-28",
+ "generated": "2026-11-28T20:55:20.372Z",
  "names": {
+  "104": "Myanmar",
   "124": "Canada",
   "156": "China",
-  "180": "DR Congo",
-  "188": "Costa Rica",
+  "158": "Taiwan",
   "250": "France",
   "275": "Palestine",
-  "364": "Iran",
   "376": "Israel",
-  "380": "Italy",
-  "404": "Kenya",
-  "414": "Kuwait",
-  "428": "Latvia",
-  "484": "Mexico",
-  "624": "Guinea-Bissau",
+  "586": "Pakistan",
   "643": "Russia",
-  "800": "Uganda",
+  "706": "Somalia",
+  "724": "Spain",
+  "784": "United Arab Emirates",
   "804": "Ukraine",
   "826": "United Kingdom",
   "840": "United States",
-  "862": "Venezuela",
-  "048": "Bahrain",
-  "076": "Brazil"
+  "887": "Yemen",
+  "032": "Argentina",
+  "004": "Afghanistan"
  },
  "stories": [
   {
-   "id": "2026-11-27-01",
+   "id": "2026-11-28-01",
    "rank": 1,
+   "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+   "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+   "countries": [
+    "275",
+    "376"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas"
+    },
+    {
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/son-of-hamas-chief-and-his-family-survive-israeli-airstrike-group-says-13617394"
+    }
+   ],
+   "outlets": 10
+  },
+  {
+   "id": "2026-11-28-02",
+   "rank": 2,
+   "title": "Argentina's bid to stop Falklands oil drilling rejected",
+   "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+   "countries": [
+    "032",
+    "826",
+    "376"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss"
+    },
+    {
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/court-rejects-argentinas-bid-to-block-falklands-oil-drilling-project-13615287"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/argentina-united-kingdom-falkland-islands-oil-drilling-international-court/"
+    }
+   ],
+   "outlets": 7
+  },
+  {
+   "id": "2026-11-28-03",
+   "rank": 3,
+   "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+   "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+   "countries": [
+    "004",
+    "586"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/afghanistan-school-explosion-9.7440205?cmp=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/explosion-at-school-in-eastern-afghanistan-kunar-death-toll-injuries/article71755715.ece"
+    }
+   ],
+   "outlets": 6
+  },
+  {
+   "id": "2026-11-28-04",
+   "rank": 4,
+   "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+   "summary": "Prime Ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.",
+   "countries": [
+    "376"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/11/28/benjamin-netanyahu-offers-let-gadi-eisenkot-lead-first-unity-government/"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-11-28-05",
+   "rank": 5,
+   "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
+   "summary": "Voters across Taiwan have cast ballots for mayors, council members and other local leaders.",
+   "countries": [
+    "158",
+    "156"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/taiwan-awaits-local-election-results-as-china-watches"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/taiwan-holds-elections-choose-mayors-local-leaders-138489345"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/taiwan-votes-in-key-local-elections-as-china-looks-on/article71753506.ece"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-11-28-06",
+   "rank": 6,
+   "title": "At least 10 killed across Ukraine; Russia downs over 1,200 drones overnight",
+   "summary": "Russia said it shot down 1,246 Ukrainian drones overnight — one of the highest numbers reported since the start of the war.",
+   "countries": [
+    "804",
+    "643"
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-war-deaths-drones-near-record/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/9-reported-killed-ukraine-russia-downs-record-number-138495462"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/at-least-nine-reported-killed-across-ukraine-while-russia-downs-near-record-number-of-drones/article71755315.ece"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376148/ukraine-reports-least-9-killed-russia-shoots-down-over-1200-drones"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-11-28-07",
+   "rank": 7,
+   "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+   "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+   "countries": [
+    "104"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/from-school-to-wedding-house-myanmar-military-airstrikes-leave-over-35-civilians-dead/articleshow/136252078.cms"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376152/myanmar-air-strike-wedding-venue-kills-20-including-children-witnesses"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-11-28-08",
+   "rank": 8,
    "title": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
    "summary": "The law faced legal challenges from a range of groups, including female Muslim, Sikh and Catholic teachers, who argued it violated their fundamental rights.",
    "countries": [
-    "124",
-    "840"
+    "124"
    ],
    "sources": [
     {
      "name": "BBC",
      "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/27/canadas-top-court-largely-upholds-quebecs-religious-symbols-ban?traffic_source=rss"
     },
     {
      "name": "New York Times",
@@ -51,81 +244,72 @@
     {
      "name": "DW",
      "url": "https://www.dw.com/en/canada-supreme-court-largely-upholds-quebec-secularism-bill/a-80082571?maca=en-rss-en-world-4025-rdf"
-    }
-   ],
-   "outlets": 8
-  },
-  {
-   "id": "2026-11-27-02",
-   "rank": 2,
-   "title": "Two Italians Killed in Iranian Drone Attack on Kuwait, Officials Say",
-   "summary": "The deaths follow a series of strikes on Gulf Arab states that host U.S.",
-   "countries": [
-    "364",
-    "414",
-    "380",
-    "048",
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/26/world/middleeast/italians-killed-iran-drone-attack-kuwait.html"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/live-updates/iran-war-us-military-ai-weapons-oil/"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/italian-workers-killed-kuwait-iran-strike-9.7437089?cmp=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/drone-attack-kuwait-us-iran-war-death-november-27-2026/article71748337.ece"
-    }
-   ],
-   "outlets": 6
-  },
-  {
-   "id": "2026-11-27-03",
-   "rank": 3,
-   "title": "UN Gaza rapporteur Francesca Albanese denied entry into Costa Rica",
-   "summary": "Costa Rica has barred UN special rapporteur Francesca Albanese, citing unfounded ‘links to terrorist acts’.",
-   "countries": [
-    "188",
-    "275",
-    "376"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/un-gaza-rapporteur-francesca-albanese-denied-entry-into-costa-rica?traffic_source=rss"
     },
     {
      "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/rapporteur-albanese-limbo-airport-after-denied-entry-costa-138484778"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/costa-rica-bars-entry-to-un-rapporteur-over-links-to-terrorist-acts/article71749582.ece"
-    },
-    {
-     "name": "RFI",
-     "url": "https://www.rfi.fr/en/international/20261127-costa-rica-bars-entry-to-un-rapporteur-over-links-to-terrorist-acts"
+     "url": "https://abcnews.com/International/wireStory/canadas-supreme-court-largely-upholds-quebec-ban-religious-138482310"
     }
    ],
    "outlets": 4
   },
   {
-   "id": "2026-11-27-04",
-   "rank": 4,
+   "id": "2026-11-28-09",
+   "rank": 9,
+   "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+   "summary": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
+   "countries": [
+    "643",
+    "804"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/11/27/russian-drone-strikes-hit-ukraines-energy-rail-and-civilian-infrastructure-causing-deaths"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-11-28-10",
+   "rank": 10,
+   "title": "Charity honoring veteran who raised millions with walks to be disbanded",
+   "summary": "Capt. Tom Moore raised almost $49 million with daily walks in his yard during the early days of the coronavirus pandemic.",
+   "countries": [
+    "826"
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/tom-moore-charity-disbanded-coronavirus-fundraiser/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/uk-charity-honoring-wwii-veteran-raised-millions-pandemic-138495081"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/europe/article/3376142/uk-charity-honouring-wwii-veteran-be-disbanded-after-financial-controversy"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-11-28-11",
+   "rank": 11,
    "title": "Zelenskyy: Trump calling Putin a friend like calling Hitler a friend",
    "summary": "Volodymyr Zelenskyy described President Trump calling Vladimir Putin \"my friend\" as \"strange\" because the Russian leader is \"an aggressor and a killer.\"",
    "countries": [
-    "840",
     "643",
-    "804"
+    "804",
+    "840"
    ],
    "sources": [
     {
@@ -137,356 +321,176 @@
      "url": "https://abcnews.com/International/wireStory/zelenskyy-urges-us-pressure-putin-calling-trumps-friend-138478386"
     },
     {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/zelensky-trump-putin-hitler-ukraine-russia-war-b3092578.html"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/europe/article/3376046/zelensky-says-trump-calling-putin-my-friend-being-buddies-hitler-wwii"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-11-27-05",
-   "rank": 5,
-   "title": "Mexico files complaint with US over DEA tip line on alleged drug dealers",
-   "summary": "Tensions rise over DEA tip line, with Mexico emphasising respect for its sovereignty amidst growing bilateral discord.",
-   "countries": [
-    "484",
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/27/mexico-files-complaint-with-us-over-tip-line-on-alleged-drug-traffickers?traffic_source=rss"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/mexico-files-formal-complaint-us-dea-tip-line-138484649"
-    },
-    {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/11/27/mexico-condemns-dea-tip-line-asking-people-report-corrupt-officials-sinaloa/"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-11-27-06",
-   "rank": 6,
-   "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-   "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-   "countries": [
-    "643",
-    "804",
-    "840",
-    "156"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/11/27/trump-defends-putin-friendship-that-zelensky-calls-strange/"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/russia-ukraine-war-live-putin-drones-nuclear-weapons-casualties-b3091880.html"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-11-27-07",
-   "rank": 7,
-   "title": "Israel’s Eisenkot accuses Netanyahu’s party of stalling coalition talks",
-   "summary": "Yashar party chief says Likud wants to drag Israel into another election under the outgoing government.",
-   "countries": [
-    "376",
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/27/israels-eisenkot-accuses-netanyahus-party-of-stalling-coalition-talks?traffic_source=rss"
-    },
-    {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/israels-gadi-eisenkot-reaches-deal-with-left-wing-parties/article71747775.ece"
-    },
-    {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/11/26/he-races-unseat-netanyahu-eisenkot-reaches-deal-with-left-wing-party/"
+     "url": "https://www.thehindu.com/news/international/zelenskyy-urges-us-to-pressure-russia-and-questions-trump-referring-putin-as-friend/article71753434.ece"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-11-27-08",
-   "rank": 8,
-   "title": "EU leaders fail to bridge budget splits as talks stall",
-   "summary": "Aid for Ukraine was among the disputes as EU members hope to conclude talks by the end of the year.",
+   "id": "2026-11-28-12",
+   "rank": 12,
+   "title": "France holds nationwide protests against violence towards women",
+   "summary": "Demonstrations condemning violence against women drew thousands across France on Saturday, with feminist organisations, labour unions, students and Yellow Vest activists joining in.",
    "countries": [
-    "804",
     "250"
    ],
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cw4gnm3m9deno?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/ukraine-loan-limbo-after-eu-budget-talks-stall-138478913"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/bill-at-the-heart-of-gender-based-violence-protests"
     },
     {
      "name": "RFI",
-     "url": "https://www.rfi.fr/en/international/20261127-eu-leaders-fail-to-agree-over-budget-final-decision-postponed-till-december"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-11-27-09",
-   "rank": 9,
-   "title": "Guinea-Bissau's military leaders delay return to civilian rule until 2028",
-   "summary": "The announcement comes a year after a military coup with its leaders promising a return to civilian rule within 12 months.",
-   "countries": [
-    "624"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm879e5yxjq5o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/guinea-bissaus-military-junta-postpones-elections-2028-extending-138470757"
-    },
-    {
-     "name": "RFI",
-     "url": "https://www.rfi.fr/en/africa/20261127-guinea-bissau-military-junta-pushes-elections-to-2028-extending-rule-by-two-years"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-11-27-10",
-   "rank": 10,
-   "title": "Strobe Talbott, former Time magazine reporter and deputy secretary of state, has died",
-   "summary": "Strobe Talbott, a former Time magazine reporter who later served as deputy secretary of state under President Bill Clinton and then headed the Brookings Institution, died Thursday.",
-   "countries": [
-    "826",
-    "643"
-   ],
-   "sources": [
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/11/27/g-s1-155990/strobe-talbott-obit"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/strobe-talbott-former-time-magazine-reporter-and-deputy-secretary-of-state-has-died/article71748303.ece"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/strobe-talbott-death-cause-b3092805.html"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-11-27-11",
-   "rank": 11,
-   "title": "Thanksgiving storm on U.S. East Coast knocks out power, disrupts flights",
-   "summary": "A powerful storm disrupted the Thanksgiving holiday along much of the U.S.",
-   "countries": [
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/u-s-thanksgiving-storm-power-flight-delays-9.7438358?cmp=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/major-storm-batters-us-on-thanksgiving-holiday-400-flights-cancelled/article71749233.ece"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/11/26/thanksgiving-storms-flood-us-coasts-and-disrupt-holiday-travel"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-11-27-12",
-   "rank": 12,
-   "title": "Hamas chief’s last surviving son escapes Israeli strike in Gaza",
-   "summary": "Hamas leader Khalil al-Hayya's last surviving son Izzeldeen survived an Israeli assassination attempt on Friday.",
-   "countries": [
-    "275",
-    "376"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/aje-onl-nf_-hamas-chiefs-son-escapes-israeli-strike-gaza-271126?traffic_source=rss"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/middle-east/hamas-israel-military-strike-khalil-al-hayya-b3093052.html"
+     "url": "https://www.rfi.fr/en/france/20261128-france-protests-violence-against-women-and-cost-of-living"
     }
    ],
    "outlets": 2
   },
   {
-   "id": "2026-11-27-13",
+   "id": "2026-11-28-13",
    "rank": 13,
-   "title": "Kyiv offers Black Sea ceasefire to protect grain exports",
-   "summary": "The proposal comes as President Zelenskyy criticises Trump’s ‘friendship’ with Putin.",
+   "title": "Brentford thrash Manchester United 4-0 as Pochettino has horror home debut",
+   "summary": "Mauricio Pochettino endures a nightmare Old Trafford debut as Brentford leave United in Premier League relegation zone.",
+   "countries": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-11-29/manchester-united-lose-to-brentford-epl/107439410"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-11-28-14",
+   "rank": 14,
+   "title": "Will Spain vote in the right wing for the first time in 50 years?",
+   "summary": "Snap elections held in one of the last bastions of left-wing politics in Europe.",
    "countries": [
-    "804",
-    "643",
+    "724"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-11-28-15",
+   "rank": 15,
+   "title": "Federal regulators shut down United Fidelity Bank in largest failure since 2024",
+   "summary": "First Citizens, a North Carolina-based wholly owned subsidiary of First Citizens BancShares, agreed to acquire all loans alongside most deposits and assets",
+   "countries": [
     "840"
    ],
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy?traffic_source=rss"
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/united-fidelity-closed-first-citizens-bank-b3093302.html"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261127-ukraine-submits-black-sea-ceasefire-offer-awaits-russian-response"
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376157/united-fidelity-bank-seized-biggest-us-bank-failure-2024"
     }
    ],
    "outlets": 2
   },
   {
-   "id": "2026-11-27-14",
-   "rank": 14,
-   "title": "Venezuela to scrap law that bars opposition from public office",
-   "summary": "The legislation has been criticised for enabling political persecution since it was introduced two years ago.",
-   "countries": [
-    "862"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c58j4pw9xjrlo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/27/venezuela-to-repeal-law-that-bans-opposition-figures-from-office?traffic_source=rss"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-11-27-15",
-   "rank": 15,
-   "title": "Uganda to withdraw troops from DR Congo town amid diplomatic row",
-   "summary": "The Ugandan army is helping the Congolese military fight an Islamist militant group in the east of the country.",
-   "countries": [
-    "800",
-    "180"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cq4gnj2ldkyzo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/africa/20261127-uganda-withdraw-troops-dr-congo-town-after-army-chief-threat-row"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-11-27-16",
+   "id": "2026-11-28-16",
    "rank": 16,
-   "title": "NATO jets scrambled after drone enters Latvian airspace",
-   "summary": "This year, two drones were shot down over Latvia by NATO fighter jets, which protect the skies of Baltic states",
+   "title": "Armed men hijack UAE-owned cargo ship off Somali coast heightening tensions",
+   "summary": "The ship was carrying containers of undisclosed cargo.",
    "countries": [
-    "428"
-   ],
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/nato-jets-scrambled-after-drone-enters-latvian-airspace/article71752112.ece"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/11/27/nato-jets-scrambled-after-drone-briefly-enters-latvian-airspace"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-11-27-17",
-   "rank": 17,
-   "title": "Lula’s choice of Bradesco banker as Brazil’s finance minister lifts markets",
-   "summary": "Brazilian markets have rallied after President Luiz In cio Lula da Silva confirmed that veteran banker Luiz Carlos Trabuco would lead his finance ministry in 2027, a move seen as a commitment to fiscal…",
-   "countries": [
-    "076"
+    "784",
+    "706",
+    "887"
    ],
    "sources": [
     {
      "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/lulas-choice-bradesco-banker-brazils-finance-minister-lifts-138482032"
+     "url": "https://abcnews.com/International/wireStory/armed-men-hijack-uae-owned-cargo-ship-off-138500176"
     },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/brazils-lula-appoints-private-banker-as-finance-minister/article71749184.ece"
+     "url": "https://www.thehindu.com/news/international/somali-pirates-hijack-uae-ship-from-yemen-say-security-officials/article71755549.ece"
     }
    ],
    "outlets": 2
   },
   {
-   "id": "2026-11-27-18",
-   "rank": 18,
-   "title": "Kenyan doomsday cult leader convicted over further 123 deaths",
-   "summary": "Paul Mackenzie is found guilty of killing his followers, weeks after being jailed for the mass murder of children.",
+   "id": "2026-11-28-17",
+   "rank": 17,
+   "title": "Taipei's Kuomintang mayor Chiang Wan-an re-elected in tight election race",
+   "summary": "Taipei Mayor Chiang Wan-an was re-elected on Saturday after a nail-biting race against China critic Puma Shen in local elections held across the island democracy.",
    "countries": [
-    "404"
+    "158",
+    "156"
    ],
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&amp;at_campaign=rss"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/taipei-s-kuomintang-mayor-re-elected-in-tight-election-race"
     },
     {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/africa/paul-mackenzie-kenya-cult-leader-b3092866.html"
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/taipei-mayor-re-elected-in-tight-race/article71755528.ece"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-11-28-18",
+   "rank": 18,
+   "title": "New film explores Princess Kate's cancer recovery journey",
+   "summary": "Catherine, Princess of Wales, is opening up about her experience living with and recovering from cancer in a new documentary.",
+   "countries": [
+    "826"
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/video/new-film-explores-princess-kates-cancer-recovery-journey/"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/entertainment/tv/2026/11/28/princess-kates-new-film-talks-about-cancer-mortality-heres-what-know/"
     }
    ],
    "outlets": 2
   }
  ],
  "video": {
-  "edition": "2026-11-27",
-  "file": "videos/2026-11-27.mp4",
-  "title": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
-  "storyId": "2026-11-27-01",
+  "edition": "2026-11-28",
+  "file": "videos/2026-11-28.mp4",
+  "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+  "storyId": "2026-11-28-01",
   "tokens": [
-   "canada",
-   "top",
-   "court",
-   "largely",
-   "uphold",
-   "quebec",
-   "ban",
-   "religiou",
-   "symbol",
-   "public",
-   "servant"
+   "staff",
+   "killed",
+   "israeli",
+   "strike",
+   "gaza",
+   "medical",
+   "clinic",
+   "msf"
   ]
  },
  "videos": [
+  {
+   "edition": "2026-11-28",
+   "file": "videos/2026-11-28.mp4",
+   "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says"
+  },
   {
    "edition": "2026-11-27",
    "file": "videos/2026-11-27.mp4",
@@ -516,11 +520,6 @@
    "edition": "2026-11-18",
    "file": "videos/2026-11-18.mp4",
    "title": "Trump shakes hands with Putin and Xi ahead of historic talks in China"
-  },
-  {
-   "edition": "2026-11-17",
-   "file": "videos/2026-11-17.mp4",
-   "title": "Putin's Crimean Bridge partly collapses as Zelensky hails 'unprecedented' attack by Ukraine"
   }
  ]
 }
