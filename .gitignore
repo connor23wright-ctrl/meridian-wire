@@ -1,3 +1,5 @@
 node_modules/
 work/
 site/videos/*.mp4
+site/data/fires.json
+site/data/satellites.json

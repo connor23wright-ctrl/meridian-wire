@@ -25,10 +25,11 @@ async function call(path, init = {}) {
 const places = pick.countries.map((id) => ed.names[id]).filter(Boolean);
 const tags = [...cfg.hashtags, ...places.slice(0, 2).map((p) => p.replace(/[^\p{L}\p{N}]/gu, ''))];
 const hash = tags.map((t) => '#' + t).join(' ');
-const source = 'Source: ' + pick.sources.join(', ');
+const vid = JSON.parse(fs.readFileSync('work/video.json', 'utf8'));
+const source = 'Source: ' + pick.sources.join(', ') + (vid.sat ? `\nSatellite: Copernicus Sentinel-2, ${vid.sat.date} (area view, not of the event)` : '');
 const long = `${pick.caption}\n\n${source}\nEvery story on the globe: ${siteUrl}\n\n${hash}`;
 let short = `${pick.caption}\n\n${source}\n${siteUrl}`;
-if (short.length > 280) short = `${pick.headline}\n\n${source}\n${siteUrl}`.slice(0, 280);
+if (short.length > 280) short = `${pick.headline}\n\nSource: ${pick.sources.join(', ')}\n${siteUrl}`.slice(0, 280);
 
 const SETTINGS = {
   x: () => ({ content: short, settings: { __type: 'x', who_can_reply_post: 'everyone' } }),

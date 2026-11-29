@@ -81,6 +81,20 @@ button,input{font:inherit;color:inherit}
 .src a{color:var(--fg);text-decoration:underline;text-decoration-color:var(--accent-dim);text-underline-offset:3px}
 .src a:hover{color:var(--accent)}
 
+.layers{position:absolute;top:8px;right:var(--gr);display:flex;flex-direction:column;align-items:flex-end;gap:6px;max-width:calc(100% - 32px);z-index:2}
+.layer-btns{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.lyr{display:inline-flex;align-items:center;gap:7px;background:color-mix(in srgb,var(--bg) 80%,transparent);border:1px solid var(--line);border-radius:3px;padding:6px 9px;cursor:pointer;font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lyr::before{content:"";width:8px;height:8px;border-radius:50%;border:1px solid currentColor}
+.lyr[aria-pressed="true"]{color:var(--fg);border-color:var(--muted)}
+.lyr[aria-pressed="true"]::before{background:var(--lamp);border-color:var(--lamp);box-shadow:0 0 6px var(--lamp)}
+.lyr:hover{color:var(--fg)}
+.layer-key{margin:0;max-width:300px;text-align:right;font:400 11px/1.45 var(--mono);color:var(--muted);background:color-mix(in srgb,var(--bg) 70%,transparent);padding:4px 6px}
+.layer-key span{white-space:nowrap}
+.layer-key i{display:inline-block;width:7px;height:7px;border-radius:50%;margin:0 4px 0 8px;vertical-align:0}
+.sat-mark{position:relative;transform:translate(-50%,-50%);pointer-events:auto;cursor:default}
+.sat-mark i{display:block;width:7px;height:7px;border-radius:50%;background:var(--c);box-shadow:0 0 0 2px color-mix(in srgb,var(--c) 30%,transparent),0 0 10px var(--c)}
+.sat-mark span{position:absolute;left:11px;top:-3px;white-space:nowrap;font:500 10px/1 var(--mono);letter-spacing:.05em;color:var(--c);text-shadow:0 0 3px var(--bg),0 0 3px var(--bg);opacity:.85}
+@media (max-width:860px){.layers{position:absolute;top:30px}.sat-mark span{display:none}.layer-key .fleets{display:none}}
 .tip{font:500 12px/1.3 var(--mono);background:var(--bg);border:1px solid var(--line);padding:5px 8px;color:var(--fg)}
 .tip b{color:var(--accent);font-weight:500}
 
@@ -108,6 +122,7 @@ dialog video{display:block;width:100%;max-height:62dvh;background:#000;border-ra
 .days button{background:var(--raise);border:1px solid var(--line);border-radius:2px;padding:5px 8px;cursor:pointer;font:500 11px/1.4 var(--mono)}
 .days button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
 .vt{margin:10px 0 0;font:500 14px/1.35 var(--body)}
+.vc{margin:4px 0 0;font:400 11px/1.4 var(--mono);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -126,6 +141,13 @@ dialog video{display:block;width:100%;max-height:62dvh;background:#000;border-ra
     <section class="stage" aria-label="Globe">
       <div id="globe"></div>
       <p class="hint" id="hint">Drag to turn · tap a country</p>
+      <div class="layers" id="layers" hidden>
+        <div class="layer-btns">
+          <button class="lyr" id="lyr-sats" type="button" aria-pressed="false" style="--lamp:#9fd8ff" hidden>Satellites</button>
+          <button class="lyr" id="lyr-fires" type="button" aria-pressed="false" style="--lamp:#ff5a36" hidden>Fires 24 h</button>
+        </div>
+        <p class="layer-key" id="layer-key" hidden></p>
+      </div>
       <button class="lead" id="lead" type="button" hidden>
         <span class="tag">Top story today</span>
         <h2 id="lead-title"></h2>
@@ -140,10 +162,12 @@ dialog video{display:block;width:100%;max-height:62dvh;background:#000;border-ra
   <div class="dlg-head"><h2 id="dlg-title">Daily video</h2><button class="x" id="dlg-x" type="button">Close</button></div>
   <video id="vid" controls playsinline preload="metadata"></video>
   <p class="vt" id="vid-title"></p>
+  <p class="vc" id="vid-credit"></p>
   <div class="days" id="days"></div>
 </dialog>
 <script src="vendor/topojson-client.min.js"></script>
 <script src="vendor/globe.gl.min.js"></script>
+<script src="vendor/satellite.min.js"></script>
 <script>
 (function () {
   const $ = (id) => document.getElementById(id);
@@ -221,6 +245,105 @@ dialog video{display:block;width:100%;max-height:62dvh;background:#000;border-ra
     const size = () => world.width(box.clientWidth).height(box.clientHeight);
     size(); new ResizeObserver(size).observe(box);
     paint();
+    setupLayers();
+  }
+
+  /* ---------- live layers: imaging satellites and fires ---------- */
+  const layer = { sats: pref('sats', true), fires: pref('fires', false) };
+  let fires = null, fleets = {}, sats = [], satTick = null, trailAt = 0;
+  function pref(k, d) { try { const v = localStorage.getItem('mw-layer-' + k); return v == null ? d : v === '1'; } catch (e) { return d; } }
+  function keep(k, v) { try { localStorage.setItem('mw-layer-' + k, v ? '1' : '0'); } catch (e) {} }
+  const ago = (iso) => { const h = Math.round((Date.now() - Date.parse(iso)) / 36e5); return h < 1 ? 'under an hour ago' : h === 1 ? '1 hour ago' : h + ' hours ago'; };
+
+  function setupLayers() {
+    ['sats', 'fires'].forEach((k) => {
+      const b = $('lyr-' + k);
+      b.setAttribute('aria-pressed', String(layer[k]));
+      b.addEventListener('click', () => { layer[k] = !layer[k]; b.setAttribute('aria-pressed', String(layer[k])); keep(k, layer[k]); drawFires(); runSats(); legend(); });
+    });
+    fetch('data/fires.json', { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).then((d) => {
+      if (!d || !Array.isArray(d.cells) || !d.cells.length) return;
+      fires = d; $('lyr-fires').hidden = false; $('layers').hidden = false; drawFires(); legend();
+    }).catch(() => {});
+    fetch('data/satellites.json', { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).then((d) => {
+      if (!d || typeof satellite === 'undefined') return;
+      d.fleets.forEach((f) => { fleets[f.id] = f; });
+      sats = d.sats.map((s) => {
+        let rec = null; try { rec = satellite.twoline2satrec(s.l1, s.l2); } catch (e) {}
+        const f = fleets[s.fleet];
+        if (!rec || rec.error || !f) return null;
+        const node = el('div', 'sat-mark'); node.style.setProperty('--c', f.color);
+        node.title = s.name + ' · ' + f.name + ' · ' + f.kind + ' · ' + f.operator;
+        node.append(el('i'), el('span', null, s.name.replace(/^SENTINEL-/, 'S').replace(/^LANDSAT /, 'L').replace(/^WORLDVIEW-/, 'WV').replace(/^LEGION /, 'LGN ').replace(/\s*\(.*\)$/, '')));
+        return { name: s.name, rec, f, node, lat: 0, lng: 0, alt: 0.1 };
+      }).filter(Boolean);
+      if (!sats.length) return;
+      $('lyr-sats').hidden = false; $('layers').hidden = false; runSats(); legend();
+    }).catch(() => {});
+  }
+
+  function drawFires() {
+    if (!world) return;
+    if (!layer.fires || !fires) { world.particlesData([]); return; }
+    const strong = { color: '#ff5a36', size: 3.2, pts: [] }, weak = { color: '#ffc04d', size: 2.2, pts: [] };
+    fires.cells.forEach((c) => (c[3] >= 40 || c[2] >= 6 ? strong : weak).pts.push(c));
+    world.particlesData([weak, strong]).particlesList((set) => set.pts)
+      .particleLat((c) => c[0]).particleLng((c) => c[1]).particleAltitude(0.006)
+      .particlesSize((set) => set.size).particlesSizeAttenuation(false).particlesColor((set) => set.color);
+  }
+
+  function where(rec, date) {
+    const pv = satellite.propagate(rec, date);
+    if (!pv || !pv.position) return null;
+    const g = satellite.eciToGeodetic(pv.position, satellite.gstime(date));
+    return { lat: satellite.degreesLat(g.latitude), lng: satellite.degreesLong(g.longitude), alt: g.height / 6371 };
+  }
+  function runSats() {
+    if (!world) return;
+    clearInterval(satTick); satTick = null;
+    if (!layer.sats || !sats.length) { world.htmlElementsData([]); world.pathsData([]); return; }
+    const step = still ? 5000 : 1000;
+    const update = () => {
+      const now = new Date();
+      const shown = sats.filter((s) => { const p = where(s.rec, now); if (!p) return false; Object.assign(s, p); return true; });
+      world.htmlElementsData(shown);
+      if (Date.now() - trailAt > 30000) { trailAt = Date.now(); world.pathsData(trails(shown, now)); }
+    };
+    world.htmlLat('lat').htmlLng('lng').htmlAltitude('alt').htmlElement((s) => s.node).htmlTransitionDuration(still ? 0 : step)
+      .pathPoints('pts').pathPointLat((p) => p[0]).pathPointLng((p) => p[1]).pathPointAlt((p) => p[2])
+      .pathColor((t) => ['rgba(0,0,0,0)', t.color]).pathStroke(1.2).pathTransitionDuration(0);
+    trailAt = 0; update(); satTick = setInterval(update, step);
+  }
+  // The last 12 minutes of each satellite's path, split where it crosses the date line.
+  function trails(list, now) {
+    const out = [];
+    list.forEach((s) => {
+      let seg = [];
+      for (let m = -12; m <= 0; m += 0.5) {
+        const p = where(s.rec, new Date(now.getTime() + m * 60000)); if (!p) continue;
+        if (seg.length && Math.abs(p.lng - seg[seg.length - 1][1]) > 180) { if (seg.length > 1) out.push({ pts: seg, color: s.f.color }); seg = []; }
+        seg.push([p.lat, p.lng, p.alt]);
+      }
+      if (seg.length > 1) out.push({ pts: seg, color: s.f.color });
+    });
+    return out;
+  }
+
+  function legend() {
+    const key = $('layer-key'); key.textContent = '';
+    if (layer.sats && sats.length) {
+      const ids = [...new Set(sats.map((s) => s.f.id))];
+      const list = el('span', 'fleets');
+      list.append('Imaging satellites, live:');
+      ids.forEach((id) => { const f = fleets[id], sp = el('span'), dot = el('i'); dot.style.background = f.color; sp.append(dot, f.name); list.append(' ', sp); });
+      list.append(el('br'));
+      key.append(list, 'Satellite orbits: CelesTrak');
+    }
+    if (layer.fires && fires) {
+      if (key.childNodes.length) key.append(el('br'));
+      key.append('Fires: ' + fires.detections.toLocaleString('en-US') + ' detections, last 24 h, newest ' + (fires.latest ? ago(fires.latest) : 'today') + '. NASA FIRMS');
+    }
+    key.hidden = !key.childNodes.length;
   }
 
   /* ---------- selection ---------- */
@@ -339,7 +462,7 @@ dialog video{display:block;width:100%;max-height:62dvh;background:#000;border-ra
     if (!list.length) return;
     const dlg = $('dlg'), vid = $('vid'), days = $('days');
     const play = (v) => {
-      vid.src = v.file; $('vid-title').textContent = v.title || '';
+      vid.src = v.file; $('vid-title').textContent = v.title || ''; $('vid-credit').textContent = v.credit || '';
       [...days.children].forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.f === v.file)));
     };
     list.forEach((v) => { const b = el('button', null, fmtDate(v.edition).slice(5, 11)); b.type = 'button'; b.dataset.f = v.file; b.addEventListener('click', () => play(v)); days.append(b); });

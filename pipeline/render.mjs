@@ -52,6 +52,16 @@ const data = {
   dateLabel: date.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric', timeZone: 'UTC' }).toUpperCase()
 };
 
+// Satellite view, if step 2b found one.
+try {
+  const sat = JSON.parse(fs.readFileSync('work/sat.json', 'utf8'));
+  data.sat = {
+    ...sat, src: 'data:image/png;base64,' + fs.readFileSync(sat.file).toString('base64'),
+    dateLabel: new Date(sat.date + 'T12:00:00Z').toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric', timeZone: 'UTC' }).toUpperCase()
+  };
+  console.log(`Satellite view of ${sat.place} from ${sat.date} included.`);
+} catch { console.log('No satellite view today.'); }
+
 const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
 page.on('pageerror', (e) => { console.error('Page error:', e.message); process.exit(1); });
@@ -71,5 +81,5 @@ for (let i = 0; i < total; i++) {
   if (i % 150 === 0) console.log(`frame ${i}/${total}`);
 }
 ff.stdin.end(); await done; await browser.close();
-fs.writeFileSync('work/video.json', JSON.stringify({ file: out, duration, voiced: !!voice }));
+fs.writeFileSync('work/video.json', JSON.stringify({ file: out, duration, voiced: !!voice, sat: data.sat ? { place: data.sat.place, date: data.sat.date, credit: data.sat.credit } : null }));
 console.log(`Wrote ${out} (${duration.toFixed(1)}s, ${voice ? 'with narration' : 'SILENT: voice step produced no audio'})`);

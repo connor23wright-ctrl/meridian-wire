@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "17 13 * * *"   # every day at 13:17 UTC (about 5:17 am Pacific)
   workflow_dispatch:         # adds a "Run workflow" button on the Actions page
+    inputs:
+      test:
+        description: "Test run: make the video but don't publish or post it"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -11,7 +16,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: daily-edition
+  group: pages
   cancel-in-progress: false
 
 jobs:
@@ -33,12 +38,22 @@ jobs:
           npx playwright install --with-deps chromium
           sudo apt-get install -y ffmpeg
           pipx install edge-tts
+      - name: Get place names for the satellite view
+        continue-on-error: true
+        run: |
+          mkdir -p work
+          curl -fsSL -o work/cities.zip https://download.geonames.org/export/dump/cities15000.zip
+          unzip -o -q work/cities.zip -d work
+          curl -fsSL -o work/countryInfo.txt https://download.geonames.org/export/dump/countryInfo.txt
       - name: 1. Gather and rank the news
         run: node pipeline/news.mjs
       - name: 2. Write summaries and the video script
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: node pipeline/write.mjs
+      - name: 2b. Find a satellite view of the place
+        continue-on-error: true
+        run: node pipeline/satellite.mjs
       - name: 3. Record the narration
         run: |
           # First choice: an online voice. If it does not answer, use the voice model that runs right here.
@@ -58,25 +73,39 @@ jobs:
         run: node pipeline/render.mjs
       - name: 5. Update the site data
         run: node pipeline/finish.mjs
+      - name: Show sample frames (test runs only)
+        if: ${{ inputs.test }}
+        run: |
+          f=$(ls site/videos/*.mp4 | head -1)
+          for t in 3.5 7; do ffmpeg -v error -ss $t -i "$f" -frames:v 1 -vf scale=360:-1 -q:v 5 "work/frame-$t.jpg"; echo "FRAME $t"; base64 -w0 "work/frame-$t.jpg"; echo; done
       - uses: actions/upload-artifact@v4
         with:
           name: video
           path: site/videos/*.mp4
           retention-days: 14
       - name: Save the edition to the repository
+        if: ${{ !inputs.test }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site/data/latest.json
           git commit -m "Edition $(date -u +%F)" || echo "No change"
           git push
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - name: Refresh the map layers (satellites and fires)
+        if: ${{ !inputs.test }}
+        continue-on-error: true
+        run: node pipeline/layers.mjs
+      - if: ${{ !inputs.test }}
+        uses: actions/configure-pages@v5
+      - if: ${{ !inputs.test }}
+        uses: actions/upload-pages-artifact@v3
         with:
           path: site
-      - id: deploy
+      - if: ${{ !inputs.test }}
+        id: deploy
         uses: actions/deploy-pages@v4
       - name: 6. Send the video to the social accounts
+        if: ${{ !inputs.test }}
         env:
           POSTIZ_API_KEY: ${{ secrets.POSTIZ_API_KEY }}
         run: node pipeline/post.mjs

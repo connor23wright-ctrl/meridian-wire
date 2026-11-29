@@ -30,6 +30,12 @@ h1{font:800 88px/.98 var(--display);letter-spacing:.01em;text-transform:uppercas
 .cue{min-height:132px;font:500 40px/1.3 var(--body);text-wrap:balance}
 .src{font:400 24px/1 var(--mono);letter-spacing:.06em;color:var(--muted);border:2px solid #3a424e;padding:11px 16px;border-radius:999px}
 .src b{color:var(--fg);font-weight:500}
+.sat{position:absolute;top:226px;left:64px;right:156px;display:flex;flex-direction:column;align-items:flex-start;gap:8px;opacity:0}
+.sat>div{background:rgba(11,13,16,.78);padding:8px 14px}
+.sat-k{font:500 22px/1 var(--mono);letter-spacing:.14em;color:var(--accent)}
+.sat-p{font:800 52px/1 var(--display);letter-spacing:.04em;text-transform:uppercase}
+.sat-d{font:400 21px/1.35 var(--mono);letter-spacing:.04em;color:var(--fg)}
+.sat-d span{color:var(--muted)}
 .end{position:absolute;inset:0;background:var(--bg);display:flex;flex-direction:column;justify-content:center;gap:28px;padding:0 156px 200px 64px;opacity:0}
 .end .brand{font-size:120px;line-height:.95}
 .end p{font:500 40px/1.3 var(--body);max-width:18ch}
@@ -39,6 +45,7 @@ h1{font:800 88px/.98 var(--display);letter-spacing:.01em;text-transform:uppercas
 <body>
 <canvas id="map" width="1080" height="1920"></canvas>
 <div class="top"><div class="brand" id="brand"></div><div class="meta"><span id="date"></span><b id="coord"></b></div></div>
+<div class="sat" id="sat"><div class="sat-k" id="sat-k"></div><div class="sat-p" id="sat-p"></div><div class="sat-d"><b id="sat-d"></b><br><span id="sat-c"></span></div></div>
 <div class="block">
   <div class="tag" id="tag"></div>
   <h1 id="head"></h1>
@@ -54,12 +61,16 @@ h1{font:800 88px/.98 var(--display);letter-spacing:.01em;text-transform:uppercas
 <script src="vendor/topojson-client.min.js"></script>
 <script>
 const W = 1080, H = 1920, CX = 540, CY = 760;
+const SAT_IN = 4.8, SAT_W = 1080, SAT_H = 1240, PIN_Y = 560;
 const $ = (id) => document.getElementById(id);
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 const ease = (x) => { x = clamp(x, 0, 1); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
 const ramp = (t, a, b) => clamp((t - a) / (b - a), 0, 1);
 let S = null;
 
+function fmtCoord(c) {
+  return Math.abs(c[1]).toFixed(2) + '\u00b0' + (c[1] >= 0 ? 'N' : 'S') + ' ' + Math.abs(c[0]).toFixed(2) + '\u00b0' + (c[0] >= 0 ? 'E' : 'W');
+}
 function brandHtml(el, name) {
   const [a, ...rest] = name.split(' ');
   el.textContent = a; if (rest.length) { const s = document.createElement('span'); s.textContent = rest.join(' '); el.append(s); }
@@ -87,10 +98,21 @@ window.setup = async function (d) {
     near.forEach((c) => { extent = Math.max(extent, d3.geoDistance(centre, c) + 0.08); });
   }
   const zoom = clamp(330 / Math.sin(clamp(extent, 0.08, 1.2)), 430, 1500);
-  S = { d, hot, land, centre, zoom, grat: d3.geoGraticule10(), ctx: $('map').getContext('2d') };
+  S = { d, hot, land, centre, zoom, grat: d3.geoGraticule10(), ctx: $('map').getContext('2d'), sat: null };
+  // Satellite view of the place, shown after the globe has zoomed in (only if there is time for it).
+  if (d.sat && d.duration - 2.3 - SAT_IN > 3) {
+    const img = new Image(); img.src = d.sat.src; await img.decode();
+    S.sat = { ...d.sat, img };
+    $('sat-k').textContent = 'SATELLITE VIEW \u00b7 ' + d.sat.platform.toUpperCase();
+    $('sat-p').textContent = d.sat.place + ', ' + d.sat.country;
+    $('sat-d').textContent = d.sat.dateLabel + ' \u00b7 AREA VIEW, NOT AN IMAGE OF THE EVENT';
+    $('sat-c').textContent = d.sat.credit;
+  }
 
   brandHtml($('brand'), d.brand); brandHtml($('brand2'), d.brand);
   $('date').textContent = d.dateLabel;
+  S.coordGlobe = fmtCoord(centre);
+  S.coordSat = d.sat ? fmtCoord([d.sat.lon, d.sat.lat]) : S.coordGlobe;
   $('coord').textContent = Math.abs(centre[1]).toFixed(1) + '°' + (centre[1] >= 0 ? 'N' : 'S') + ' ' + Math.abs(centre[0]).toFixed(1) + '°' + (centre[0] >= 0 ? 'E' : 'W');
   $('tag').textContent = d.label;
   $('head').textContent = d.headline;
@@ -133,8 +155,25 @@ window.seek = function (t) {
   ctx.shadowColor = 'rgba(255,138,31,' + (0.55 * lit) + ')'; ctx.shadowBlur = 30 + 26 * pulse; ctx.fill(); ctx.shadowBlur = 0;
   ctx.strokeStyle = 'rgba(255,214,170,' + (0.35 + 0.65 * lit) + ')'; ctx.lineWidth = 1.2 + 1.8 * lit; ctx.stroke();
 
+  const sv = S.sat ? ramp(t, SAT_IN, SAT_IN + 0.8) : 0;                           // satellite view
+  if (sv > 0) {
+    const k = 1 + 0.09 * ramp(t, SAT_IN, d.duration), cx = SAT_W / 2;
+    ctx.globalAlpha = sv;
+    ctx.fillStyle = '#0b0d10'; ctx.fillRect(0, 0, W, SAT_H);
+    ctx.drawImage(S.sat.img, cx - cx * k, PIN_Y - PIN_Y * k, SAT_W * k, SAT_H * k);
+    const rr = 54 + 6 * Math.sin(t * 3);                                          // marker on the place
+    ctx.strokeStyle = '#ff8a1f'; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.arc(cx, PIN_Y, rr, 0, 7); ctx.stroke();
+    ctx.beginPath();
+    [[-1, 0], [1, 0], [0, -1], [0, 1]].forEach(([x, y]) => { ctx.moveTo(cx + x * (rr + 8), PIN_Y + y * (rr + 8)); ctx.lineTo(cx + x * (rr + 30), PIN_Y + y * (rr + 30)); });
+    ctx.stroke();
+    ctx.globalAlpha = 1;
+  }
+  $('sat').style.opacity = sv;
+  $('coord').textContent = sv > 0.5 ? S.coordSat : S.coordGlobe;
+
   g = ctx.createLinearGradient(0, 880, 0, 1240);                                  // fade into the text area
-  g.addColorStop(0, 'rgba(11,13,16,0)'); g.addColorStop(1, 'rgba(11,13,16,.96)');
+  g.addColorStop(0, 'rgba(11,13,16,0)'); g.addColorStop(1, 'rgba(11,13,16,1)');
   ctx.fillStyle = g; ctx.fillRect(0, 880, W, H - 880);
   g = ctx.createLinearGradient(0, 0, 0, 300); g.addColorStop(0, 'rgba(11,13,16,.9)'); g.addColorStop(1, 'rgba(11,13,16,0)');
   ctx.fillStyle = g; ctx.fillRect(0, 0, W, 300);

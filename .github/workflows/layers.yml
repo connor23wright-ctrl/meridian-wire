@@ -1,0 +1,41 @@
+name: Map layers
+
+# Refreshes the fire detections and satellite orbits on the site's globe every
+# three hours, between daily editions. It publishes the site as it already is,
+# with only those two files updated. It never changes the stories or videos.
+on:
+  schedule:
+    - cron: "47 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  layers:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Refresh the map layers
+        run: node pipeline/layers.mjs
+      - name: Copy the current videos from the live site
+        run: node pipeline/carry.mjs
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
