@@ -7,7 +7,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - run: sudo apt-get install -y ffmpeg >/dev/null
+      - run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg >/dev/null
       - run: |
           mkdir -p work
           curl -fsSL -o work/cities.zip https://download.geonames.org/export/dump/cities15000.zip && unzip -o -q work/cities.zip -d work
