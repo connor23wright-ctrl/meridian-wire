@@ -1,0 +1,22 @@
+name: Satellite view test
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: sudo apt-get install -y ffmpeg >/dev/null
+      - run: |
+          mkdir -p work
+          curl -fsSL -o work/cities.zip https://download.geonames.org/export/dump/cities15000.zip && unzip -o -q work/cities.zip -d work
+          curl -fsSL -o work/countryInfo.txt https://download.geonames.org/export/dump/countryInfo.txt
+      - run: |
+          for place in "Khan Younis|275|376|Strike on Nasser hospital in Khan Younis kills six" "Kyiv|804|643|Russian drones strike power plant in Kyiv overnight" "Port Sudan|729|0|Drone attack hits fuel depot in Port Sudan"; do
+            IFS='|' read -r name c1 c2 title <<< "$place"
+            printf '{"edition":"2026-11-29","names":{"%s":"X"},"stories":[{"snippets":[{"outlet":"BBC","title":"%s","text":"Officials in %s said."}],"countries":["%s","%s"],"sources":[]}]}' "$c1" "$title" "$name" "$c1" "$c2" > work/stories.json
+            printf '{"edition":"2026-11-29","names":{"%s":"Test"},"stories":[{"id":"s1"}],"pick":{"storyId":"s1"}}' "$c1" > work/edition.json
+            node pipeline/satellite.mjs
+            if [ -f work/sat.json ]; then cat work/sat.json; ffmpeg -v error -y -i work/sat.png -vf scale=270:-1 -q:v 4 work/s.jpg; echo "IMG $name"; base64 -w0 work/s.jpg; echo; fi
+          done
