@@ -160,7 +160,9 @@ window.seek = function (t) {
     const k = 1 + 0.09 * ramp(t, SAT_IN, d.duration), cx = SAT_W / 2;
     ctx.globalAlpha = sv;
     ctx.fillStyle = '#0b0d10'; ctx.fillRect(0, 0, W, SAT_H);
+    ctx.filter = 'brightness(' + (S.sat.gain || 1) + ') contrast(1.06) saturate(1.1)';
     ctx.drawImage(S.sat.img, cx - cx * k, PIN_Y - PIN_Y * k, SAT_W * k, SAT_H * k);
+    ctx.filter = 'none';
     const rr = 54 + 6 * Math.sin(t * 3);                                          // marker on the place
     ctx.strokeStyle = '#ff8a1f'; ctx.lineWidth = 3;
     ctx.beginPath(); ctx.arc(cx, PIN_Y, rr, 0, 7); ctx.stroke();

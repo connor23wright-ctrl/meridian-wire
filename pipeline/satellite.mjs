@@ -53,13 +53,14 @@ async function png(url, file) {
 // Share of the picture that is empty (outside the scene) or cloud.
 function inspect(file) {
   const px = execFileSync('ffmpeg', ['-v', 'error', '-i', file, '-f', 'rawvideo', '-pix_fmt', 'rgba', '-']);
-  let empty = 0, cloud = 0, n = px.length / 4;
+  let empty = 0, cloud = 0, light = 0, n = px.length / 4;
   for (let i = 0; i < px.length; i += 4) {
     const r = px[i], g = px[i + 1], b = px[i + 2], a = px[i + 3];
     if (a === 0 || r + g + b === 0) { empty++; continue; }
     if (Math.min(r, g, b) > 175 && Math.max(r, g, b) - Math.min(r, g, b) < 30) cloud++;
+    light += 0.3 * r + 0.59 * g + 0.11 * b;
   }
-  return { empty: empty / n, cloud: cloud / n };
+  return { empty: empty / n, cloud: cloud / n, light: light / Math.max(1, n - empty) };
 }
 
 const now = Date.now();
@@ -78,18 +79,21 @@ for (const item of search.features || []) {
     const q = inspect('work/sat-test.png');
     console.log(`  ${item.id.slice(0, 24)}  ${item.properties.datetime.slice(0, 10)}  empty ${(q.empty * 100).toFixed(0)}%  cloud ${(q.cloud * 100).toFixed(0)}%`);
     if (q.empty > 0.02) continue;
-    if (q.cloud < 0.08) { chosen = item; break; }
+    if (q.cloud < 0.08) { chosen = { item, q }; break; }
     if (q.cloud < 0.25 && (!fallback || q.cloud < fallback.q.cloud)) fallback = { item, q };
   } catch (e) { console.log('  ' + item.id + ': ' + e.message); }
 }
-chosen = chosen || (fallback && fallback.item);
+chosen = chosen || fallback;
 if (!chosen) done('Satellite view: skipped (no clear image in the last ' + LOOKBACK_DAYS + ' days).');
+// Winter and high-latitude scenes come out dark; brighten them for the video.
+const gain = Math.min(1.9, Math.max(1, 105 / Math.max(1, chosen.q.light)));
+chosen = chosen.item;
 
 await png(imageUrl(chosen.id, W, H), 'work/sat.png');
 const date = chosen.properties.datetime.slice(0, 10);
 fs.writeFileSync('work/sat.json', JSON.stringify({
   place: place.name, country: countryName, lat: place.lat, lon: place.lon, date,
   item: chosen.id, platform: (chosen.properties.platform || 'Sentinel-2').replace(/^sentinel/i, 'Sentinel'),
-  credit: `Contains modified Copernicus Sentinel data ${date.slice(0, 4)}`, file: 'work/sat.png'
+  credit: `Contains modified Copernicus Sentinel data ${date.slice(0, 4)}`, gain: +gain.toFixed(2), file: 'work/sat.png'
 }, null, 1));
-console.log(`Satellite view: ${chosen.id} from ${date}.`);
+console.log(`Satellite view: ${chosen.id} from ${date}, brightness x${gain.toFixed(2)}.`);
