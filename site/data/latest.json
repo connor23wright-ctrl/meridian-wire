@@ -1,534 +1,544 @@
 {
- "edition": "2026-12-01",
- "generated": "2026-12-01T03:52:09.429Z",
+ "edition": "2026-12-02",
+ "generated": "2026-12-02T11:58:45.965Z",
  "names": {
-  "104": "Myanmar",
-  "124": "Canada",
-  "152": "Chile",
+  "116": "Cambodia",
+  "140": "Central African Republic",
   "156": "China",
-  "170": "Colombia",
+  "178": "Congo",
+  "180": "DR Congo",
   "233": "Estonia",
-  "250": "France",
   "275": "Palestine",
-  "360": "Indonesia",
+  "336": "Vatican",
+  "356": "India",
+  "364": "Iran",
   "376": "Israel",
   "380": "Italy",
   "408": "North Korea",
   "422": "Lebanon",
-  "434": "Libya",
+  "428": "Latvia",
+  "478": "Mauritania",
+  "578": "Norway",
+  "586": "Pakistan",
   "608": "Philippines",
   "643": "Russia",
+  "686": "Senegal",
   "724": "Spain",
-  "752": "Sweden",
-  "760": "Syria",
   "804": "Ukraine",
   "826": "United Kingdom",
-  "840": "United States"
+  "840": "United States",
+  "887": "Yemen",
+  "056": "Belgium",
+  "004": "Afghanistan"
  },
  "stories": [
   {
-   "id": "2026-12-01-01",
+   "id": "2026-12-02-01",
    "rank": 1,
-   "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-   "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+   "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+   "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
    "countries": [
-    "724",
-    "156",
-    "840",
-    "752",
-    "380"
+    "376",
+    "422",
+    "364",
+    "608"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/european-far-right-leaders-cheer-spain-s-swing-away-from-socialists"
+     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html"
     },
     {
      "name": "DW",
-     "url": "https://www.dw.com/en/fact-check-old-far-right-videos-falsely-linked-to-spain-vote/a-80098821?maca=en-rss-en-world-4025-rdf"
+     "url": "https://www.dw.com/en/israel-might-have-committed-war-crimes-in-lebanon-un/a-80104722?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
     }
    ],
-   "outlets": 14
+   "outlets": 11
   },
   {
-   "id": "2026-12-01-02",
+   "id": "2026-12-02-02",
    "rank": 2,
-   "title": "North Korea's Kim Jong Un heads to China for state visit",
-   "summary": "This would mark Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
+   "title": "North Korea and China pledged closer ties in Kim's first state visit",
+   "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
    "countries": [
     "156",
     "408",
-    "840"
+    "840",
+    "643"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi?traffic_source=rss"
     },
     {
      "name": "New York Times",
      "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html"
     },
     {
-     "name": "DW",
-     "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261202-xi-says-china-and-north-korea-reached-important-agreements-during-kim-s-state-visit"
     }
    ],
-   "outlets": 11
+   "outlets": 9
   },
   {
-   "id": "2026-12-01-03",
+   "id": "2026-12-02-03",
    "rank": 3,
-   "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-   "summary": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others.",
+   "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+   "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
    "countries": [
+    "275",
+    "376",
+    "840",
+    "336",
+    "887"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/west-bank-church-arson-attack-us-huckabee-condemns-israeli-terrorists/"
+    }
+   ],
+   "outlets": 9
+  },
+  {
+   "id": "2026-12-02-04",
+   "rank": 4,
+   "title": "What happens to Warren Buffett’s $160bn fortune after his death?",
+   "summary": "Warren Buffett has died at 96, leaving a fortune to be distributed by his three children to family foundations by 2034.",
+   "countries": [
+    "156",
     "840"
    ],
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/nidal-hasan-execution-temporarily-halted-9.7442492?cmp=rss"
-    }
-   ],
-   "outlets": 9
-  },
-  {
-   "id": "2026-12-01-04",
-   "rank": 4,
-   "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-   "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
-   "countries": [
-    "250",
-    "434"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261130-paris-appeals-court-sentences-sarkozy-to-five-years-in-jail"
-    },
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-world-4025-rdf"
-    }
-   ],
-   "outlets": 9
-  },
-  {
-   "id": "2026-12-01-05",
-   "rank": 5,
-   "title": "Board of Peace officials brief Trump on Gaza stabilization force",
-   "summary": "Board of Peace envoy Mladenov says Israel has approved an initial deployment of the International Stabilization Force.",
-   "countries": [
-    "840",
-    "275",
-    "376"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/gaza-board-of-peace-trump-israel-9.7441873?cmp=rss"
-    }
-   ],
-   "outlets": 7
-  },
-  {
-   "id": "2026-12-01-06",
-   "rank": 6,
-   "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
-   "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
-   "countries": [
-    "608"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html"
-    },
-    {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/former-philippines-president-pleads-not-guilty-to-crimes-against-humanity-13618300"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/philippine-president-dutertes-trial-opens-international-criminal-court-138522096"
-    }
-   ],
-   "outlets": 6
-  },
-  {
-   "id": "2026-12-01-07",
-   "rank": 7,
-   "title": "Estonia's border shutdown with Russia poses dilemma for families",
-   "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-   "countries": [
-    "643",
-    "233",
-    "804",
-    "250"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death?traffic_source=rss"
     },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/estonia-to-close-border-with-russia-amid-sabotage-claims/article71762504.ece"
+     "url": "https://www.thehindu.com/business/warren-buffet-death-tributes-pour-in-on-december-2-2026/article71767670.ece"
     },
     {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376346/estonia-prepares-shut-russia-border-amid-ukraine-war-tensions"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-01-08",
-   "rank": 8,
-   "title": "Explosion on Colombian cargo ship injures 15 people and leaves 6 unaccounted for",
-   "summary": "An explosion on a cargo ship in southwestern Colombia injured 15 people and left six others unaccounted for, officials said",
-   "countries": [
-    "170"
-   ],
-   "sources": [
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/explosion-colombian-cargo-ship-injures-15-people-leaves-138547019"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/explosion-on-colombian-cargo-ship/article71763570.ece"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/11/30/six-missing-and-15-injured-after-ship-carrying-gas-cylinders-explodes-in-colombia"
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/warren-buffett-children-fortune-trust-b3095164.html"
     },
     {
      "name": "Times of India",
-     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/watch-cargo-ship-carrying-gas-cylinders-explodes-in-colombia-15-injured-six-missing/articleshow/136310733.cms"
+     "url": "https://timesofindia.indiatimes.com/world/us/in-the-1960s-a-professor-and-his-wife-invested-50000-with-warren-buffett-decades-later-their-fortune-was-estimated-at-800-million-and-a-brooklyn-college-received-a-175-million-gift/articleshow/136365007.cms"
     }
    ],
-   "outlets": 4
+   "outlets": 5
   },
   {
-   "id": "2026-12-01-09",
-   "rank": 9,
-   "title": "Bus on a school trip crashes in Myanmar ravine, killing 24 students and staff",
-   "summary": "Rescuers and local media say a bus carrying students and staff from a private school veered off a mountain road and plunged into a ravine in Myanmar, killing 24 people",
-   "countries": [
-    "104"
-   ],
-   "sources": [
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/bus-school-trip-crashes-myanmar-ravine-killing-24-138525744"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/myanmar-bus-crash-students-9.7441414?cmp=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/myanmar-bus-carrying-students-and-teachers-crashes-into-ravine-killing-at-least-24/article71760031.ece"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/11/30/myanmar-bus-carrying-high-school-students-crashes-into-ravine-killing-at-least-24"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-01-10",
-   "rank": 10,
-   "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
-   "summary": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
-   "countries": [
-    "152",
-    "250"
-   ],
+   "id": "2026-12-02-05",
+   "rank": 5,
+   "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+   "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
+   "countries": [],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/chile-arrests-14-french-athletes-over-geoglyph-trespassing"
+     "url": "https://www.france24.com/en/americas/20261201-warren-buffett-legendary-investor-and-former-berkshire-hathaway-ceo-dies-at-96"
     },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/11/30/video-emerges-of-arrested-french-athletes-waving-flag-on-chiles-atacama-giant-hill"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-01-11",
-   "rank": 11,
-   "title": "CIA had intelligence on Lee Harvey Oswald before JFK assassination, new report alleges",
-   "summary": "A new report from a U.S.",
-   "countries": [
-    "840"
-   ],
-   "sources": [
     {
      "name": "CBC",
-     "url": "https://www.cbc.ca/player/play/9.7442441?cmp=rss"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/cia-jfk-report-lee-harvey-oswald-b3094196.html"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-01/cia-accused-of-cover-up-over-jfk-assassination/107445924"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-01-12",
-   "rank": 12,
-   "title": "French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’",
-   "summary": "Paris court hands down six-month suspended prison sentence over social media post on 1972 airport attack in Israel.",
-   "countries": [
-    "250",
-    "376",
-    "275",
-    "760"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism?traffic_source=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/30/world/europe/france-rima-hassan.html"
+     "url": "https://www.cbc.ca/news/world/warren-buffet-dead-9.7444093?cmp=rss"
     },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/french-mep-rima-hassan-given-six-month-suspended-sentence-over-social-media-post/article71763240.ece"
+     "url": "https://www.thehindu.com/business/warren-buffett-passes-away-at-96-berkshire-hathaway/article71766969.ece"
     }
    ],
-   "outlets": 3
+   "outlets": 5
   },
   {
-   "id": "2026-12-01-13",
-   "rank": 13,
-   "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-   "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+   "id": "2026-12-02-06",
+   "rank": 6,
+   "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+   "summary": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands.",
    "countries": [
-    "760",
-    "422",
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-01-14",
-   "rank": 14,
-   "title": "Quebec court ruling allows lawmakers to skip swearing allegiance to King Charles III",
-   "summary": "Quebec's highest court has temporarily allowed provincial lawmakers to take their seats without swearing allegiance to King Charles III",
-   "countries": [
-    "124",
-    "826"
-   ],
-   "sources": [
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/quebec-court-ruling-allows-lawmakers-skip-swearing-allegiance-138542268"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/king-charles-quebec-oath-court-ruling-b3094191.html"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376350/quebec-lawmakers-can-skip-oath-king-charles-now-canada-court-rules"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-01-15",
-   "rank": 15,
-   "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
-   "summary": "In a televised speech, Prabowo claims police Gen.",
-   "countries": [
-    "360"
-   ],
-   "sources": [
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/prabowo-alleges-indonesias-former-police-chief-wanted-kill-138522478"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/indonesian-president-subianto-alleges-former-police-chief-wanted-to-kill-him-in-treason-plot/article71762560.ece"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-01-16",
-   "rank": 16,
-   "title": "Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?",
-   "summary": "With Spain’s right-wing opposition triumphing at the polls, Mr.",
-   "countries": [
+    "478",
+    "686",
     "724"
    ],
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/11/30/what-know-about-spains-likely-new-prime-minister-alberto-nez-feijo/"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/boat-carrying-migrants-capsizes-off-mauritania-50-dead-138559397"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/boat-carrying-migrants-capsizes-off-mauritania-many-dead-and-dozens-missing/article71766731.ece"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-02-07",
+   "rank": 7,
+   "title": "🔴 British Oscar-winning actor Michael Caine dies at 93",
+   "summary": "Michael Caine rose to fame in the 1960s, appeared in dozens of movies and played Batman's butler Alfred in the \"Dark Knight\" trilogy.",
+   "countries": [
+    "826",
+    "380"
+   ],
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/culture/20261201-british-actor-and-oscar-winner-michael-caine-dies-at-93"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/entertainment/michael-caine-obituary-9.7443402?cmp=rss"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-02/michael-caine-life-career-on-big-screen-in-pictures/107450372"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-02-08",
+   "rank": 8,
+   "title": "Testing of Ebola vaccine begins in Congo, where more than 6,000 people have died",
+   "summary": "The first vaccine designed specifically to protect against a rare virus that causes Ebola has begun testing in Congo, where the disease has killed more than 6,000 people in the country's deadliest outbreak",
+   "countries": [
+    "178",
+    "180",
+    "356"
+   ],
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/testing-ebola-vaccine-begins-congo-6000-people-died-138562980"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/testing-of-ebola-vaccine-begins-in-congo-where-more-than-6000-people-have-died/article71766613.ece"
     },
     {
      "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/spain-election-alberto-nunez-feijoo-pp-vox-b3093644.html"
+     "url": "https://www.independent.co.uk/news/world/africa/ebola-vaccine-tests-congo-deaths-b3094684.html"
+    },
+    {
+     "name": "RFI",
+     "url": "https://www.rfi.fr/en/africa/20261202-dr-congo-begins-vaccine-trial-against-ebola-strain-that-has-killed-thousands"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-02-09",
+   "rank": 9,
+   "title": "US lawmaker says Nvidia chief acknowledged some chips 'diverted' to China",
+   "summary": "A top Democratic lawmaker has said that Nvidia chief Jensen Huang acknowledged that some of his company's chips were diverted to China.",
+   "countries": [
+    "840",
+    "156"
+   ],
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261202-us-lawmaker-says-nvidia-chief-acknowledged-some-chips-diverted-to-china"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/jensen-huang-nvidia-testimony-congress-b3094661.html"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/tech/tech-war/article/3376502/nvidias-jensen-huang-warns-us-chip-curbs-could-strengthen-chinese-firm-huawei"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-01-17",
-   "rank": 17,
-   "title": "Pedro Sánchez Loses Re-election in Spain to Conservatives",
-   "summary": "The loss by Prime Minister Pedro Sánchez on Sunday may let far-right politicians into the Spanish government for the first time in decades.",
+   "id": "2026-12-02-10",
+   "rank": 10,
+   "title": "Estonia shuts Russia border over Ukraine war, alleged sabotage",
+   "summary": "Estonia on Monday shut its border crossings with Russia for at least six months, citing national security reasons, closing one of the few land links between the EU and Russia during the Ukraine war.",
    "countries": [
-    "724",
+    "643",
+    "233",
+    "804",
+    "578",
+    "428"
+   ],
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/estonia-shuts-russia-border-over-ukraine-war-alleged-sabotage"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/estonia-russia-border-crossings-photo-scroller-9.7443082?cmp=rss"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/russia-norway-latvia-border-crossing-estonia-b3095210.html"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-02-11",
+   "rank": 11,
+   "title": "California officials vote to strip John Wayne's name from airport",
+   "summary": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
+   "countries": [
     "840"
    ],
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping"
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/entertainment/john-wayne-airport-name-controversy-9.7443384?cmp=rss"
     },
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/11/30/he-deserves-to-lose-trump-welcomes-sanchezs-defeat-in-spain"
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/john-wayne-airport-name-change-playboy-magazine-comments-b3094982.html"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-01-18",
-   "rank": 18,
-   "title": "Controversial LA coroner who performed Marilyn Monroe and RFK autopsies dead at 99",
-   "summary": "Dr. Thomas Noguchi’s outspokenness and flair for publicity made him a magnet for controversy",
+   "id": "2026-12-02-12",
+   "rank": 12,
+   "title": "Rubio heads to NATO amid growing frustration over US handling of Ukraine war",
+   "summary": "US Secretary of State Marco Rubio will face ​tough questions when he meets allies in Brussels on Wednesday amid frustration over Washington's handling of the nearly five-year-old Ukraine war and a potential US…",
+   "countries": [
+    "840",
+    "804",
+    "056",
+    "643"
+   ],
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261202-rubio-heads-to-nato-amid-growing-frustration-over-us-handling-of-ukraine-war"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/rubio-warns-of-growing-threat-of-ukraine-war-spilling-over/article71768534.ece"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376598/rubio-warns-growing-risk-ukraine-war-spilling-over-nato-soil"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-02-13",
+   "rank": 13,
+   "title": "China tested a new space-based weapon, Pentagon says",
+   "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
+   "countries": [
+    "156",
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261202-pentagon-accuses-china-of-testing-a-space-based-weapon"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/science/china-tested-new-space-weapon-in-orbit-in-october-report/article71766747.ece"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-02-14",
+   "rank": 14,
+   "title": "Cambodia to investigate viral plea purportedly from man forced to fight in Ukraine",
+   "summary": "Cambodian Prime Minister Hun Manet has ordered an investigation into claims that citizens are being lured to Russia with job offers, only to be forced into fighting in Ukraine",
+   "countries": [
+    "804",
+    "643",
+    "116"
+   ],
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/cambodia-investigate-viral-plea-purportedly-man-forced-fight-138592351"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/cambodia-russia-soldiers-job-scam-b3095252.html"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376593/cambodia-investigates-viral-plea-man-forced-fight-ukraine-war"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-02-15",
+   "rank": 15,
+   "title": "A Netflix Romance Is Caught in the Rivalry Between India and Pakistan",
+   "summary": "The Pakistani drama about love and intergenerational trauma is coming out on Dec.",
+   "countries": [
+    "586",
+    "356"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/01/world/asia/netflix-pakistan-india.html"
+    },
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/how-india-pakistan-rivalry-now-extends-to-streaming-services/a-80107562?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/entertainment/movies/pakistan-asks-netflix-to-block-indian-content-citing-curbs-on-pakistani-shows-in-india/article71764042.ece"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-02-16",
+   "rank": 16,
+   "title": "Jensen Huang's return: Does Nvidia's power make it too big to regulate?",
+   "summary": "Can fallen masters of the universe ever find redemption?",
+   "countries": [
+    "840",
+    "156"
+   ],
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/tv-shows/the-debate/20261201-too-big-to-regulate-jensen-huang-nvidia-and-ai-oversight"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/marco-rubio-jensen-huang-nvidia-ceo/"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/jensen-huang-marco-rubio-nvidia-b3094814.html"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-02-17",
+   "rank": 17,
+   "title": "Ugandan music legend Jose Chameleone dies aged 47",
+   "summary": "No official cause of death has been announced but the singer had been battling ill health in recent years.",
    "countries": [],
    "sources": [
     {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/thomas-noguchi-dead-la-coroner-marilyn-monroe-autopsies-b3094192.html"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-01/celebrity-coroner-thomas-noguchi-dies-aged-99/107445808"
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/ugandan-music-icon-jose-chameleone-dies-days-farewell-138591103"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-02-18",
+   "rank": 18,
+   "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
+   "summary": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
+   "countries": [
+    "840",
+    "140",
+    "004"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/africa/central-african-republic-house-fire-us-deportees-b3095110.html"
     }
    ],
    "outlets": 2
   }
  ],
  "video": {
-  "edition": "2026-12-01",
-  "file": "videos/2026-12-01.mp4",
-  "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+  "edition": "2026-12-02",
+  "file": "videos/2026-12-02.mp4",
+  "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
   "credit": "",
-  "storyId": "2026-12-01-01",
+  "storyId": "2026-12-02-01",
   "tokens": [
-   "spain",
-   "right",
-   "wing",
-   "seek",
-   "coalition",
-   "resign",
-   "party",
-   "leader",
-   "election",
-   "loss"
+   "israel",
+   "hezbollah",
+   "committed",
+   "war",
+   "crime",
+   "lebanon",
+   "conflict"
   ]
  },
  "videos": [
+  {
+   "edition": "2026-12-02",
+   "file": "videos/2026-12-02.mp4",
+   "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+   "credit": ""
+  },
   {
    "edition": "2026-12-01",
    "file": "videos/2026-12-01.mp4",
@@ -560,11 +570,6 @@
    "edition": "2026-11-24",
    "file": "videos/2026-11-24.mp4",
    "title": "What Jensen Huang's return teaches China's Xi about Trump"
-  },
-  {
-   "edition": "2026-11-21",
-   "file": "videos/2026-11-21.mp4",
-   "title": "Who is El Chapo Isidro, the alleged cartel boss arrested in Mexico?"
   }
  ]
 }
