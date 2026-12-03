@@ -1,538 +1,531 @@
 {
- "edition": "2026-12-02",
- "generated": "2026-12-02T11:58:45.965Z",
+ "edition": "2026-12-03",
+ "generated": "2026-12-03T15:52:41.131Z",
  "names": {
-  "116": "Cambodia",
-  "140": "Central African Republic",
   "156": "China",
-  "178": "Congo",
-  "180": "DR Congo",
-  "233": "Estonia",
+  "192": "Cuba",
+  "250": "France",
   "275": "Palestine",
-  "336": "Vatican",
-  "356": "India",
+  "276": "Germany",
   "364": "Iran",
   "376": "Israel",
-  "380": "Italy",
   "408": "North Korea",
+  "410": "South Korea",
   "422": "Lebanon",
-  "428": "Latvia",
-  "478": "Mauritania",
+  "524": "Nepal",
   "578": "Norway",
-  "586": "Pakistan",
-  "608": "Philippines",
+  "616": "Poland",
   "643": "Russia",
-  "686": "Senegal",
-  "724": "Spain",
+  "710": "South Africa",
+  "760": "Syria",
   "804": "Ukraine",
   "826": "United Kingdom",
-  "840": "United States",
-  "887": "Yemen",
-  "056": "Belgium",
-  "004": "Afghanistan"
+  "840": "United States"
  },
  "stories": [
   {
-   "id": "2026-12-02-01",
+   "id": "2026-12-03-01",
    "rank": 1,
-   "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-   "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
-   "countries": [
-    "376",
-    "422",
-    "364",
-    "608"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html"
-    },
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/israel-might-have-committed-war-crimes-in-lebanon-un/a-80104722?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
-    }
-   ],
-   "outlets": 11
-  },
-  {
-   "id": "2026-12-02-02",
-   "rank": 2,
-   "title": "North Korea and China pledged closer ties in Kim's first state visit",
-   "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
-   "countries": [
-    "156",
-    "408",
-    "840",
-    "643"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi?traffic_source=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/asia-pacific/20261202-xi-says-china-and-north-korea-reached-important-agreements-during-kim-s-state-visit"
-    }
-   ],
-   "outlets": 9
-  },
-  {
-   "id": "2026-12-02-03",
-   "rank": 3,
-   "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-   "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
-   "countries": [
-    "275",
-    "376",
-    "840",
-    "336",
-    "887"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/west-bank-church-arson-attack-us-huckabee-condemns-israeli-terrorists/"
-    }
-   ],
-   "outlets": 9
-  },
-  {
-   "id": "2026-12-02-04",
-   "rank": 4,
-   "title": "What happens to Warren Buffett’s $160bn fortune after his death?",
-   "summary": "Warren Buffett has died at 96, leaving a fortune to be distributed by his three children to family foundations by 2034.",
-   "countries": [
-    "156",
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death?traffic_source=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/business/warren-buffet-death-tributes-pour-in-on-december-2-2026/article71767670.ece"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/warren-buffett-children-fortune-trust-b3095164.html"
-    },
-    {
-     "name": "Times of India",
-     "url": "https://timesofindia.indiatimes.com/world/us/in-the-1960s-a-professor-and-his-wife-invested-50000-with-warren-buffett-decades-later-their-fortune-was-estimated-at-800-million-and-a-brooklyn-college-received-a-175-million-gift/articleshow/136365007.cms"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-02-05",
-   "rank": 5,
-   "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-   "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
-   "countries": [],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261201-warren-buffett-legendary-investor-and-former-berkshire-hathaway-ceo-dies-at-96"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/warren-buffet-dead-9.7444093?cmp=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/business/warren-buffett-passes-away-at-96-berkshire-hathaway/article71766969.ece"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-02-06",
-   "rank": 6,
-   "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
-   "summary": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands.",
-   "countries": [
-    "478",
-    "686",
-    "724"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/boat-carrying-migrants-capsizes-off-mauritania-50-dead-138559397"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/boat-carrying-migrants-capsizes-off-mauritania-many-dead-and-dozens-missing/article71766731.ece"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-02-07",
-   "rank": 7,
-   "title": "🔴 British Oscar-winning actor Michael Caine dies at 93",
-   "summary": "Michael Caine rose to fame in the 1960s, appeared in dozens of movies and played Batman's butler Alfred in the \"Dark Knight\" trilogy.",
-   "countries": [
-    "826",
-    "380"
-   ],
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/culture/20261201-british-actor-and-oscar-winner-michael-caine-dies-at-93"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/entertainment/michael-caine-obituary-9.7443402?cmp=rss"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-02/michael-caine-life-career-on-big-screen-in-pictures/107450372"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-02-08",
-   "rank": 8,
-   "title": "Testing of Ebola vaccine begins in Congo, where more than 6,000 people have died",
-   "summary": "The first vaccine designed specifically to protect against a rare virus that causes Ebola has begun testing in Congo, where the disease has killed more than 6,000 people in the country's deadliest outbreak",
-   "countries": [
-    "178",
-    "180",
-    "356"
-   ],
-   "sources": [
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/testing-ebola-vaccine-begins-congo-6000-people-died-138562980"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/testing-of-ebola-vaccine-begins-in-congo-where-more-than-6000-people-have-died/article71766613.ece"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/africa/ebola-vaccine-tests-congo-deaths-b3094684.html"
-    },
-    {
-     "name": "RFI",
-     "url": "https://www.rfi.fr/en/africa/20261202-dr-congo-begins-vaccine-trial-against-ebola-strain-that-has-killed-thousands"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-02-09",
-   "rank": 9,
-   "title": "US lawmaker says Nvidia chief acknowledged some chips 'diverted' to China",
-   "summary": "A top Democratic lawmaker has said that Nvidia chief Jensen Huang acknowledged that some of his company's chips were diverted to China.",
+   "title": "LIVE: Nvidia CEO Jensen Huang testifies at Senate hearing on China chips",
+   "summary": "The CEO is grilled by both Republican and Democratic members of the Senate Banking Committee.",
    "countries": [
     "840",
     "156"
    ],
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261202-us-lawmaker-says-nvidia-chief-acknowledged-some-chips-diverted-to-china"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties?traffic_source=rss"
     },
     {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/jensen-huang-nvidia-testimony-congress-b3094661.html"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261203-nvidia-s-top-lawyer-contradicts-huang-testimony-in-widening-inquiry"
     },
     {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/tech/tech-war/article/3376502/nvidias-jensen-huang-warns-us-chip-curbs-could-strengthen-chinese-firm-huawei"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-02-10",
-   "rank": 10,
-   "title": "Estonia shuts Russia border over Ukraine war, alleged sabotage",
-   "summary": "Estonia on Monday shut its border crossings with Russia for at least six months, citing national security reasons, closing one of the few land links between the EU and Russia during the Ukraine war.",
-   "countries": [
-    "643",
-    "233",
-    "804",
-    "578",
-    "428"
-   ],
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/estonia-shuts-russia-border-over-ukraine-war-alleged-sabotage"
+     "name": "DW",
+     "url": "https://www.dw.com/en/nvidia-s-jensen-huang-faces-lawmakers-in-open-senate-committee-hearing/a-80131631?maca=en-rss-en-world-4025-rdf"
     },
     {
      "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/estonia-russia-border-crossings-photo-scroller-9.7443082?cmp=rss"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/russia-norway-latvia-border-crossing-estonia-b3095210.html"
+     "url": "https://www.cbc.ca/news/world/livestory/nvidia-jensen-huang-us-senate-committee-testimony-alice-spy-9.7444733?cmp=rss"
     }
    ],
-   "outlets": 3
+   "outlets": 8
   },
   {
-   "id": "2026-12-02-11",
-   "rank": 11,
-   "title": "California officials vote to strip John Wayne's name from airport",
-   "summary": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
+   "id": "2026-12-03-02",
+   "rank": 2,
+   "title": "What did North Korea's Kim get out of China state visit with Xi?",
+   "summary": "A rare state-level visit for a North Korean leader to Beijing this week came as Pyongyang is balancing its ties between China and Russia, while building up valuable diplomatic capital.",
    "countries": [
+    "156",
+    "408",
+    "410",
+    "643"
+   ],
+   "sources": [
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/what-did-north-korea-s-kim-get-out-of-china-state-visit-with-xi/a-80129915?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea"
+    },
+    {
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/kim-jong-un-visits-tianjins-historic-shopping-district-and-takes-night-cruise-as-china-trip-ends-13619446"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/kim-jong-gets-chinas-urban-development-wraps-rare-138623011"
+    }
+   ],
+   "outlets": 7
+  },
+  {
+   "id": "2026-12-03-03",
+   "rank": 3,
+   "title": "Norway ousts Nobel Peace Prize chair in rare move",
+   "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
+   "countries": [
+    "578",
+    "840",
+    "826",
+    "760"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/in-shock-move-norway-s-lawmakers-oust-nobel-peace-prize-chair"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/head-nobel-peace-prize-committee-term-rare-move-138628745"
+    }
+   ],
+   "outlets": 7
+  },
+  {
+   "id": "2026-12-03-04",
+   "rank": 4,
+   "title": "Watch: Moment drone strike hits near Kyiv Opera House",
+   "summary": "Dashcam footage captured the moment a Russian drone struck central Kyiv.",
+   "countries": [
+    "804",
+    "643",
+    "276"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261203-russian-strikes-leave-24-dead-across-ukraine-opera-and-german-embassy-hit"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/kyiv-opera-house-staff-clear-debris-after-russian-138633437"
+    }
+   ],
+   "outlets": 6
+  },
+  {
+   "id": "2026-12-03-05",
+   "rank": 5,
+   "title": "Rubio warns Ukraine war risks spreading into other countries",
+   "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+   "countries": [
+    "804",
+    "643",
+    "616",
+    "276",
     "840"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/entertainment/john-wayne-airport-name-controversy-9.7443384?cmp=rss"
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries"
     },
     {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/john-wayne-airport-name-change-playboy-magazine-comments-b3094982.html"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-02-12",
-   "rank": 12,
-   "title": "Rubio heads to NATO amid growing frustration over US handling of Ukraine war",
-   "summary": "US Secretary of State Marco Rubio will face ​tough questions when he meets allies in Brussels on Wednesday amid frustration over Washington's handling of the nearly five-year-old Ukraine war and a potential US…",
-   "countries": [
-    "840",
-    "804",
-    "056",
-    "643"
-   ],
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261202-rubio-heads-to-nato-amid-growing-frustration-over-us-handling-of-ukraine-war"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-war-poland-missiles-nato-marco-rubio/"
     },
     {
      "name": "The Hindu",
      "url": "https://www.thehindu.com/news/international/rubio-warns-of-growing-threat-of-ukraine-war-spilling-over/article71768534.ece"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376598/rubio-warns-growing-risk-ukraine-war-spilling-over-nato-soil"
     }
    ],
-   "outlets": 3
+   "outlets": 6
   },
   {
-   "id": "2026-12-02-13",
-   "rank": 13,
-   "title": "China tested a new space-based weapon, Pentagon says",
-   "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
+   "id": "2026-12-03-06",
+   "rank": 6,
+   "title": "Nepal confirms thousands more deaths from August floods",
+   "summary": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
    "countries": [
-    "156",
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261202-pentagon-accuses-china-of-testing-a-space-based-weapon"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/sci-tech/science/china-tested-new-space-weapon-in-orbit-in-october-report/article71766747.ece"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-02-14",
-   "rank": 14,
-   "title": "Cambodia to investigate viral plea purportedly from man forced to fight in Ukraine",
-   "summary": "Cambodian Prime Minister Hun Manet has ordered an investigation into claims that citizens are being lured to Russia with job offers, only to be forced into fighting in Ukraine",
-   "countries": [
-    "804",
-    "643",
-    "116"
-   ],
-   "sources": [
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/cambodia-investigate-viral-plea-purportedly-man-forced-fight-138592351"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/cambodia-russia-soldiers-job-scam-b3095252.html"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376593/cambodia-investigates-viral-plea-man-forced-fight-ukraine-war"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-02-15",
-   "rank": 15,
-   "title": "A Netflix Romance Is Caught in the Rivalry Between India and Pakistan",
-   "summary": "The Pakistani drama about love and intergenerational trauma is coming out on Dec.",
-   "countries": [
-    "586",
-    "356"
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/01/world/asia/netflix-pakistan-india.html"
-    },
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/how-india-pakistan-rivalry-now-extends-to-streaming-services/a-80107562?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/entertainment/movies/pakistan-asks-netflix-to-block-indian-content-citing-curbs-on-pakistani-shows-in-india/article71764042.ece"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-02-16",
-   "rank": 16,
-   "title": "Jensen Huang's return: Does Nvidia's power make it too big to regulate?",
-   "summary": "Can fallen masters of the universe ever find redemption?",
-   "countries": [
-    "840",
+    "524",
     "156"
    ],
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/tv-shows/the-debate/20261201-too-big-to-regulate-jensen-huang-nvidia-and-ai-oversight"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&amp;at_campaign=rss"
     },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/nepal-declares-thousands-missing-august-floods-dead-clearing-138625196"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/nepal-death-certificates-9.7446057?cmp=rss"
+    }
+   ],
+   "outlets": 6
+  },
+  {
+   "id": "2026-12-03-07",
+   "rank": 7,
+   "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+   "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+   "countries": [
+    "804",
+    "643"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/video/2026/12/03/ukraine-russian-daytime-drone-attacks-kill-10-and-injure-dozens-in-kyiv-meta-description"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376744/fresh-russian-strikes-kill-4-kyiv-shopping-centre"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-03-08",
+   "rank": 8,
+   "title": "‘Strongest El Nino on record’ to peak in December-January, UN warns",
+   "summary": "Strongest El Nino event since modern records began is expected to persist well into next year, UN weather agency warns.",
+   "countries": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/strongest-el-nino-on-record-to-peak-in-december-and-january-un-warns?traffic_source=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/03/strongest-el-nino-on-record-set-to-peak-in-coming-weeks-un-warns"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/article/3376765/un-warns-strongest-el-nino-record-persist-well-next-year"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-03-09",
+   "rank": 9,
+   "title": "US Congress seeks further 'Epstein files' release",
+   "summary": "The latest push that could lead to the release of further Epstein files sailed through Congress with almost no resistance from either party.",
+   "countries": [
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/us-congress-seeks-further-epstein-files-release/a-80122636?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/us-epstein-legislation-white-house-9.7445044?cmp=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/epstein-files-bill-heads-to-trumps-desk-after-us-senate-passage/article71770727.ece"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/03/us-congress-sends-bill-to-force-release-of-more-epstein-files-to-trump-after-its-passed-in"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-03-10",
+   "rank": 10,
+   "title": "China tested an orbiting weapon amid the race to militarize space",
+   "summary": "A U.S. military official confirmed that China tested a weapon in space, as the U.S., China and Russia all race to militarize the final frontier.",
+   "countries": [
+    "840",
+    "156",
+    "643"
+   ],
+   "sources": [
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/marco-rubio-jensen-huang-nvidia-ceo/"
+     "url": "https://www.cbsnews.com/news/china-test-space-weapon-trump-beijing-us-russia-race-militarize-space/"
     },
     {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/jensen-huang-marco-rubio-nvidia-b3094814.html"
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/politics/2026/12/02/china-recently-tested-space-weapon-pentagon-says/"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/china/military/article/3376715/friendly-fire-pentagons-tougher-china-mineral-rules-risk-disrupting-us-weapons-supply"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-03-11",
+   "rank": 11,
+   "title": "Syrian ex-general accused over chemical weapons use held in France",
+   "summary": "Syrian former general Bassam al-Hassan was taken into custody Wednesday in France where he is wanted over chemical attacks in Syria following his extradition from Lebanon, French anti-terror prosecutors said.",
+   "countries": [
+    "760",
+    "250",
+    "422"
+   ],
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261203-syrian-ex-general-accused-over-chemical-weapons-use-held-in-france"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/former-assad-aide-detained-france-2013-chemical-attack-138627858"
+    },
+    {
+     "name": "RFI",
+     "url": "https://www.rfi.fr/en/international/20261203-former-syrian-general-and-assad-adviser-extradited-to-france-over-chemical-attacks"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-02-17",
-   "rank": 17,
-   "title": "Ugandan music legend Jose Chameleone dies aged 47",
-   "summary": "No official cause of death has been announced but the singer had been battling ill health in recent years.",
+   "id": "2026-12-03-12",
+   "rank": 12,
+   "title": "Trump denies planning to fire ‘smart’ and ‘tough’ defence secretary Hegseth",
+   "summary": "US president says report is ‘false and completely without merit’ as Pentagon chief faces mounting scrutiny.",
+   "countries": [
+    "840",
+    "364"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/trump-denies-planning-to-fire-smart-and-tough-defence-secretary-hegseth?traffic_source=rss"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-pete-hegseth-pentagon-replacements-densantis-b3096093.html"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376777/trump-denies-planning-sack-bad-ass-defence-chief-hegseth"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-03-13",
+   "rank": 13,
+   "title": "‘Tragedy’: Rains flood tents, hospitals in Gaza amid Israeli aid curbs",
+   "summary": "Aid pleas go unanswered as Gaza reels from torrential rain, resulting in collapsed shelters and overwhelmed hospitals.",
+   "countries": [
+    "275",
+    "376"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news-analysis/2026/12/3/tragedy-rains-flood-tents-hospitals-in-gaza-amid-israeli-aid-curbs?traffic_source=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/heavy-rain-floods-tents-hospitals-in-war-battered-gaza/article71770524.ece"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/video/2026/12/02/heavy-rain-floods-tents-of-displaced-palestinian-families-in-gaza-strip"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-03-14",
+   "rank": 14,
+   "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
+   "summary": "The sinking of the Halima container ship near a Cuban port last week has been a windfall for residents suffering from the country's severe economic crisis.",
+   "countries": [
+    "192"
+   ],
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/cubans-brave-sea-authorities-scavenge-goods-sunken-cargo-138623561"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/halima-container-ship-cuba-mariel-b3096034.html"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-03-15",
+   "rank": 15,
+   "title": "Where will Warren Buffett's billions go?",
+   "summary": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
    "countries": [],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/ugandan-music-icon-jose-chameleone-dies-days-farewell-138591103"
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/warren-buffett-dead-lebron-james-tribute-b3095576.html"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-03-16",
+   "rank": 16,
+   "title": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
+   "summary": "A committee overseeing high-profile security in Britain said the couple did not need more protection, a blow in a long-running battle over safety.",
+   "countries": [
+    "826"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/prince-harry-meghan-request-taxpayer-funded-protection-denied-again/"
     }
    ],
    "outlets": 2
   },
   {
-   "id": "2026-12-02-18",
-   "rank": 18,
-   "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
-   "summary": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
+   "id": "2026-12-03-17",
+   "rank": 17,
+   "title": "World's largest wildlife crossing opens in California",
+   "summary": "The bridge aims to reconnect fragmented habitats and protect threatened mountain lions and other wildlife from road collisions.",
    "countries": [
-    "840",
-    "140",
-    "004"
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/02/worlds-largest-wildlife-crossing-opens-in-california"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/wildlife-crossing-los-angeles-mountain-lions-wallis-annenberg-b3095424.html"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-03-18",
+   "rank": 18,
+   "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+   "summary": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
+   "countries": [
+    "710"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/africa/central-african-republic-house-fire-us-deportees-b3095110.html"
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/122-bodies-found-storage-facility-communal-graves-south-138633421"
     }
    ],
    "outlets": 2
   }
  ],
  "video": {
-  "edition": "2026-12-02",
-  "file": "videos/2026-12-02.mp4",
-  "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+  "edition": "2026-12-03",
+  "file": "videos/2026-12-03.mp4",
+  "title": "LIVE: Nvidia CEO Jensen Huang testifies at Senate hearing on China chips",
   "credit": "",
-  "storyId": "2026-12-02-01",
+  "storyId": "2026-12-03-01",
   "tokens": [
-   "israel",
-   "hezbollah",
-   "committed",
-   "war",
-   "crime",
-   "lebanon",
-   "conflict"
+   "nvidia",
+   "ceo",
+   "jensen",
+   "huang",
+   "testifie",
+   "senate",
+   "hearing",
+   "china",
+   "chip"
   ]
  },
  "videos": [
+  {
+   "edition": "2026-12-03",
+   "file": "videos/2026-12-03.mp4",
+   "title": "LIVE: Nvidia CEO Jensen Huang testifies at Senate hearing on China chips",
+   "credit": ""
+  },
   {
    "edition": "2026-12-02",
    "file": "videos/2026-12-02.mp4",
@@ -565,11 +558,6 @@
    "edition": "2026-11-26",
    "file": "videos/2026-11-26.mp4",
    "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility"
-  },
-  {
-   "edition": "2026-11-24",
-   "file": "videos/2026-11-24.mp4",
-   "title": "What Jensen Huang's return teaches China's Xi about Trump"
   }
  ]
 }
