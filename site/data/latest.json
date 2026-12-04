@@ -1,525 +1,535 @@
 {
- "edition": "2026-12-03",
- "generated": "2026-12-03T15:52:41.131Z",
+ "edition": "2026-12-04",
+ "generated": "2026-12-04T21:30:32.321Z",
  "names": {
   "156": "China",
   "192": "Cuba",
   "250": "France",
-  "275": "Palestine",
-  "276": "Germany",
+  "336": "Vatican",
+  "344": "Hong Kong",
   "364": "Iran",
   "376": "Israel",
-  "408": "North Korea",
-  "410": "South Korea",
-  "422": "Lebanon",
-  "524": "Nepal",
-  "578": "Norway",
-  "616": "Poland",
   "643": "Russia",
-  "710": "South Africa",
-  "760": "Syria",
+  "724": "Spain",
+  "740": "Suriname",
+  "756": "Switzerland",
   "804": "Ukraine",
   "826": "United Kingdom",
-  "840": "United States"
+  "840": "United States",
+  "862": "Venezuela",
+  "036": "Australia"
  },
  "stories": [
   {
-   "id": "2026-12-03-01",
+   "id": "2026-12-04-01",
    "rank": 1,
-   "title": "LIVE: Nvidia CEO Jensen Huang testifies at Senate hearing on China chips",
-   "summary": "The CEO is grilled by both Republican and Democratic members of the Senate Banking Committee.",
+   "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+   "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
    "countries": [
-    "840",
-    "156"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261203-nvidia-s-top-lawyer-contradicts-huang-testimony-in-widening-inquiry"
-    },
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/nvidia-s-jensen-huang-faces-lawmakers-in-open-senate-committee-hearing/a-80131631?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/livestory/nvidia-jensen-huang-us-senate-committee-testimony-alice-spy-9.7444733?cmp=rss"
-    }
-   ],
-   "outlets": 8
-  },
-  {
-   "id": "2026-12-03-02",
-   "rank": 2,
-   "title": "What did North Korea's Kim get out of China state visit with Xi?",
-   "summary": "A rare state-level visit for a North Korean leader to Beijing this week came as Pyongyang is balancing its ties between China and Russia, while building up valuable diplomatic capital.",
-   "countries": [
-    "156",
-    "408",
-    "410",
-    "643"
-   ],
-   "sources": [
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/what-did-north-korea-s-kim-get-out-of-china-state-visit-with-xi/a-80129915?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea"
-    },
-    {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/kim-jong-un-visits-tianjins-historic-shopping-district-and-takes-night-cruise-as-china-trip-ends-13619446"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/kim-jong-gets-chinas-urban-development-wraps-rare-138623011"
-    }
-   ],
-   "outlets": 7
-  },
-  {
-   "id": "2026-12-03-03",
-   "rank": 3,
-   "title": "Norway ousts Nobel Peace Prize chair in rare move",
-   "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
-   "countries": [
-    "578",
-    "840",
-    "826",
-    "760"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/in-shock-move-norway-s-lawmakers-oust-nobel-peace-prize-chair"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/head-nobel-peace-prize-committee-term-rare-move-138628745"
-    }
-   ],
-   "outlets": 7
-  },
-  {
-   "id": "2026-12-03-04",
-   "rank": 4,
-   "title": "Watch: Moment drone strike hits near Kyiv Opera House",
-   "summary": "Dashcam footage captured the moment a Russian drone struck central Kyiv.",
-   "countries": [
-    "804",
-    "643",
-    "276"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261203-russian-strikes-leave-24-dead-across-ukraine-opera-and-german-embassy-hit"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/kyiv-opera-house-staff-clear-debris-after-russian-138633437"
-    }
-   ],
-   "outlets": 6
-  },
-  {
-   "id": "2026-12-03-05",
-   "rank": 5,
-   "title": "Rubio warns Ukraine war risks spreading into other countries",
-   "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-   "countries": [
-    "804",
-    "643",
-    "616",
-    "276",
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/russia-ukraine-war-poland-missiles-nato-marco-rubio/"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/rubio-warns-of-growing-threat-of-ukraine-war-spilling-over/article71768534.ece"
-    }
-   ],
-   "outlets": 6
-  },
-  {
-   "id": "2026-12-03-06",
-   "rank": 6,
-   "title": "Nepal confirms thousands more deaths from August floods",
-   "summary": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
-   "countries": [
-    "524",
-    "156"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/nepal-declares-thousands-missing-august-floods-dead-clearing-138625196"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/nepal-death-certificates-9.7446057?cmp=rss"
-    }
-   ],
-   "outlets": 6
-  },
-  {
-   "id": "2026-12-03-07",
-   "rank": 7,
-   "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-   "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-   "countries": [
-    "804",
-    "643"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/video/2026/12/03/ukraine-russian-daytime-drone-attacks-kill-10-and-injure-dozens-in-kyiv-meta-description"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376744/fresh-russian-strikes-kill-4-kyiv-shopping-centre"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-03-08",
-   "rank": 8,
-   "title": "‘Strongest El Nino on record’ to peak in December-January, UN warns",
-   "summary": "Strongest El Nino event since modern records began is expected to persist well into next year, UN weather agency warns.",
-   "countries": [],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/3/strongest-el-nino-on-record-to-peak-in-december-and-january-un-warns?traffic_source=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/03/strongest-el-nino-on-record-set-to-peak-in-coming-weeks-un-warns"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/article/3376765/un-warns-strongest-el-nino-record-persist-well-next-year"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-03-09",
-   "rank": 9,
-   "title": "US Congress seeks further 'Epstein files' release",
-   "summary": "The latest push that could lead to the release of further Epstein files sailed through Congress with almost no resistance from either party.",
-   "countries": [
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/us-congress-seeks-further-epstein-files-release/a-80122636?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/us-epstein-legislation-white-house-9.7445044?cmp=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/epstein-files-bill-heads-to-trumps-desk-after-us-senate-passage/article71770727.ece"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/03/us-congress-sends-bill-to-force-release-of-more-epstein-files-to-trump-after-its-passed-in"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-03-10",
-   "rank": 10,
-   "title": "China tested an orbiting weapon amid the race to militarize space",
-   "summary": "A U.S. military official confirmed that China tested a weapon in space, as the U.S., China and Russia all race to militarize the final frontier.",
-   "countries": [
-    "840",
-    "156",
-    "643"
-   ],
-   "sources": [
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/china-test-space-weapon-trump-beijing-us-russia-race-militarize-space/"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says"
-    },
-    {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/politics/2026/12/02/china-recently-tested-space-weapon-pentagon-says/"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/china/military/article/3376715/friendly-fire-pentagons-tougher-china-mineral-rules-risk-disrupting-us-weapons-supply"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-03-11",
-   "rank": 11,
-   "title": "Syrian ex-general accused over chemical weapons use held in France",
-   "summary": "Syrian former general Bassam al-Hassan was taken into custody Wednesday in France where he is wanted over chemical attacks in Syria following his extradition from Lebanon, French anti-terror prosecutors said.",
-   "countries": [
-    "760",
     "250",
-    "422"
+    "643",
+    "826",
+    "804"
    ],
    "sources": [
     {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
      "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261203-syrian-ex-general-accused-over-chemical-weapons-use-held-in-france"
+     "url": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/russia-macron-burnham-fake-call-transcript/"
     },
     {
      "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/former-assad-aide-detained-france-2013-chemical-attack-138627858"
-    },
-    {
-     "name": "RFI",
-     "url": "https://www.rfi.fr/en/international/20261203-former-syrian-general-and-assad-adviser-extradited-to-france-over-chemical-attacks"
+     "url": "https://abcnews.com/International/wireStory/russia-summons-uk-french-ambassadors-alleged-macron-burnham-138658515"
     }
    ],
-   "outlets": 3
+   "outlets": 10
   },
   {
-   "id": "2026-12-03-12",
-   "rank": 12,
-   "title": "Trump denies planning to fire ‘smart’ and ‘tough’ defence secretary Hegseth",
-   "summary": "US president says report is ‘false and completely without merit’ as Pentagon chief faces mounting scrutiny.",
+   "id": "2026-12-04-02",
+   "rank": 2,
+   "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+   "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
    "countries": [
     "840",
     "364"
    ],
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/3/trump-denies-planning-to-fire-smart-and-tough-defence-secretary-hegseth?traffic_source=rss"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&amp;at_campaign=rss"
     },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-pete-hegseth-pentagon-replacements-densantis-b3096093.html"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376777/trump-denies-planning-sack-bad-ass-defence-chief-hegseth"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-03-13",
-   "rank": 13,
-   "title": "‘Tragedy’: Rains flood tents, hospitals in Gaza amid Israeli aid curbs",
-   "summary": "Aid pleas go unanswered as Gaza reels from torrential rain, resulting in collapsed shelters and overwhelmed hospitals.",
-   "countries": [
-    "275",
-    "376"
-   ],
-   "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news-analysis/2026/12/3/tragedy-rains-flood-tents-hospitals-in-gaza-amid-israeli-aid-curbs?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss"
     },
     {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/heavy-rain-floods-tents-hospitals-in-war-battered-gaza/article71770524.ece"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261204-ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-over-classified-diaries"
     },
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/video/2026/12/02/heavy-rain-floods-tents-of-displaced-palestinian-families-in-gaza-strip"
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/us-bolton-sentencing-9.7447727?cmp=rss"
     }
    ],
-   "outlets": 3
+   "outlets": 8
   },
   {
-   "id": "2026-12-03-14",
-   "rank": 14,
-   "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
-   "summary": "The sinking of the Halima container ship near a Cuban port last week has been a windfall for residents suffering from the country's severe economic crisis.",
+   "id": "2026-12-04-03",
+   "rank": 3,
+   "title": "Five killed in explosion at Russian nuclear centre, officials say",
+   "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
    "countries": [
-    "192"
+    "643"
    ],
-   "sources": [
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/cubans-brave-sea-authorities-scavenge-goods-sunken-cargo-138623561"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/halima-container-ship-cuba-mariel-b3096034.html"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-03-15",
-   "rank": 15,
-   "title": "Where will Warren Buffett's billions go?",
-   "summary": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
-   "countries": [],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/emergency-at-russias-main-nuclear-research-centre-leaves-five-dead/article71776566.ece"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff"
+    }
+   ],
+   "outlets": 7
+  },
+  {
+   "id": "2026-12-04-04",
+   "rank": 4,
+   "title": "Jet drops leaflets over Havana that call for free elections in Cuba",
+   "summary": "President Miguel Diaz-Canal decried the incident as 'escalating aggression against Cuba' as US denies involvement.",
+   "countries": [
+    "192",
+    "840",
+    "724",
+    "250"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261204-plane-drops-mashed-potatoes-and-independence-leaflets-over-havana"
     },
     {
      "name": "NPR",
-     "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader"
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba"
+    }
+   ],
+   "outlets": 7
+  },
+  {
+   "id": "2026-12-04-05",
+   "rank": 5,
+   "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+   "summary": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
+   "countries": [
+    "862",
+    "724"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/edmundo-gonzalez-widely-recognised-as-venezuelas-presidential-election-winner-returns-from-exile/article71775709.ece"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/video/2026/12/04/venezuela-crowds-welcome-edmundo-gonzalez-home-after-two-years-in-exile"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-04-06",
+   "rank": 6,
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+   "countries": [
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-few-takeaways-from-combative-senate-hearing/article71776103.ece"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/04/trump-says-he-does-not-want-to-lose-nvidia-ceo-jensen-huang"
     },
     {
      "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/warren-buffett-dead-lebron-james-tribute-b3095576.html"
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-jensen-huang-nvidia-hearing-b3096898.html"
     }
    ],
-   "outlets": 3
+   "outlets": 4
   },
   {
-   "id": "2026-12-03-16",
-   "rank": 16,
-   "title": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
-   "summary": "A committee overseeing high-profile security in Britain said the couple did not need more protection, a blow in a long-running battle over safety.",
+   "id": "2026-12-04-07",
+   "rank": 7,
+   "title": "Forensics Student Obsessed With ‘Dexter’ Gets 25-Year Sentence for Murder",
+   "summary": "The student, Benjamin Day, who was fixated with the television series about a serial killer, lured a woman to “a Dexter-style ‘kill room’” in England in 2025, a judge said.",
    "countries": [
     "826"
    ],
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html"
+     "url": "https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html"
     },
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/prince-harry-meghan-request-taxpayer-funded-protection-denied-again/"
+     "url": "https://www.cbsnews.com/news/dexter-murder-benjamin-day-maria-saceanu/"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/world/uk/a-british-forensics-student-obsessed-with-the-tv-show-dexter-is-jailed-for-life-after-murdering-a-woman-in-a-rented-kill-room-the-judge-sets-a-minimum-term-of-25-years-and-eight-months/articleshow/136464536.cms"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/europe/article/3376922/uk-student-20-jailed-murder-inspired-tv-serial-killer-dexter"
     }
    ],
-   "outlets": 2
+   "outlets": 4
   },
   {
-   "id": "2026-12-03-17",
-   "rank": 17,
-   "title": "World's largest wildlife crossing opens in California",
-   "summary": "The bridge aims to reconnect fragmented habitats and protect threatened mountain lions and other wildlife from road collisions.",
+   "id": "2026-12-04-08",
+   "rank": 8,
+   "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+   "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times.",
    "countries": [
     "840"
    ],
    "sources": [
     {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/supreme-court-fort-hood-shooter-execution-9.7448663?cmp=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/us-supreme-court-refuses-to-halt-firing-squad-execution-of-fort-hood-shooter/article71778811.ece"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376938/us-supreme-court-refuses-halt-execution-ford-hood-shooter-nidal-hasan"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-04-09",
+   "rank": 9,
+   "title": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
+   "summary": "Intense negotiations to form a coalition government continue.",
+   "countries": [
+    "376"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coalition-snag/article71774302.ece"
+    },
+    {
      "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/02/worlds-largest-wildlife-crossing-opens-in-california"
+     "url": "https://www.euronews.com/2026/12/04/eisenkot-promises-new-israel-government-next-week-without-netanyahu"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-04-10",
+   "rank": 10,
+   "title": "France returns remains of indigenous South Americans who died in 'human zoo'",
+   "summary": "France has handed back the remains of six indigenous people to French Guiana.",
+   "countries": [
+    "250",
+    "840",
+    "740"
+   ],
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261204-france-returns-remains-of-indigenous-south-americans-who-died-in-human-zoo"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/after-134-years-6-indigenous-people-south-america-138651664"
     },
     {
      "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/wildlife-crossing-los-angeles-mountain-lions-wallis-annenberg-b3095424.html"
+     "url": "https://www.independent.co.uk/news/world/americas/human-zoo-paris-bodies-returned-b3096825.html"
+    },
+    {
+     "name": "RFI",
+     "url": "https://www.rfi.fr/en/france/20261204-remains-of-6-indigenous-guianans-who-died-in-paris-human-zoo-head-home"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-04-11",
+   "rank": 11,
+   "title": "Ex-husband and in-laws of Hong Kong model found guilty of murder",
+   "summary": "The ex-husband and two former in-laws of a Hong Kong model have been found guilty of her murder.",
+   "countries": [
+    "344"
+   ],
+   "sources": [
+    {
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/ex-husband-and-in-laws-of-hong-kong-model-abby-choi-found-guilty-of-murder-13619792"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/abby-choi-murder-ex-husband-in-laws-found-guilty-hong-kong/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/husband-former-laws-hong-kong-socialite-abby-choi-138655461"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/abby-choi-trial-guilty-former-in-laws-9.7447686?cmp=rss"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-04-12",
+   "rank": 12,
+   "title": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
+   "summary": "Having vowed obedience and often financially dependent, monks, nuns, friars and priests are seen as particularly vulnerable to abuse by their superiors.",
+   "countries": [
+    "336"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/vatican-commission-abuse-victims-nuns-friars/"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/vatican-pontifical-commission-abuse-3rd-report-9.7446641?cmp=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/vatican-panel-faults-catholic-church-for-gaslighting-abuse-victims/article71775796.ece"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-04-13",
+   "rank": 13,
+   "title": "Outgoing ECB President Lagarde picked to head World Economic Forum",
+   "summary": "Christine Lagarde is set to accept the offer to chair the WEF and will likely assume her new role in March 2027.",
+   "countries": [
+    "756"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss"
+    },
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/europe/article/3376936/christine-lagarde-elected-next-world-economic-forum-chair"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-04-14",
+   "rank": 14,
+   "title": "US judge says Kennedy Center can close in bump for Trump",
+   "summary": "Renovation of performing arts venue one of several efforts Trump has made to transform US capital in his likeness.",
+   "countries": [
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-kennedy-center-closure-court-ruling-b3097071.html"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376934/us-judge-allows-kennedy-centre-close-trumps-renovations"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-04-15",
+   "rank": 15,
+   "title": "France: Tribute to the victims of the racist attack in the Yvelines",
+   "summary": "Valérie Bossio, the mother of a black Frenchman killed in a racist shooting in Paris's suburbs, on Friday urged an end to what she called the country's \"two-tier nationality\".",
+   "countries": [
+    "250",
+    "036"
+   ],
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261204-france-tribute-to-the-victims-of-the-racist-attack-in-the-yvelines"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/video/2026/12/04/australia-sydney-marks-hanukkah-with-moving-tribute-to-bondi-attack-victims"
+    },
+    {
+     "name": "RFI",
+     "url": "https://www.rfi.fr/en/france/20261204-france-pays-tribute-to-victims-of-racist-attack-trappes-amid-row-over-far-right-presence"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-04-16",
+   "rank": 16,
+   "title": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’",
+   "summary": "Statement after Paris meeting says countries to impose stricter inspections, sanctions, interdictions on oil tankers.",
+   "countries": [
+    "643",
+    "804",
+    "826",
+    "250"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/russia-ukraine-ed-miliband-moscow-paris-b3096901.html"
     }
    ],
    "outlets": 2
   },
   {
-   "id": "2026-12-03-18",
-   "rank": 18,
-   "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-   "summary": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
+   "id": "2026-12-04-17",
+   "rank": 17,
+   "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+   "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
    "countries": [
-    "710"
+    "192",
+    "840"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/122-bodies-found-storage-facility-communal-graves-south-138633421"
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/04/plane-flies-over-cuba-dropping-leaflets-that-challenge-communist-rule/"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-04-18",
+   "rank": 18,
+   "title": "Trump doesn't expect Putin at Florida G20 Summit; Russia to send top official",
+   "summary": "Vladimir Putin last attended a G20 Summit in 2019, and Russia has been largely shunned by the West since the war in Ukraine began nearly five years ago",
+   "countries": [
+    "643",
+    "840",
+    "804",
+    "156"
+   ],
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/trump-doesnt-expect-putin-at-florida-g20-summit-russia-to-send-top-official/article71778694.ece"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376940/putin-set-skip-trump-hosted-g20-summit-florida"
     }
    ],
    "outlets": 2
   }
  ],
  "video": {
-  "edition": "2026-12-03",
-  "file": "videos/2026-12-03.mp4",
-  "title": "LIVE: Nvidia CEO Jensen Huang testifies at Senate hearing on China chips",
-  "credit": "",
-  "storyId": "2026-12-03-01",
+  "edition": "2026-12-04",
+  "file": "videos/2026-12-04.mp4",
+  "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+  "credit": "Satellite view of Burnham-on-Sea, 2026-11-29. Contains modified Copernicus Sentinel data 2026.",
+  "storyId": "2026-12-04-01",
   "tokens": [
-   "nvidia",
-   "ceo",
-   "jensen",
-   "huang",
-   "testifie",
-   "senate",
-   "hearing",
-   "china",
-   "chip"
+   "russia",
+   "claim",
+   "burnham",
+   "macron",
+   "call",
+   "low",
+   "france"
   ]
  },
  "videos": [
+  {
+   "edition": "2026-12-04",
+   "file": "videos/2026-12-04.mp4",
+   "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+   "credit": "Satellite view of Burnham-on-Sea, 2026-11-29. Contains modified Copernicus Sentinel data 2026."
+  },
   {
    "edition": "2026-12-03",
    "file": "videos/2026-12-03.mp4",
@@ -553,11 +563,6 @@
    "edition": "2026-11-27",
    "file": "videos/2026-11-27.mp4",
    "title": "Canada's top court largely upholds Quebec ban on religious symbols for public servants"
-  },
-  {
-   "edition": "2026-11-26",
-   "file": "videos/2026-11-26.mp4",
-   "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility"
   }
  ]
 }
