@@ -1,64 +1,306 @@
 {
- "edition": "2026-12-04",
- "generated": "2026-12-04T21:30:32.321Z",
+ "edition": "2026-12-05",
+ "generated": "2026-12-05T21:18:04.200Z",
  "names": {
+  "124": "Canada",
+  "152": "Chile",
   "156": "China",
   "192": "Cuba",
   "250": "France",
-  "336": "Vatican",
-  "344": "Hong Kong",
+  "270": "Gambia",
+  "360": "Indonesia",
   "364": "Iran",
+  "368": "Iraq",
   "376": "Israel",
+  "380": "Italy",
+  "410": "South Korea",
+  "422": "Lebanon",
+  "512": "Oman",
+  "586": "Pakistan",
+  "634": "Qatar",
   "643": "Russia",
-  "724": "Spain",
-  "740": "Suriname",
-  "756": "Switzerland",
+  "710": "South Africa",
   "804": "Ukraine",
   "826": "United Kingdom",
   "840": "United States",
-  "862": "Venezuela",
-  "036": "Australia"
+  "887": "Yemen",
+  "036": "Australia",
+  "004": "Afghanistan"
  },
  "stories": [
   {
-   "id": "2026-12-04-01",
+   "id": "2026-12-05-01",
    "rank": 1,
-   "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-   "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
    "countries": [
-    "250",
-    "643",
-    "826",
-    "804"
+    "586",
+    "124",
+    "036",
+    "710"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
     },
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake"
+     "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage"
+    }
+   ],
+   "outlets": 14
+  },
+  {
+   "id": "2026-12-05-02",
+   "rank": 2,
+   "title": "US military executes Fort Hood attacker by firing squad",
+   "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+   "countries": [
+    "840",
+    "368",
+    "004"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612?cmp=rss"
+    }
+   ],
+   "outlets": 9
+  },
+  {
+   "id": "2026-12-05-03",
+   "rank": 3,
+   "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+   "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+   "countries": [
+    "840",
+    "364",
+    "512"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz"
+    },
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-rdf"
     },
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/russia-macron-burnham-fake-call-transcript/"
+     "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+    }
+   ],
+   "outlets": 9
+  },
+  {
+   "id": "2026-12-05-04",
+   "rank": 4,
+   "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+   "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+   "countries": [
+    "840",
+    "887"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/trump-picks-waltz-as-press-secretary-despite-signal-chat-scandal"
+    },
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/donald-trump-names-mike-waltz-as-white-house-press-secretary-13620169"
+    }
+   ],
+   "outlets": 9
+  },
+  {
+   "id": "2026-12-05-05",
+   "rank": 5,
+   "title": "Highway tunnel fire in China kills 26, state media reports",
+   "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+   "countries": [
+    "156",
+    "410",
+    "250",
+    "380"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/highway-tunnel-fire-in-china-kills-26-13620181"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/chinese-traffic-tunnel-fire-9.7449414?cmp=rss"
+    }
+   ],
+   "outlets": 7
+  },
+  {
+   "id": "2026-12-05-06",
+   "rank": 6,
+   "title": "Polls close in The Gambia as Adama Barrow seeks third term",
+   "summary": "Economic hardship and stalled democratic reforms weigh on voters.",
+   "countries": [
+    "270"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss"
+    },
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf"
     },
     {
      "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/russia-summons-uk-french-ambassadors-alleged-macron-burnham-138658515"
+     "url": "https://abcnews.com/International/wireStory/gambians-voting-marbles-president-incumbent-barrow-seeking-3rd-138684089"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/gambians-vote-in-presidential-poll-as-incumbent-barrow-seeks-third-term/article71781858.ece"
     }
    ],
-   "outlets": 10
+   "outlets": 6
   },
   {
-   "id": "2026-12-04-02",
-   "rank": 2,
+   "id": "2026-12-05-07",
+   "rank": 7,
+   "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+   "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+   "countries": [
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/mangione-sentence-unitedhealthcare-9.7449441?cmp=rss"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-sentence-brian-thompson-b3097270.html"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-05-08",
+   "rank": 8,
+   "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
+   "summary": "A Canadian pilot dropped leaflets over the Cuban capital, hoping to aid the fall of a government already under intense pressure from Washington.",
+   "countries": [
+    "192",
+    "840",
+    "124"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba"
+    },
+    {
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/trump-claims-cuba-will-soon-be-free-as-plane-drops-leaflets-over-havana-13620153"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/cuba-havana-plane-leaflets-free-elections/"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-05-09",
+   "rank": 9,
+   "title": "Trump renames California forest after film star John Wayne",
+   "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+   "countries": [
+    "840",
+    "152"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/trump-signs-orders-renaming-california-forest-peak-after-john-wayne-airport-dispute/article71780073.ece"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-john-wayne-forest-airport-name-change-b3097315.html"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376952/trump-renames-california-forest-after-john-wayne-following-airport-removal"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-05-10",
+   "rank": 10,
    "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
    "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
    "countries": [
-    "840",
-    "364"
+    "840"
    ],
    "sources": [
     {
@@ -66,464 +308,232 @@
      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261204-ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-over-classified-diaries"
-    },
-    {
      "name": "CBC",
      "url": "https://www.cbc.ca/news/world/us-bolton-sentencing-9.7447727?cmp=rss"
-    }
-   ],
-   "outlets": 8
-  },
-  {
-   "id": "2026-12-04-03",
-   "rank": 3,
-   "title": "Five killed in explosion at Russian nuclear centre, officials say",
-   "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-   "countries": [
-    "643"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708"
     },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/emergency-at-russias-main-nuclear-research-centre-leaves-five-dead/article71776566.ece"
+     "url": "https://www.thehindu.com/news/international/former-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-in-classified-documents-case/article71779882.ece"
     },
     {
      "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff"
-    }
-   ],
-   "outlets": 7
-  },
-  {
-   "id": "2026-12-04-04",
-   "rank": 4,
-   "title": "Jet drops leaflets over Havana that call for free elections in Cuba",
-   "summary": "President Miguel Diaz-Canal decried the incident as 'escalating aggression against Cuba' as US denies involvement.",
-   "countries": [
-    "192",
-    "840",
-    "724",
-    "250"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261204-plane-drops-mashed-potatoes-and-independence-leaflets-over-havana"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba"
-    }
-   ],
-   "outlets": 7
-  },
-  {
-   "id": "2026-12-04-05",
-   "rank": 5,
-   "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
-   "summary": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
-   "countries": [
-    "862",
-    "724"
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/edmundo-gonzalez-widely-recognised-as-venezuelas-presidential-election-winner-returns-from-exile/article71775709.ece"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/video/2026/12/04/venezuela-crowds-welcome-edmundo-gonzalez-home-after-two-years-in-exile"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-04-06",
-   "rank": 6,
-   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-   "countries": [
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-few-takeaways-from-combative-senate-hearing/article71776103.ece"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/04/trump-says-he-does-not-want-to-lose-nvidia-ceo-jensen-huang"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-jensen-huang-nvidia-hearing-b3096898.html"
+     "url": "https://www.euronews.com/2026/12/05/former-us-security-adviser-bolton-sentenced-to-six-months-in-prison"
     }
    ],
    "outlets": 4
   },
   {
-   "id": "2026-12-04-07",
-   "rank": 7,
-   "title": "Forensics Student Obsessed With ‘Dexter’ Gets 25-Year Sentence for Murder",
-   "summary": "The student, Benjamin Day, who was fixated with the television series about a serial killer, lured a woman to “a Dexter-style ‘kill room’” in England in 2025, a judge said.",
+   "id": "2026-12-05-11",
+   "rank": 11,
+   "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
+   "summary": "Escalating protests in Beirut, the Lebanese capital, over recent days have laid bare a simmering dispute over the government’s efforts to disarm the Iran-backed militia.",
    "countries": [
-    "826"
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/dexter-murder-benjamin-day-maria-saceanu/"
-    },
-    {
-     "name": "Times of India",
-     "url": "https://timesofindia.indiatimes.com/world/uk/a-british-forensics-student-obsessed-with-the-tv-show-dexter-is-jailed-for-life-after-murdering-a-woman-in-a-rented-kill-room-the-judge-sets-a-minimum-term-of-25-years-and-eight-months/articleshow/136464536.cms"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/europe/article/3376922/uk-student-20-jailed-murder-inspired-tv-serial-killer-dexter"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-04-08",
-   "rank": 8,
-   "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-   "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times.",
-   "countries": [
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/supreme-court-fort-hood-shooter-execution-9.7448663?cmp=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/us-supreme-court-refuses-to-halt-firing-squad-execution-of-fort-hood-shooter/article71778811.ece"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376938/us-supreme-court-refuses-halt-execution-ford-hood-shooter-nidal-hasan"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-04-09",
-   "rank": 9,
-   "title": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
-   "summary": "Intense negotiations to form a coalition government continue.",
-   "countries": [
+    "422",
+    "364",
     "376"
    ],
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss"
-    },
-    {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html"
+     "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html"
     },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coalition-snag/article71774302.ece"
+     "url": "https://www.thehindu.com/news/international/hezbollah-leader-vows-more-protests-against-lebanese-government/article71781820.ece"
     },
     {
      "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/04/eisenkot-promises-new-israel-government-next-week-without-netanyahu"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-04-10",
-   "rank": 10,
-   "title": "France returns remains of indigenous South Americans who died in 'human zoo'",
-   "summary": "France has handed back the remains of six indigenous people to French Guiana.",
-   "countries": [
-    "250",
-    "840",
-    "740"
-   ],
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261204-france-returns-remains-of-indigenous-south-americans-who-died-in-human-zoo"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/after-134-years-6-indigenous-people-south-america-138651664"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/human-zoo-paris-bodies-returned-b3096825.html"
-    },
-    {
-     "name": "RFI",
-     "url": "https://www.rfi.fr/en/france/20261204-remains-of-6-indigenous-guianans-who-died-in-paris-human-zoo-head-home"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-04-11",
-   "rank": 11,
-   "title": "Ex-husband and in-laws of Hong Kong model found guilty of murder",
-   "summary": "The ex-husband and two former in-laws of a Hong Kong model have been found guilty of her murder.",
-   "countries": [
-    "344"
-   ],
-   "sources": [
-    {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/ex-husband-and-in-laws-of-hong-kong-model-abby-choi-found-guilty-of-murder-13619792"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/abby-choi-murder-ex-husband-in-laws-found-guilty-hong-kong/"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/husband-former-laws-hong-kong-socialite-abby-choi-138655461"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/abby-choi-trial-guilty-former-in-laws-9.7447686?cmp=rss"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-04-12",
-   "rank": 12,
-   "title": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
-   "summary": "Having vowed obedience and often financially dependent, monks, nuns, friars and priests are seen as particularly vulnerable to abuse by their superiors.",
-   "countries": [
-    "336"
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/vatican-commission-abuse-victims-nuns-friars/"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/vatican-pontifical-commission-abuse-3rd-report-9.7446641?cmp=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/vatican-panel-faults-catholic-church-for-gaslighting-abuse-victims/article71775796.ece"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-04-13",
-   "rank": 13,
-   "title": "Outgoing ECB President Lagarde picked to head World Economic Forum",
-   "summary": "Christine Lagarde is set to accept the offer to chair the WEF and will likely assume her new role in March 2027.",
-   "countries": [
-    "756"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss"
-    },
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/europe/article/3376936/christine-lagarde-elected-next-world-economic-forum-chair"
+     "url": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-04-14",
-   "rank": 14,
-   "title": "US judge says Kennedy Center can close in bump for Trump",
-   "summary": "Renovation of performing arts venue one of several efforts Trump has made to transform US capital in his likeness.",
+   "id": "2026-12-05-12",
+   "rank": 12,
+   "title": "ICE officers shoot and critically injure Texas man",
+   "summary": "ICE officers shoot and critically injure Texas man",
    "countries": [
     "840"
    ],
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/ice-officer-shoots-man-in-san-antonio/article71778969.ece"
     },
     {
      "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-kennedy-center-closure-court-ruling-b3097071.html"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376934/us-judge-allows-kennedy-centre-close-trumps-renovations"
+     "url": "https://www.independent.co.uk/news/world/americas/hispanic-honduras-texas-san-antonio-donald-trump-b3097392.html"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-04-15",
-   "rank": 15,
-   "title": "France: Tribute to the victims of the racist attack in the Yvelines",
-   "summary": "Valérie Bossio, the mother of a black Frenchman killed in a racist shooting in Paris's suburbs, on Friday urged an end to what she called the country's \"two-tier nationality\".",
-   "countries": [
-    "250",
-    "036"
-   ],
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261204-france-tribute-to-the-victims-of-the-racist-attack-in-the-yvelines"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/video/2026/12/04/australia-sydney-marks-hanukkah-with-moving-tribute-to-bondi-attack-victims"
-    },
-    {
-     "name": "RFI",
-     "url": "https://www.rfi.fr/en/france/20261204-france-pays-tribute-to-victims-of-racist-attack-trappes-amid-row-over-far-right-presence"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-04-16",
-   "rank": 16,
-   "title": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’",
-   "summary": "Statement after Paris meeting says countries to impose stricter inspections, sanctions, interdictions on oil tankers.",
+   "id": "2026-12-05-13",
+   "rank": 13,
+   "title": "Over 600,000 Russian troops killed in Ukraine since invasion, UK spy agency says",
+   "summary": "MI6 chief says Russia has suffered more than 1.6 million casualties.",
    "countries": [
     "643",
     "804",
     "826",
-    "250"
+    "840",
+    "634"
+   ],
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/russia-pummels-kyiv-ballistic-missiles-killing-2-wounding-138686127"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-uk-mi6-spy-agency-chief-says/article71780720.ece"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376982/over-600000-russian-troops-killed-ukraine-uk-spy-agency-boss"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-05-14",
+   "rank": 14,
+   "title": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
+   "summary": "Head of MI6, Blaise Metreweli, says that only a global effort can contain the dangers at stake.",
+   "countries": [
+    "826",
+    "634"
    ],
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss"
     },
     {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/russia-ukraine-ed-miliband-moscow-paris-b3096901.html"
+     "name": "DW",
+     "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "name": "RFI",
+     "url": "https://www.rfi.fr/en/international/20261205-uk-spy-chief-urges-collective-action-over-ai-peril"
     }
    ],
-   "outlets": 2
+   "outlets": 3
   },
   {
-   "id": "2026-12-04-17",
-   "rank": 17,
-   "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-   "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+   "id": "2026-12-05-15",
+   "rank": 15,
+   "title": "How deadly riots in Indonesia's Papua region unfolded",
+   "summary": "Police say at least 62 people were killed and more than 50 of them were civilians.",
    "countries": [
-    "192",
-    "840"
+    "360"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/independence-claims-cost-of-living-what-sparked-papua-s-unrest-in-indonesia"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/death-toll-rises-62-unrest-indonesias-papua-region-138658932"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-05-16",
+   "rank": 16,
+   "title": "Donald Trump posthumously pardons singer Billie Holiday",
+   "summary": "Donald Trump has handed a posthumous pardon to American jazz singer Billie Holiday for a federal drugs conviction she was given in 1947.",
+   "countries": [
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/donald-trump-posthumously-pardons-singer-billie-holiday-for-1947-drugs-conviction-13620107"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/trump-awards-posthumous-pardon-to-celebrated-singer-billie-holiday-for-federal-drug-conviction/article71779860.ece"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-pardons-billie-holiday-jazz-narcotics-b3097161.html"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-05-17",
+   "rank": 17,
+   "title": "Man United fans block team bus, delaying Coventry match",
+   "summary": "Man United fans blocked the team’s bus from leaving the training ground, delaying their match against Coventry City.",
+   "countries": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss"
     },
     {
      "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/04/plane-flies-over-cuba-dropping-leaflets-that-challenge-communist-rule/"
+     "url": "https://www.washingtonpost.com/world/2026/12/05/roughly-100-protesters-block-manchester-united-bus-delaying-match/"
     }
    ],
    "outlets": 2
   },
   {
-   "id": "2026-12-04-18",
+   "id": "2026-12-05-18",
    "rank": 18,
-   "title": "Trump doesn't expect Putin at Florida G20 Summit; Russia to send top official",
-   "summary": "Vladimir Putin last attended a G20 Summit in 2019, and Russia has been largely shunned by the West since the war in Ukraine began nearly five years ago",
-   "countries": [
-    "643",
-    "840",
-    "804",
-    "156"
-   ],
+   "title": "Former Homeland Security Secretary Kristi Noem’s divorce from husband of 34 years is finalized",
+   "summary": "Former Homeland Security Secretary Kristi Noem's divorce from her husband of 34 years was finalized Thursday",
+   "countries": [],
    "sources": [
     {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/trump-doesnt-expect-putin-at-florida-g20-summit-russia-to-send-top-official/article71778694.ece"
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/kristi-noem-donald-trump-sioux-falls-corey-lewandowski-associated-press-b3097179.html"
     },
     {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376940/putin-set-skip-trump-hosted-g20-summit-florida"
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/world/us/kristi-noem-to-receive-500000-as-divorce-from-husband-of-34-years-gets-finalized-she-will-also-get-120-acre-property-in-castlewood-husband-to-get-sole-ownership-of-familys-insurance-company/articleshow/136489214.cms"
     }
    ],
    "outlets": 2
   }
  ],
  "video": {
-  "edition": "2026-12-04",
-  "file": "videos/2026-12-04.mp4",
-  "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-  "credit": "Satellite view of Burnham-on-Sea, 2026-11-29. Contains modified Copernicus Sentinel data 2026.",
-  "storyId": "2026-12-04-01",
+  "edition": "2026-12-05",
+  "file": "videos/2026-12-05.mp4",
+  "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+  "credit": "",
+  "storyId": "2026-12-05-01",
   "tokens": [
-   "russia",
-   "claim",
-   "burnham",
-   "macron",
-   "call",
-   "low",
-   "france"
+   "foreigner",
+   "among",
+   "eight",
+   "killed",
+   "militant",
+   "attack",
+   "pakistan",
+   "mine"
   ]
  },
  "videos": [
+  {
+   "edition": "2026-12-05",
+   "file": "videos/2026-12-05.mp4",
+   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "credit": ""
+  },
   {
    "edition": "2026-12-04",
    "file": "videos/2026-12-04.mp4",
@@ -558,11 +568,6 @@
    "edition": "2026-11-28",
    "file": "videos/2026-11-28.mp4",
    "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says"
-  },
-  {
-   "edition": "2026-11-27",
-   "file": "videos/2026-11-27.mp4",
-   "title": "Canada's top court largely upholds Quebec ban on religious symbols for public servants"
   }
  ]
 }
