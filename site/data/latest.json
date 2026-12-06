@@ -1,67 +1,95 @@
 {
- "edition": "2026-12-05",
- "generated": "2026-12-05T21:18:04.200Z",
+ "edition": "2026-12-06",
+ "generated": "2026-12-06T21:17:34.928Z",
  "names": {
   "124": "Canada",
-  "152": "Chile",
   "156": "China",
   "192": "Cuba",
   "250": "France",
   "270": "Gambia",
-  "360": "Indonesia",
+  "275": "Palestine",
+  "320": "Guatemala",
+  "356": "India",
   "364": "Iran",
   "368": "Iraq",
   "376": "Israel",
   "380": "Italy",
-  "410": "South Korea",
   "422": "Lebanon",
   "512": "Oman",
   "586": "Pakistan",
   "634": "Qatar",
   "643": "Russia",
-  "710": "South Africa",
+  "682": "Saudi Arabia",
   "804": "Ukraine",
   "826": "United Kingdom",
   "840": "United States",
   "887": "Yemen",
-  "036": "Australia",
-  "004": "Afghanistan"
+  "004": "Afghanistan",
+  "036": "Australia"
  },
  "stories": [
   {
-   "id": "2026-12-05-01",
+   "id": "2026-12-06-01",
    "rank": 1,
-   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-   "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+   "title": "Eisenkot announces new government in Israel",
+   "summary": "Israeli opposition leader and Yashar party chief Gadi Eisenkot has announced the formation of a new emergency government",
    "countries": [
-    "586",
-    "124",
-    "036",
-    "710"
+    "376",
+    "275"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
+    }
+   ],
+   "outlets": 13
+  },
+  {
+   "id": "2026-12-06-02",
+   "rank": 2,
+   "title": "Hamas military chief killed in overnight Gaza strike",
+   "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+   "countries": [
+    "275",
+    "376",
+    "840"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
+     "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage"
+     "url": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/hamas-leader-killed-gaza-strike-israeli-military-9.7449984?cmp=rss"
     }
    ],
-   "outlets": 14
+   "outlets": 11
   },
   {
-   "id": "2026-12-05-02",
-   "rank": 2,
+   "id": "2026-12-06-03",
+   "rank": 3,
    "title": "US military executes Fort Hood attacker by firing squad",
    "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
    "countries": [
@@ -75,23 +103,255 @@
      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss"
-    },
-    {
      "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan"
+     "url": "https://www.france24.com/en/us-army-executes-fort-hood-shooter-nidal-hasan-by-firing-squad"
     },
     {
      "name": "CBC",
      "url": "https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612?cmp=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece"
     }
    ],
-   "outlets": 9
+   "outlets": 7
   },
   {
-   "id": "2026-12-05-03",
-   "rank": 3,
+   "id": "2026-12-06-04",
+   "rank": 4,
+   "title": "Gambian president wins third term in tight election",
+   "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+   "countries": [
+    "270"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count"
+    },
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf"
+    }
+   ],
+   "outlets": 6
+  },
+  {
+   "id": "2026-12-06-05",
+   "rank": 5,
+   "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+   "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+   "countries": [
+    "036"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary"
+    },
+    {
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/thousands-to-gather-at-bondi-beach-on-one-year-anniversary-of-terror-attack-13620666"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/man-arrested-at-bondi-beach-ahead-of-event-marking-shooting-anniversary-police/article71783180.ece"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-06-06",
+   "rank": 6,
+   "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+   "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+   "countries": [
+    "364"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab?traffic_source=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/iran-says-women-can-have-motorbike-licences-must-wear-hijabs/article71784199.ece"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/06/iran-ends-legal-limbo-women-who-use-motorcycles/"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-06-07",
+   "rank": 7,
+   "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+   "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+   "countries": [
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/chuck-schumer-retiring-2028-senate-democrats-9.7449986?cmp=rss"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/chuck-schumer-retirement-age-senator-b3097541.html"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-06-08",
+   "rank": 8,
+   "title": "Surfer dies in shark attack in eastern Australia",
+   "summary": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
+   "countries": [
+    "036",
+    "826"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/human-remains-found-after-shark-attack-on-surfer-in-australia-13620642"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/surfer-dies-suspected-shark-attack-southeastern-australia-officials/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/surfer-killed-suspected-shark-attack-southeastern-australia-138700116"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-06-09",
+   "rank": 9,
+   "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+   "summary": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company.",
+   "countries": [
+    "586",
+    "124",
+    "036"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/canadian-company-suspends-operations-pakistan-mining-project-after-138700000"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-06-10",
+   "rank": 10,
+   "title": "MI6 chief warns of weaponised Russian lies boosted by AI during key election year",
+   "summary": "The UK expects Russia to unleash a barrage of weaponised lies next year in an attempt to create division and undermine democracies across Europe, the head of MI6 has signalled.",
+   "countries": [
+    "643",
+    "826",
+    "634",
+    "804"
+   ],
+   "sources": [
+    {
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/mi6-chief-blaise-metreweli-warns-of-russian-lies-boosted-by-ai-set-to-sway-key-european-elections-13620602"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/british-spy-chief-warns-ai-peril-cyber-disruption-138686880"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable/article71783299.ece"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/05/mi6-chief-warns-cognitive-warfare-increased-threats-by-russia/"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-06-11",
+   "rank": 11,
+   "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+   "summary": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.",
+   "countries": [
+    "887",
+    "682",
+    "364"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/skyscraper-saudi-arabias-capital-hit-attack-claimed-iran-138703931"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/skyscraper-in-saudi-arabias-capital-hit-by-yemens-houthi-rebels/article71784649.ece"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-06-12",
+   "rank": 12,
    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
    "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
    "countries": [
@@ -105,237 +365,62 @@
      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz"
-    },
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-rdf"
-    },
-    {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+     "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/us-military-probes-friendly-fire-in-jet-downed-near-iran-media-reports-say/article71784692.ece"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/middle-east/strait-of-hormuz-us-fighter-jet-shot-down-b3097514.html"
     }
    ],
-   "outlets": 9
+   "outlets": 4
   },
   {
-   "id": "2026-12-05-04",
-   "rank": 4,
-   "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-   "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+   "id": "2026-12-06-13",
+   "rank": 13,
+   "title": "Why are right-wing parties winning more votes in Europe?",
+   "summary": "Vote share for right-wing parties is on the rise across the European Union.",
    "countries": [
-    "840",
-    "887"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/trump-picks-waltz-as-press-secretary-despite-signal-chat-scandal"
-    },
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/donald-trump-names-mike-waltz-as-white-house-press-secretary-13620169"
-    }
-   ],
-   "outlets": 9
-  },
-  {
-   "id": "2026-12-05-05",
-   "rank": 5,
-   "title": "Highway tunnel fire in China kills 26, state media reports",
-   "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
-   "countries": [
-    "156",
-    "410",
-    "250",
-    "380"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/highway-tunnel-fire-in-china-kills-26-13620181"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/chinese-traffic-tunnel-fire-9.7449414?cmp=rss"
-    }
-   ],
-   "outlets": 7
-  },
-  {
-   "id": "2026-12-05-06",
-   "rank": 6,
-   "title": "Polls close in The Gambia as Adama Barrow seeks third term",
-   "summary": "Economic hardship and stalled democratic reforms weigh on voters.",
-   "countries": [
-    "270"
+    "380",
+    "250"
    ],
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss"
     },
     {
-     "name": "DW",
-     "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/meloni-meets-le-pen-the-rise-of-far-right-parties-in-europe"
     },
     {
      "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/gambians-voting-marbles-president-incumbent-barrow-seeking-3rd-138684089"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/gambians-vote-in-presidential-poll-as-incumbent-barrow-seeks-third-term/article71781858.ece"
-    }
-   ],
-   "outlets": 6
-  },
-  {
-   "id": "2026-12-05-07",
-   "rank": 7,
-   "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
-   "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-   "countries": [
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/mangione-sentence-unitedhealthcare-9.7449441?cmp=rss"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-sentence-brian-thompson-b3097270.html"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-05-08",
-   "rank": 8,
-   "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
-   "summary": "A Canadian pilot dropped leaflets over the Cuban capital, hoping to aid the fall of a government already under intense pressure from Washington.",
-   "countries": [
-    "192",
-    "840",
-    "124"
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba"
-    },
-    {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/trump-claims-cuba-will-soon-be-free-as-plane-drops-leaflets-over-havana-13620153"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/cuba-havana-plane-leaflets-free-elections/"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-05-09",
-   "rank": 9,
-   "title": "Trump renames California forest after film star John Wayne",
-   "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
-   "countries": [
-    "840",
-    "152"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/trump-signs-orders-renaming-california-forest-peak-after-john-wayne-airport-dispute/article71780073.ece"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-john-wayne-forest-airport-name-change-b3097315.html"
+     "url": "https://abcnews.com/International/wireStory/le-pen-meets-meloni-rome-europes-conservatives-weigh-138703927"
     },
     {
      "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376952/trump-renames-california-forest-after-john-wayne-following-airport-removal"
+     "url": "https://www.scmp.com/news/world/europe/article/3377040/le-pen-meets-meloni-rome-europes-conservatives-and-far-right-weigh-their-next-moves"
     }
    ],
    "outlets": 4
   },
   {
-   "id": "2026-12-05-10",
-   "rank": 10,
-   "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-   "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-   "countries": [
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/us-bolton-sentencing-9.7447727?cmp=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/former-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-in-classified-documents-case/article71779882.ece"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/05/former-us-security-adviser-bolton-sentenced-to-six-months-in-prison"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-05-11",
-   "rank": 11,
-   "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
-   "summary": "Escalating protests in Beirut, the Lebanese capital, over recent days have laid bare a simmering dispute over the government’s efforts to disarm the Iran-backed militia.",
+   "id": "2026-12-06-14",
+   "rank": 14,
+   "title": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
+   "summary": "Lebanese President Joseph Aoun on Sunday warned against escalation following clashes between pro-Hezbollah protesters and security forces.",
    "countries": [
     "422",
-    "364",
     "376"
    ],
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/hezbollah-vows-to-protest-lebanon-govt-indefinitely-as-violence-flares"
     },
     {
      "name": "The Hindu",
@@ -344,190 +429,139 @@
     {
      "name": "Euronews",
      "url": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/05/hezbollah-leader-vows-more-protests-after-clashes-erupt-across-beirut-over-groups-arms/"
     }
    ],
-   "outlets": 3
+   "outlets": 4
   },
   {
-   "id": "2026-12-05-12",
-   "rank": 12,
-   "title": "ICE officers shoot and critically injure Texas man",
-   "summary": "ICE officers shoot and critically injure Texas man",
-   "countries": [
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/ice-officer-shoots-man-in-san-antonio/article71778969.ece"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/hispanic-honduras-texas-san-antonio-donald-trump-b3097392.html"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-05-13",
-   "rank": 13,
-   "title": "Over 600,000 Russian troops killed in Ukraine since invasion, UK spy agency says",
-   "summary": "MI6 chief says Russia has suffered more than 1.6 million casualties.",
-   "countries": [
-    "643",
-    "804",
-    "826",
-    "840",
-    "634"
-   ],
-   "sources": [
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/russia-pummels-kyiv-ballistic-missiles-killing-2-wounding-138686127"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-uk-mi6-spy-agency-chief-says/article71780720.ece"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376982/over-600000-russian-troops-killed-ukraine-uk-spy-agency-boss"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-05-14",
-   "rank": 14,
-   "title": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
-   "summary": "Head of MI6, Blaise Metreweli, says that only a global effort can contain the dangers at stake.",
-   "countries": [
-    "826",
-    "634"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss"
-    },
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "RFI",
-     "url": "https://www.rfi.fr/en/international/20261205-uk-spy-chief-urges-collective-action-over-ai-peril"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-05-15",
+   "id": "2026-12-06-15",
    "rank": 15,
-   "title": "How deadly riots in Indonesia's Papua region unfolded",
-   "summary": "Police say at least 62 people were killed and more than 50 of them were civilians.",
+   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
    "countries": [
-    "360"
+    "586",
+    "356",
+    "036"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/independence-claims-cost-of-living-what-sparked-papua-s-unrest-in-indonesia"
+     "name": "DW",
+     "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf"
     },
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/death-toll-rises-62-unrest-indonesias-papua-region-138658932"
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack/article71784517.ece"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-05-16",
+   "id": "2026-12-06-16",
    "rank": 16,
-   "title": "Donald Trump posthumously pardons singer Billie Holiday",
-   "summary": "Donald Trump has handed a posthumous pardon to American jazz singer Billie Holiday for a federal drugs conviction she was given in 1947.",
+   "title": "Iran's oil exports will dry out by the end of the year, CIA says",
+   "summary": "CIA Director John Ratcliffe said the oil outside of the U.S.",
    "countries": [
+    "840",
+    "364",
+    "643",
+    "804",
+    "192"
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trumps-strategic-patience-on-iran/article71783033.ece"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/cia-chief-putin-war-russia-ukraine-b3097561.html"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-06-17",
+   "rank": 17,
+   "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+   "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+   "countries": [
+    "156",
     "840"
    ],
    "sources": [
     {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/donald-trump-posthumously-pardons-singer-billie-holiday-for-1947-drugs-conviction-13620107"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/trump-awards-posthumous-pardon-to-celebrated-singer-billie-holiday-for-federal-drug-conviction/article71779860.ece"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-pardons-billie-holiday-jazz-narcotics-b3097161.html"
+     "url": "https://www.independent.co.uk/news/world/americas/brooklyn-bridge-chinese-new-york-english-new-yorker-b3097421.html"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376994/new-yorkers-march-chinese-chef-jacky-liang-who-died-after-teens-beat-him-subway"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-05-17",
-   "rank": 17,
-   "title": "Man United fans block team bus, delaying Coventry match",
-   "summary": "Man United fans blocked the team’s bus from leaving the training ground, delaying their match against Coventry City.",
-   "countries": [],
+   "id": "2026-12-06-18",
+   "rank": 18,
+   "title": "U.S. Embassy issues warning over gang attack threats in Guatemala City",
+   "summary": "The U.S. Embassy said credible intelligence indicated that the MS-13 gang was plotting attacks in several areas of Guatemala's capital.",
+   "countries": [
+    "840",
+    "320"
+   ],
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/guatemala-city-ms-13-gang-attack-warning/"
     },
     {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/05/roughly-100-protesters-block-manchester-united-bus-delaying-match/"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-05-18",
-   "rank": 18,
-   "title": "Former Homeland Security Secretary Kristi Noem’s divorce from husband of 34 years is finalized",
-   "summary": "Former Homeland Security Secretary Kristi Noem's divorce from her husband of 34 years was finalized Thursday",
-   "countries": [],
-   "sources": [
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/us-embassy-warns-violent-gang-planning-attacks-guatemala-138694108"
+    },
     {
      "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/kristi-noem-donald-trump-sioux-falls-corey-lewandowski-associated-press-b3097179.html"
-    },
-    {
-     "name": "Times of India",
-     "url": "https://timesofindia.indiatimes.com/world/us/kristi-noem-to-receive-500000-as-divorce-from-husband-of-34-years-gets-finalized-she-will-also-get-120-acre-property-in-castlewood-husband-to-get-sole-ownership-of-familys-insurance-company/articleshow/136489214.cms"
+     "url": "https://www.independent.co.uk/travel/news-and-advice/guatemala-us-embassy-travel-warning-gang-attacks-b3097457.html"
     }
    ],
-   "outlets": 2
+   "outlets": 3
   }
  ],
  "video": {
-  "edition": "2026-12-05",
-  "file": "videos/2026-12-05.mp4",
-  "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+  "edition": "2026-12-06",
+  "file": "videos/2026-12-06.mp4",
+  "title": "Eisenkot announces new government in Israel",
   "credit": "",
-  "storyId": "2026-12-05-01",
+  "storyId": "2026-12-06-01",
   "tokens": [
-   "foreigner",
-   "among",
-   "eight",
-   "killed",
-   "militant",
-   "attack",
-   "pakistan",
-   "mine"
+   "eisenkot",
+   "announce",
+   "government",
+   "israel"
   ]
  },
  "videos": [
+  {
+   "edition": "2026-12-06",
+   "file": "videos/2026-12-06.mp4",
+   "title": "Eisenkot announces new government in Israel",
+   "credit": ""
+  },
   {
    "edition": "2026-12-05",
    "file": "videos/2026-12-05.mp4",
@@ -563,11 +597,6 @@
    "file": "videos/2026-11-29.mp4",
    "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
    "credit": ""
-  },
-  {
-   "edition": "2026-11-28",
-   "file": "videos/2026-11-28.mp4",
-   "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says"
   }
  ]
 }
