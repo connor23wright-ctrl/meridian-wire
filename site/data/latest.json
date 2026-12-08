@@ -1,327 +1,495 @@
 {
- "edition": "2026-12-06",
- "generated": "2026-12-06T21:17:34.928Z",
+ "edition": "2026-12-08",
+ "generated": "2026-12-08T02:59:40.232Z",
  "names": {
-  "124": "Canada",
   "156": "China",
-  "192": "Cuba",
   "250": "France",
   "270": "Gambia",
   "275": "Palestine",
-  "320": "Guatemala",
-  "356": "India",
+  "276": "Germany",
   "364": "Iran",
-  "368": "Iraq",
   "376": "Israel",
-  "380": "Italy",
-  "422": "Lebanon",
-  "512": "Oman",
-  "586": "Pakistan",
-  "634": "Qatar",
+  "392": "Japan",
+  "458": "Malaysia",
+  "484": "Mexico",
   "643": "Russia",
   "682": "Saudi Arabia",
+  "704": "Vietnam",
   "804": "Ukraine",
   "826": "United Kingdom",
   "840": "United States",
   "887": "Yemen",
-  "004": "Afghanistan",
+  "056": "Belgium",
   "036": "Australia"
  },
  "stories": [
   {
-   "id": "2026-12-06-01",
+   "id": "2026-12-08-01",
    "rank": 1,
-   "title": "Eisenkot announces new government in Israel",
-   "summary": "Israeli opposition leader and Yashar party chief Gadi Eisenkot has announced the formation of a new emergency government",
+   "title": "Belgian murderer swaps clothes with daughter to escape prison",
+   "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
+   "countries": [
+    "056"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/murderer-swaps-places-with-daughter-to-escape-belgian-prison?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/murderer-escapes-prison-swaps-clothes-teen-daughter-belgium/"
+    }
+   ],
+   "outlets": 9
+  },
+  {
+   "id": "2026-12-08-02",
+   "rank": 2,
+   "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+   "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
    "countries": [
     "376",
     "275"
    ],
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government"
+     "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html"
     },
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu"
+     "url": "https://www.france24.com/en/video/20261207-israel-who-is-gadi-eisenkot"
     },
     {
      "name": "NPR",
-     "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
+     "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
     }
    ],
-   "outlets": 13
+   "outlets": 9
   },
   {
-   "id": "2026-12-06-02",
-   "rank": 2,
-   "title": "Hamas military chief killed in overnight Gaza strike",
-   "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+   "id": "2026-12-08-03",
+   "rank": 3,
+   "title": "What we know about New York subway killing of chef Liang Jie Cai",
+   "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
    "countries": [
-    "275",
-    "376",
+    "156",
     "840"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike"
+     "url": "https://www.france24.com/en/americas/20261207-three-teens-indicted-over-killing-of-chinese-chef-in-new-york"
     },
     {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/hamas-leader-killed-gaza-strike-israeli-military-9.7449984?cmp=rss"
-    }
-   ],
-   "outlets": 11
-  },
-  {
-   "id": "2026-12-06-03",
-   "rank": 3,
-   "title": "US military executes Fort Hood attacker by firing squad",
-   "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-   "countries": [
-    "840",
-    "368",
-    "004"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/us-army-executes-fort-hood-shooter-nidal-hasan-by-firing-squad"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612?cmp=rss"
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/boy-17-indicted-over-killing-of-chinese-chef-after-thousands-strong-protest-and-donald-trumps-offer-to-nyc-13621360"
     },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece"
-    }
-   ],
-   "outlets": 7
-  },
-  {
-   "id": "2026-12-06-04",
-   "rank": 4,
-   "title": "Gambian president wins third term in tight election",
-   "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
-   "countries": [
-    "270"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count"
-    },
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf"
+     "url": "https://www.thehindu.com/news/international/subway-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing/article71788660.ece"
     }
    ],
    "outlets": 6
   },
   {
-   "id": "2026-12-06-05",
-   "rank": 5,
-   "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-   "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-   "countries": [
-    "036"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary"
-    },
-    {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/thousands-to-gather-at-bondi-beach-on-one-year-anniversary-of-terror-attack-13620666"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/man-arrested-at-bondi-beach-ahead-of-event-marking-shooting-anniversary-police/article71783180.ece"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-06-06",
-   "rank": 6,
-   "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
-   "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
-   "countries": [
-    "364"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab?traffic_source=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/iran-says-women-can-have-motorbike-licences-must-wear-hijabs/article71784199.ece"
-    },
-    {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/06/iran-ends-legal-limbo-women-who-use-motorcycles/"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-06-07",
-   "rank": 7,
-   "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-   "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+   "id": "2026-12-08-04",
+   "rank": 4,
+   "title": "White House uses $300m in settlement funds for Trump's DC projects",
+   "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
    "countries": [
     "840"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss"
     },
     {
      "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/chuck-schumer-retiring-2028-senate-democrats-9.7449986?cmp=rss"
+     "url": "https://www.cbc.ca/news/world/trump-construction-tiktok-funds-vance-9.7451484?cmp=rss"
     },
     {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/chuck-schumer-retirement-age-senator-b3097541.html"
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/trump-plans-to-use-money-from-tiktok-settlement-to-fund-giant-arch/article71789057.ece"
     }
    ],
-   "outlets": 5
+   "outlets": 6
   },
   {
-   "id": "2026-12-06-08",
-   "rank": 8,
-   "title": "Surfer dies in shark attack in eastern Australia",
-   "summary": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
+   "id": "2026-12-08-05",
+   "rank": 5,
+   "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+   "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
    "countries": [
-    "036",
-    "826"
+    "458"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "Sky News",
-     "url": "https://news.sky.com/story/human-remains-found-after-shark-attack-on-surfer-in-australia-13620642"
+     "url": "https://news.sky.com/story/search-for-malaysia-airlines-flight-mh370-resumes-12-years-after-disappearance-13621082"
     },
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/surfer-dies-suspected-shark-attack-southeastern-australia-officials/"
+     "url": "https://www.cbsnews.com/news/malaysia-airlines-mh370-search-continues/"
     },
     {
      "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/surfer-killed-suspected-shark-attack-southeastern-australia-138700116"
+     "url": "https://abcnews.com/International/wireStory/malaysia-resumes-search-missing-mh370-airliner-138716145"
     }
    ],
    "outlets": 5
   },
   {
-   "id": "2026-12-06-09",
-   "rank": 9,
-   "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-   "summary": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company.",
+   "id": "2026-12-08-06",
+   "rank": 6,
+   "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+   "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
    "countries": [
-    "586",
-    "124",
-    "036"
+    "250"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261207-notre-dame-s-new-stained-glass-windows-seen-as-a-legacy-of-emmanuel-macron"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/notre-dame-unveils-vivid-modern-stained-glass-windows-138717880"
+    },
+    {
+     "name": "RFI",
+     "url": "https://www.rfi.fr/en/france/20261207-notre-dame-cathedral-in-paris-unveils-controversial-new-stained-glass-windows"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-08-07",
+   "rank": 7,
+   "title": "NASA reveals breathtaking first images from Roman Space Telescope",
+   "summary": "NASA has released the first images from its Roman Space Telescope, showing the Milky Way's heart and distant galaxies.",
+   "countries": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261207-nasa-roman-space-telescope-universe-images"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/science/nancy-grace-roman-first-images-9.7450875?cmp=rss"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377212/universe-supersized-nasa-releases-first-images-new-roman-space-telescope"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-08-08",
+   "rank": 8,
+   "title": "Zelensky: Russia 'now at its weakest on the battlefield in years' as UK pledges long-range missiles",
+   "summary": "Ukrainian President Volodymyr Zelensky said in London on Monday that Russia was \"now at its weakest on the battlefield in years\", as he urged the United States to put pressure on Moscow to end the war.",
+   "countries": [
+    "804",
+    "826",
+    "643",
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/russia-plans-increase-hybrid-attacks-europe-zelenskyy-uk-138716574"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-tells-zelenskyy/article71788680.ece"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/europe/article/3377190/uk-supply-ukraine-more-long-range-missiles-burnham-says-during-zelensky-visit"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-08-09",
+   "rank": 9,
+   "title": "A New Israeli Government?",
+   "summary": "Gadi Eisenkot says he has formed a coalition to replace Benjamin Netanyahu, but ultra-Orthodox and Arab parties make the math tricky.",
+   "countries": [
+    "376",
+    "275"
    ],
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
+     "url": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html"
     },
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/"
+     "url": "https://www.cbsnews.com/news/israel-gadi-eisenkot-new-government-netanyahu/"
     },
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/canadian-company-suspends-operations-pakistan-mining-project-after-138700000"
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/gaza-eisenkot-israeli-government-9.7451082?cmp=rss"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/middle-east/eisenkot-israel-government-formation-netanyahu-b3097647.html"
     }
    ],
-   "outlets": 5
+   "outlets": 4
   },
   {
-   "id": "2026-12-06-10",
+   "id": "2026-12-08-10",
    "rank": 10,
-   "title": "MI6 chief warns of weaponised Russian lies boosted by AI during key election year",
-   "summary": "The UK expects Russia to unleash a barrage of weaponised lies next year in an attempt to create division and undermine democracies across Europe, the head of MI6 has signalled.",
+   "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+   "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
    "countries": [
-    "643",
-    "826",
-    "634",
-    "804"
+    "840"
    ],
    "sources": [
     {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/mi6-chief-blaise-metreweli-warns-of-russian-lies-boosted-by-ai-set-to-sway-key-european-elections-13620602"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/british-spy-chief-warns-ai-peril-cyber-disruption-138686880"
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/business/tesla-spacex-merger-talks-fail-9.7451043?cmp=rss"
     },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable/article71783299.ece"
+     "url": "https://www.thehindu.com/news/international/spacex-tesla-terminated-discussions-on-merger/article71787106.ece"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377187/tesla-spacex-end-mega-merger-talks-over-valuation-deadlock"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-08-11",
+   "rank": 11,
+   "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
+   "summary": "The defendant was accused of multiple crimes online, including coercing a 13-year-old to take his own life while live-streaming.",
+   "countries": [
+    "276",
+    "364",
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/court-sentences-german-iranian-man-9-12-years-138717540"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/german-court-gives-9-12-year-sentence-in-white-tiger-online-murder-case/article71786709.ece"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/europe/article/3377168/germany-jails-man-murder-white-tiger-online-sadism-case"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-08-12",
+   "rank": 12,
+   "title": "Alice Huang under DOJ investigation amid affair with Nvidia CEO Jensen Huang",
+   "summary": "The Justice Department is investigating Alice Huang, the former Megaspeed executive who had an affair with Nvidia CEO Jensen Huang, for potential foreign agent violations, sources told CBS News.",
+   "countries": [
+    "840",
+    "156"
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/video/alice-huang-under-doj-investigation-amid-affair-with-nvidia-ceo-jensen-huang/"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/nvidia-lawsuit-shareholder-jensen-huang-b3098385.html"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377195/us-told-nvidias-jensen-huang-he-not-under-investigation-vance-says"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-08-13",
+   "rank": 13,
+   "title": "One of last WW2 Navajo Code Talkers dies",
+   "summary": "Thomas Begay was one of hundreds of Navajo men who used their language to create and deploy a code the Japanese could not crack.",
+   "countries": [
+    "392",
+    "484",
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/thomas-begay-navajo-code-talker-b3097782.html"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/world/us/thomas-begay-one-of-the-last-surviving-navajo-code-talkers-from-wwii-dies/articleshow/136545440.cms"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-08-14",
+   "rank": 14,
+   "title": "What do Australian teenagers think of the social media ban one year on?",
+   "summary": "The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.",
+   "countries": [
+    "826",
+    "036"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/europe/article/3377202/uk-social-media-ban-children-under-16-set-come-force-may"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-08-15",
+   "rank": 15,
+   "title": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the U.S. into WWII",
+   "summary": "Americans are marking the 85th anniversary of Japan’s surprise attack on U.S.",
+   "countries": [
+    "840",
+    "392"
+   ],
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/americans-observe-the-85th-anniversary-of-pearl-harbor-attack-that-thrust-the-us-into-wwii/article71785890.ece"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/pearl-harbor-85-anniversary-survivors-b3097978.html"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377196/americans-observe-85th-anniversary-pearl-harbour-attack-thrust-us-wwii"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-08-16",
+   "rank": 16,
+   "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
+   "summary": "Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course.",
+   "countries": [
+    "704",
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/vietnam-publishes-920-million-trump-tower-plans-for-hanoi/article71786462.ece"
     },
     {
      "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/05/mi6-chief-warns-cognitive-warfare-increased-threats-by-russia/"
+     "url": "https://www.washingtonpost.com/world/2026/12/07/vietnam-announces-new-86-story-trump-tower-hanoi/"
     }
    ],
-   "outlets": 5
+   "outlets": 3
   },
   {
-   "id": "2026-12-06-11",
-   "rank": 11,
+   "id": "2026-12-08-17",
+   "rank": 17,
+   "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
+   "summary": "Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation.",
+   "countries": [
+    "270"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/president-adama-barrow-secures-controversial-term-gambias-election-138706623"
+    },
+    {
+     "name": "RFI",
+     "url": "https://www.rfi.fr/en/africa/20261207-gambia-s-adama-barrow-wins-third-term-as-president"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-08-18",
+   "rank": 18,
    "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
    "summary": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.",
    "countries": [
@@ -335,227 +503,36 @@
      "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html"
     },
     {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/skyscraper-saudi-arabias-capital-hit-attack-claimed-iran-138703931"
-    },
-    {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/skyscraper-in-saudi-arabias-capital-hit-by-yemens-houthi-rebels/article71784649.ece"
+     "url": "https://www.thehindu.com/news/international/yemens-houthis-say-saudi-strikes-kill-eight-after-riyadh-skyscraper-hit/article71788659.ece"
     }
    ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-06-12",
-   "rank": 12,
-   "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-   "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-   "countries": [
-    "840",
-    "364",
-    "512"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/us-military-probes-friendly-fire-in-jet-downed-near-iran-media-reports-say/article71784692.ece"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/middle-east/strait-of-hormuz-us-fighter-jet-shot-down-b3097514.html"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-06-13",
-   "rank": 13,
-   "title": "Why are right-wing parties winning more votes in Europe?",
-   "summary": "Vote share for right-wing parties is on the rise across the European Union.",
-   "countries": [
-    "380",
-    "250"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/meloni-meets-le-pen-the-rise-of-far-right-parties-in-europe"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/le-pen-meets-meloni-rome-europes-conservatives-weigh-138703927"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/europe/article/3377040/le-pen-meets-meloni-rome-europes-conservatives-and-far-right-weigh-their-next-moves"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-06-14",
-   "rank": 14,
-   "title": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
-   "summary": "Lebanese President Joseph Aoun on Sunday warned against escalation following clashes between pro-Hezbollah protesters and security forces.",
-   "countries": [
-    "422",
-    "376"
-   ],
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/hezbollah-vows-to-protest-lebanon-govt-indefinitely-as-violence-flares"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/hezbollah-leader-vows-more-protests-against-lebanese-government/article71781820.ece"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca"
-    },
-    {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/05/hezbollah-leader-vows-more-protests-after-clashes-erupt-across-beirut-over-groups-arms/"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-06-15",
-   "rank": 15,
-   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-   "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-   "countries": [
-    "586",
-    "356",
-    "036"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack/article71784517.ece"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-06-16",
-   "rank": 16,
-   "title": "Iran's oil exports will dry out by the end of the year, CIA says",
-   "summary": "CIA Director John Ratcliffe said the oil outside of the U.S.",
-   "countries": [
-    "840",
-    "364",
-    "643",
-    "804",
-    "192"
-   ],
-   "sources": [
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trumps-strategic-patience-on-iran/article71783033.ece"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/cia-chief-putin-war-russia-ukraine-b3097561.html"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-06-17",
-   "rank": 17,
-   "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-   "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-   "countries": [
-    "156",
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/brooklyn-bridge-chinese-new-york-english-new-yorker-b3097421.html"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376994/new-yorkers-march-chinese-chef-jacky-liang-who-died-after-teens-beat-him-subway"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-06-18",
-   "rank": 18,
-   "title": "U.S. Embassy issues warning over gang attack threats in Guatemala City",
-   "summary": "The U.S. Embassy said credible intelligence indicated that the MS-13 gang was plotting attacks in several areas of Guatemala's capital.",
-   "countries": [
-    "840",
-    "320"
-   ],
-   "sources": [
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/guatemala-city-ms-13-gang-attack-warning/"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/us-embassy-warns-violent-gang-planning-attacks-guatemala-138694108"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/travel/news-and-advice/guatemala-us-embassy-travel-warning-gang-attacks-b3097457.html"
-    }
-   ],
-   "outlets": 3
+   "outlets": 2
   }
  ],
  "video": {
-  "edition": "2026-12-06",
-  "file": "videos/2026-12-06.mp4",
-  "title": "Eisenkot announces new government in Israel",
-  "credit": "",
-  "storyId": "2026-12-06-01",
+  "edition": "2026-12-08",
+  "file": "videos/2026-12-08.mp4",
+  "title": "Belgian murderer swaps clothes with daughter to escape prison",
+  "credit": "Satellite view of Brussels, 2026-11-27. Contains modified Copernicus Sentinel data 2026.",
+  "storyId": "2026-12-08-01",
   "tokens": [
-   "eisenkot",
-   "announce",
-   "government",
-   "israel"
+   "belgian",
+   "murderer",
+   "swap",
+   "clothe",
+   "daughter",
+   "escape",
+   "prison"
   ]
  },
  "videos": [
+  {
+   "edition": "2026-12-08",
+   "file": "videos/2026-12-08.mp4",
+   "title": "Belgian murderer swaps clothes with daughter to escape prison",
+   "credit": "Satellite view of Brussels, 2026-11-27. Contains modified Copernicus Sentinel data 2026."
+  },
   {
    "edition": "2026-12-06",
    "file": "videos/2026-12-06.mp4",
@@ -590,12 +567,6 @@
    "edition": "2026-12-01",
    "file": "videos/2026-12-01.mp4",
    "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-   "credit": ""
-  },
-  {
-   "edition": "2026-11-29",
-   "file": "videos/2026-11-29.mp4",
-   "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
    "credit": ""
   }
  ]
