@@ -1,117 +1,293 @@
 {
- "edition": "2026-12-08",
- "generated": "2026-12-08T02:59:40.232Z",
+ "edition": "2026-12-09",
+ "generated": "2026-12-09T00:05:27.505Z",
  "names": {
   "156": "China",
-  "250": "France",
-  "270": "Gambia",
-  "275": "Palestine",
+  "158": "Taiwan",
+  "192": "Cuba",
+  "231": "Ethiopia",
   "276": "Germany",
-  "364": "Iran",
+  "344": "Hong Kong",
   "376": "Israel",
-  "392": "Japan",
+  "404": "Kenya",
   "458": "Malaysia",
-  "484": "Mexico",
+  "586": "Pakistan",
+  "604": "Peru",
   "643": "Russia",
-  "682": "Saudi Arabia",
-  "704": "Vietnam",
+  "702": "Singapore",
+  "760": "Syria",
   "804": "Ukraine",
   "826": "United Kingdom",
   "840": "United States",
-  "887": "Yemen",
   "056": "Belgium",
-  "036": "Australia"
+  "036": "Australia",
+  "004": "Afghanistan"
  },
  "stories": [
   {
-   "id": "2026-12-08-01",
+   "id": "2026-12-09-01",
    "rank": 1,
-   "title": "Belgian murderer swaps clothes with daughter to escape prison",
-   "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
+   "title": "Far right takes power in German state for first time since World War Two",
+   "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
    "countries": [
-    "056"
+    "276",
+    "840",
+    "643"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/7/murderer-swaps-places-with-daughter-to-escape-belgian-prison?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/murderer-escapes-prison-swaps-clothes-teen-daughter-belgium/"
-    }
-   ],
-   "outlets": 9
-  },
-  {
-   "id": "2026-12-08-02",
-   "rank": 2,
-   "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-   "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-   "countries": [
-    "376",
-    "275"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html"
+     "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html"
     },
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261207-israel-who-is-gadi-eisenkot"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
+     "url": "https://www.france24.com/en/afd-forms-germany-s-first-far-right-state-govt-since-world-war-ii"
     }
    ],
-   "outlets": 9
+   "outlets": 14
   },
   {
-   "id": "2026-12-08-03",
-   "rank": 3,
-   "title": "What we know about New York subway killing of chef Liang Jie Cai",
-   "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+   "id": "2026-12-09-02",
+   "rank": 2,
+   "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+   "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
    "countries": [
     "156",
-    "840"
+    "840",
+    "458"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261207-three-teens-indicted-over-killing-of-chinese-chef-in-new-york"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss"
     },
     {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/boy-17-indicted-over-killing-of-chinese-chef-after-thousands-strong-protest-and-donald-trumps-offer-to-nyc-13621360"
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/new-york-subway-attack-chinese-man-9.7450727?cmp=rss"
     },
     {
      "name": "The Hindu",
      "url": "https://www.thehindu.com/news/international/subway-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing/article71788660.ece"
     }
    ],
+   "outlets": 8
+  },
+  {
+   "id": "2026-12-09-03",
+   "rank": 3,
+   "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+   "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+   "countries": [
+    "156",
+    "840",
+    "702",
+    "158"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html"
+    },
+    {
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-13621512"
+    }
+   ],
+   "outlets": 8
+  },
+  {
+   "id": "2026-12-09-04",
+   "rank": 4,
+   "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+   "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+   "countries": [
+    "840",
+    "804"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown/"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/us-defence-memo-shutdown-ukraine-war-9.7452167?cmp=rss"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down"
+    }
+   ],
    "outlets": 6
   },
   {
-   "id": "2026-12-08-04",
-   "rank": 4,
+   "id": "2026-12-09-05",
+   "rank": 5,
+   "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+   "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+   "countries": [
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261208-alexandria-ocasio-cortez-announces-run-for-us-senate"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/aoc-senate-run-bid-2028-9.7452271?cmp=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/ocasio-cortez-says-she-will-run-for-us-senate-in-2028/article71791815.ece"
+    }
+   ],
+   "outlets": 6
+  },
+  {
+   "id": "2026-12-09-06",
+   "rank": 6,
+   "title": "Convicted murderer escapes Belgian prison dressed as her daughter",
+   "summary": "A manhunt is underway in Belgium for a convicted murderer who escaped prison after swapping places with her daughter.",
+   "countries": [
+    "056"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/convicted-murderer-escapes-belgian-prison-dressed-as-her-daughter?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html"
+    },
+    {
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/murderer-escapes-prison-in-belgium-after-swapping-clothes-with-daughter-13621378"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/murderer-escapes-prison-swaps-clothes-teen-daughter-belgium/"
+    }
+   ],
+   "outlets": 6
+  },
+  {
+   "id": "2026-12-09-07",
+   "rank": 7,
+   "title": "Syrians celebrate two years since ouster of Assad dynasty",
+   "summary": "Syrians face poverty as international promises of investment remain unfulfilled.",
+   "countries": [
+    "760"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261208-syrians-brave-winter-cold-to-celebrate-two-years-since-assad-s-fall"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/syria-joyful-crowds-mark-2-years-assads-fall-138754379"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/08/celebrations-and-uncertainty-syria-two-years-after-assads-fall"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-09-08",
+   "rank": 8,
+   "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+   "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+   "countries": [
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/culture/20261208-prolific-comic-book-artist-and-filmmaker-frank-miller-dies-age-69"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/entertainment/frank-miller-dead-comic-book-9.7452875?cmp=rss"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377351/frank-miller-comics-icon-behind-batman-dark-knight-returns-and-sin-city-dies-69"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-09-09",
+   "rank": 9,
+   "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+   "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+   "countries": [
+    "231",
+    "604"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/ethiopian-athletics-mourns-steeplechase-medalist-frehiwot-gesese-found-138751360"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/sport/olympics/frehiwot-gesese-ethiopian-athlete-death-b3098508.html"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-09/ethiopian-runner-frehiwot-gesese-dead-husband-main-suspect/107477954"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-09-10",
+   "rank": 10,
    "title": "White House uses $300m in settlement funds for Trump's DC projects",
    "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
    "countries": [
@@ -123,415 +299,227 @@
      "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/trump-construction-tiktok-funds-vance-9.7451484?cmp=rss"
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors"
     },
     {
      "name": "The Hindu",
      "url": "https://www.thehindu.com/news/international/trump-plans-to-use-money-from-tiktok-settlement-to-fund-giant-arch/article71789057.ece"
-    }
-   ],
-   "outlets": 6
-  },
-  {
-   "id": "2026-12-08-05",
-   "rank": 5,
-   "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-   "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
-   "countries": [
-    "458"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/search-for-malaysia-airlines-flight-mh370-resumes-12-years-after-disappearance-13621082"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/malaysia-airlines-mh370-search-continues/"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/malaysia-resumes-search-missing-mh370-airliner-138716145"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-08-06",
-   "rank": 6,
-   "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
-   "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
-   "countries": [
-    "250"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261207-notre-dame-s-new-stained-glass-windows-seen-as-a-legacy-of-emmanuel-macron"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/notre-dame-unveils-vivid-modern-stained-glass-windows-138717880"
-    },
-    {
-     "name": "RFI",
-     "url": "https://www.rfi.fr/en/france/20261207-notre-dame-cathedral-in-paris-unveils-controversial-new-stained-glass-windows"
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/08/trump-to-use-300mn-tiktok-settlement-to-fund-construction-of-triumphal-arch-in-washington"
     }
    ],
    "outlets": 4
   },
   {
-   "id": "2026-12-08-07",
-   "rank": 7,
-   "title": "NASA reveals breathtaking first images from Roman Space Telescope",
-   "summary": "NASA has released the first images from its Roman Space Telescope, showing the Milky Way's heart and distant galaxies.",
-   "countries": [],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261207-nasa-roman-space-telescope-universe-images"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/science/nancy-grace-roman-first-images-9.7450875?cmp=rss"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377212/universe-supersized-nasa-releases-first-images-new-roman-space-telescope"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-08-08",
-   "rank": 8,
-   "title": "Zelensky: Russia 'now at its weakest on the battlefield in years' as UK pledges long-range missiles",
-   "summary": "Ukrainian President Volodymyr Zelensky said in London on Monday that Russia was \"now at its weakest on the battlefield in years\", as he urged the United States to put pressure on Moscow to end the war.",
+   "id": "2026-12-09-11",
+   "rank": 11,
+   "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+   "summary": "The court found the Kenyan government in breach of public participation and data protection rules.",
    "countries": [
-    "804",
-    "826",
-    "643",
+    "404",
     "840"
    ],
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&amp;at_campaign=rss"
     },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/russia-plans-increase-hybrid-attacks-europe-zelenskyy-uk-138716574"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-tells-zelenskyy/article71788680.ece"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/europe/article/3377190/uk-supply-ukraine-more-long-range-missiles-burnham-says-during-zelensky-visit"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-08-09",
-   "rank": 9,
-   "title": "A New Israeli Government?",
-   "summary": "Gadi Eisenkot says he has formed a coalition to replace Benjamin Netanyahu, but ultra-Orthodox and Arab parties make the math tricky.",
-   "countries": [
-    "376",
-    "275"
-   ],
-   "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/israel-gadi-eisenkot-new-government-netanyahu/"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/gaza-eisenkot-israeli-government-9.7451082?cmp=rss"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/middle-east/eisenkot-israel-government-formation-netanyahu-b3097647.html"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-08-10",
-   "rank": 10,
-   "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-   "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
-   "countries": [
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/business/tesla-spacex-merger-talks-fail-9.7451043?cmp=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/spacex-tesla-terminated-discussions-on-merger/article71787106.ece"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377187/tesla-spacex-end-mega-merger-talks-over-valuation-deadlock"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-08-11",
-   "rank": 11,
-   "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
-   "summary": "The defendant was accused of multiple crimes online, including coercing a 13-year-old to take his own life while live-streaming.",
-   "countries": [
-    "276",
-    "364",
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html"
     },
     {
      "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/court-sentences-german-iranian-man-9-12-years-138717540"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/german-court-gives-9-12-year-sentence-in-white-tiger-online-murder-case/article71786709.ece"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/europe/article/3377168/germany-jails-man-murder-white-tiger-online-sadism-case"
+     "url": "https://abcnews.com/International/wireStory/kenyan-court-nullifies-25bn-america-health-deal-138747785"
     }
    ],
-   "outlets": 4
+   "outlets": 3
   },
   {
-   "id": "2026-12-08-12",
+   "id": "2026-12-09-12",
    "rank": 12,
-   "title": "Alice Huang under DOJ investigation amid affair with Nvidia CEO Jensen Huang",
-   "summary": "The Justice Department is investigating Alice Huang, the former Megaspeed executive who had an affair with Nvidia CEO Jensen Huang, for potential foreign agent violations, sources told CBS News.",
+   "title": "Australian police charge accountant with spying for China",
+   "summary": "A Sydney man has been arrested for allegedly spying for China's intelligence agency.",
    "countries": [
-    "840",
-    "156"
+    "156",
+    "036",
+    "344"
    ],
    "sources": [
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/video/alice-huang-under-doj-investigation-amid-affair-with-nvidia-ceo-jensen-huang/"
+     "name": "DW",
+     "url": "https://www.dw.com/en/australian-police-charge-accountant-with-spying-for-china/a-80164690?maca=en-rss-en-world-4025-rdf"
     },
     {
      "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/nvidia-lawsuit-shareholder-jensen-huang-b3098385.html"
+     "url": "https://www.independent.co.uk/news/world/australasia/australia-arrest-sydney-man-china-spying-b3098500.html"
     },
     {
      "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377195/us-told-nvidias-jensen-huang-he-not-under-investigation-vance-says"
+     "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3377017/5-dividends-apecs-china-year-bringing-hong-kong"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-08-13",
+   "id": "2026-12-09-13",
    "rank": 13,
-   "title": "One of last WW2 Navajo Code Talkers dies",
-   "summary": "Thomas Begay was one of hundreds of Navajo men who used their language to create and deploy a code the Japanese could not crack.",
+   "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+   "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
    "countries": [
-    "392",
-    "484",
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/thomas-begay-navajo-code-talker-b3097782.html"
-    },
-    {
-     "name": "Times of India",
-     "url": "https://timesofindia.indiatimes.com/world/us/thomas-begay-one-of-the-last-surviving-navajo-code-talkers-from-wwii-dies/articleshow/136545440.cms"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-08-14",
-   "rank": 14,
-   "title": "What do Australian teenagers think of the social media ban one year on?",
-   "summary": "The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.",
-   "countries": [
-    "826",
     "036"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/europe/article/3377202/uk-social-media-ban-children-under-16-set-come-force-may"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-08-15",
-   "rank": 15,
-   "title": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the U.S. into WWII",
-   "summary": "Americans are marking the 85th anniversary of Japan’s surprise attack on U.S.",
-   "countries": [
-    "840",
-    "392"
-   ],
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/americans-observe-the-85th-anniversary-of-pearl-harbor-attack-that-thrust-the-us-into-wwii/article71785890.ece"
+     "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/pearl-harbor-85-anniversary-survivors-b3097978.html"
+     "url": "https://www.independent.co.uk/news/world/australasia/australia-post-hacked-cyber-attack-woolworths-b3098759.html"
     },
     {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377196/americans-observe-85th-anniversary-pearl-harbour-attack-thrust-us-wwii"
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-08-16",
-   "rank": 16,
-   "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
-   "summary": "Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course.",
+   "id": "2026-12-09-14",
+   "rank": 14,
+   "title": "Ukraine's Zelensky urges US pressure on Russia as Trump threatens more funding cuts",
+   "summary": "Ukrainian President Volodymyr Zelensky urged the United States on Monday to put pressure on Moscow to end the war in his country, as Donald Trump threatened to slash aid for Kyiv in the latest sign of strained…",
    "countries": [
-    "704",
+    "804",
+    "840",
+    "643"
+   ],
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/zelensky-trump-russia-launch-drones-us-b3098959.html"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-09-15",
+   "rank": 15,
+   "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+   "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+   "countries": [
+    "156",
+    "376",
     "840"
    ],
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/video/inside-nvidias-secret-agreement-with-china/"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-09-16",
+   "rank": 16,
+   "title": "Afghanistan says it struck targets in Pakistan’s Balochistan in retaliation for airstrikes",
+   "summary": "Afghanistan’s ​Defence Ministry said the strikes ‌targeted a facility linked to Pakistan’s Inter-Services Intelligence agency in the Nushki area of Balochistan province",
+   "countries": [
+    "586",
+    "004"
+   ],
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/afghanistan-strikes-pakistans-balochistan-in-retaliation-for-airstrikes/article71793274.ece"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3377356/afghanistan-says-it-hit-targets-pakistans-balochistan-row-over-mine-attack-deepens"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-09-17",
+   "rank": 17,
+   "title": "Cuba calls on US to prevent unauthorized incursions into its airspace",
+   "summary": "Cuba demands the United States enforce aviation regulations after a pilot flew over Havana, dropping leaflets calling for free elections and other rights",
+   "countries": [
+    "192",
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/cuba-calls-us-prevent-unauthorized-incursions-airspace-138763864"
     },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/vietnam-publishes-920-million-trump-tower-plans-for-hanoi/article71786462.ece"
-    },
-    {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/07/vietnam-announces-new-86-story-trump-tower-hanoi/"
+     "url": "https://www.thehindu.com/news/international/cuba-calls-on-us-to-prevent-unauthorised-incursions-into-its-airspace/article71793281.ece"
     }
    ],
-   "outlets": 3
+   "outlets": 2
   },
   {
-   "id": "2026-12-08-17",
-   "rank": 17,
-   "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
-   "summary": "Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation.",
+   "id": "2026-12-09-18",
+   "rank": 18,
+   "title": "Girl, 7, Receives U.K.’s Top Civilian Honor for Bravery in Southport Attack",
+   "summary": "The girl was awarded the George Cross for shielding two other young children during the attack, which left three others dead in 2024.",
    "countries": [
-    "270"
+    "826"
    ],
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html"
+     "url": "https://www.nytimes.com/2026/12/08/world/europe/southport-attack-george-cross-awarded.html"
     },
     {
      "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/president-adama-barrow-secures-controversial-term-gambias-election-138706623"
-    },
-    {
-     "name": "RFI",
-     "url": "https://www.rfi.fr/en/africa/20261207-gambia-s-adama-barrow-wins-third-term-as-president"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-08-18",
-   "rank": 18,
-   "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
-   "summary": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.",
-   "countries": [
-    "887",
-    "682",
-    "364"
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/yemens-houthis-say-saudi-strikes-kill-eight-after-riyadh-skyscraper-hit/article71788659.ece"
+     "url": "https://abcnews.com/International/wireStory/uk-honors-3-girls-bravery-2024-dance-class-138761868"
     }
    ],
    "outlets": 2
   }
  ],
  "video": {
-  "edition": "2026-12-08",
-  "file": "videos/2026-12-08.mp4",
-  "title": "Belgian murderer swaps clothes with daughter to escape prison",
-  "credit": "Satellite view of Brussels, 2026-11-27. Contains modified Copernicus Sentinel data 2026.",
-  "storyId": "2026-12-08-01",
+  "edition": "2026-12-09",
+  "file": "videos/2026-12-09.mp4",
+  "title": "Far right takes power in German state for first time since World War Two",
+  "credit": "",
+  "storyId": "2026-12-09-01",
   "tokens": [
-   "belgian",
-   "murderer",
-   "swap",
-   "clothe",
-   "daughter",
-   "escape",
-   "prison"
+   "far",
+   "right",
+   "take",
+   "power",
+   "german",
+   "state",
+   "time",
+   "since",
+   "world",
+   "war"
   ]
  },
  "videos": [
   {
-   "edition": "2026-12-08",
-   "file": "videos/2026-12-08.mp4",
-   "title": "Belgian murderer swaps clothes with daughter to escape prison",
-   "credit": "Satellite view of Brussels, 2026-11-27. Contains modified Copernicus Sentinel data 2026."
+   "edition": "2026-12-09",
+   "file": "videos/2026-12-09.mp4",
+   "title": "Far right takes power in German state for first time since World War Two",
+   "credit": ""
   },
   {
    "edition": "2026-12-06",
