@@ -1,398 +1,412 @@
 {
- "edition": "2026-12-09",
- "generated": "2026-12-09T00:05:27.505Z",
+ "edition": "2026-12-10",
+ "generated": "2026-12-10T04:08:50.105Z",
  "names": {
+  "124": "Canada",
   "156": "China",
-  "158": "Taiwan",
-  "192": "Cuba",
-  "231": "Ethiopia",
+  "170": "Colombia",
+  "218": "Ecuador",
+  "250": "France",
   "276": "Germany",
   "344": "Hong Kong",
+  "356": "India",
+  "364": "Iran",
   "376": "Israel",
-  "404": "Kenya",
-  "458": "Malaysia",
-  "586": "Pakistan",
-  "604": "Peru",
   "643": "Russia",
-  "702": "Singapore",
-  "760": "Syria",
+  "682": "Saudi Arabia",
+  "756": "Switzerland",
   "804": "Ukraine",
   "826": "United Kingdom",
   "840": "United States",
-  "056": "Belgium",
-  "036": "Australia",
-  "004": "Afghanistan"
+  "887": "Yemen",
+  "036": "Australia"
  },
  "stories": [
   {
-   "id": "2026-12-09-01",
+   "id": "2026-12-10-01",
    "rank": 1,
-   "title": "Far right takes power in German state for first time since World War Two",
-   "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+   "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+   "summary": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage.",
    "countries": [
-    "276",
     "840",
-    "643"
+    "826"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss"
     },
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/afd-forms-germany-s-first-far-right-state-govt-since-world-war-ii"
+     "url": "https://www.france24.com/en/video/20261209-diana-s-revenge-dress-sells-for-record-5-8-mn-at-new-york-auction"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/princess-diana-revenge-dress-sold-auction-sothebys/"
     }
    ],
-   "outlets": 14
+   "outlets": 7
   },
   {
-   "id": "2026-12-09-02",
+   "id": "2026-12-10-02",
    "rank": 2,
-   "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-   "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
+   "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+   "summary": "The attack on Kingdom Tower was the latest in a string of aerial assaults on Riyadh, the Saudi capital.",
    "countries": [
-    "156",
+    "682",
+    "887",
+    "356",
+    "364"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261209-houthi-strikes-on-saudi-arabia-fake-videos-of-real-attacks-go-viral"
+    },
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/"
+    }
+   ],
+   "outlets": 6
+  },
+  {
+   "id": "2026-12-10-03",
+   "rank": 3,
+   "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+   "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+   "countries": [
     "840",
-    "458"
+    "344",
+    "156"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/federal-reserve-defies-trump-with-second-rate-hike"
     },
     {
      "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/new-york-subway-attack-chinese-man-9.7450727?cmp=rss"
+     "url": "https://www.cbc.ca/news/business/federal-reserve-december-trump-9.7454613?cmp=rss"
     },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/subway-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing/article71788660.ece"
+     "url": "https://www.thehindu.com/news/international/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article71797186.ece"
     }
    ],
-   "outlets": 8
+   "outlets": 6
   },
   {
-   "id": "2026-12-09-03",
-   "rank": 3,
-   "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-   "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+   "id": "2026-12-10-04",
+   "rank": 4,
+   "title": "Colombia’s president says drone attack targeting his helicopter killed one",
+   "summary": "Abelardo de la Espriella claimed that a drone intended for his helicopter crashed, leaving a woman dead.",
    "countries": [
-    "156",
-    "840",
-    "702",
-    "158"
+    "170",
+    "218"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/colombian-president-chopper-targeted-drone-strike-abelardo-de-la-espriella/"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/colombian-president-says-his-helicopter-targeted-by-drone-strike-one-dead/article71798146.ece"
+    }
+   ],
+   "outlets": 6
+  },
+  {
+   "id": "2026-12-10-05",
+   "rank": 5,
+   "title": "Andrew Tate Faces New Charges of Sex With Minor in Britain",
+   "summary": "The new charges relate to sexual activity with a 15-year-old girl in 2012, the authorities said.",
+   "countries": [
+    "826",
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/09/world/europe/andrew-tate-criminal-charges-uk.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261209-uk-police-charge-misogynist-influencer-andrew-tate-with-four-new-counts-of-sexual-activity"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/uk-police-charge-andrew-tate-alleged-sexual-activity-girl/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/uk-prosecutors-charge-influencer-andrew-tate-4-new-138787491"
+    }
+   ],
+   "outlets": 6
+  },
+  {
+   "id": "2026-12-10-06",
+   "rank": 6,
+   "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+   "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+   "countries": [
+    "376",
+    "250"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-ultra-orthodox-party"
     },
+    {
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/israels-gadi-eisenkot-seals-coalition-deal-in-major-step-towards-ousting-benjamin-netanyahu-his-party-says-13621894"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/09/ultra-orthodox-party-joins-eisenkots-coalition-day-before-vote-oust-netanyahu/"
+    }
+   ],
+   "outlets": 6
+  },
+  {
+   "id": "2026-12-10-07",
+   "rank": 7,
+   "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+   "summary": "An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence…",
+   "countries": [
+    "156",
+    "840"
+   ],
+   "sources": [
     {
      "name": "New York Times",
      "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html"
     },
     {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-13621512"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/us-house-to-consider-bill-with-new-china-tech-curbs-amid-nvidia-scanda/article71796964.ece"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/megaspeed-doj-indictment-shuwei-shao-b3099764.html"
     }
    ],
-   "outlets": 8
+   "outlets": 5
   },
   {
-   "id": "2026-12-09-04",
-   "rank": 4,
-   "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-   "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+   "id": "2026-12-10-08",
+   "rank": 8,
+   "title": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
+   "summary": "Chip giant releases latest quarterly earnings after missing deadline over 'weaknesses' in internal controls.",
    "countries": [
     "840",
-    "804"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown/"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/us-defence-memo-shutdown-ukraine-war-9.7452167?cmp=rss"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down"
-    }
-   ],
-   "outlets": 6
-  },
-  {
-   "id": "2026-12-09-05",
-   "rank": 5,
-   "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-   "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
-   "countries": [
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261208-alexandria-ocasio-cortez-announces-run-for-us-senate"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/aoc-senate-run-bid-2028-9.7452271?cmp=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/ocasio-cortez-says-she-will-run-for-us-senate-in-2028/article71791815.ece"
-    }
-   ],
-   "outlets": 6
-  },
-  {
-   "id": "2026-12-09-06",
-   "rank": 6,
-   "title": "Convicted murderer escapes Belgian prison dressed as her daughter",
-   "summary": "A manhunt is underway in Belgium for a convicted murderer who escaped prison after swapping places with her daughter.",
-   "countries": [
-    "056"
+    "156"
    ],
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/convicted-murderer-escapes-belgian-prison-dressed-as-her-daughter?traffic_source=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html"
+     "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss"
     },
     {
      "name": "Sky News",
-     "url": "https://news.sky.com/story/murderer-escapes-prison-in-belgium-after-swapping-clothes-with-daughter-13621378"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/murderer-escapes-prison-swaps-clothes-teen-daughter-belgium/"
-    }
-   ],
-   "outlets": 6
-  },
-  {
-   "id": "2026-12-09-07",
-   "rank": 7,
-   "title": "Syrians celebrate two years since ouster of Assad dynasty",
-   "summary": "Syrians face poverty as international promises of investment remain unfulfilled.",
-   "countries": [
-    "760"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261208-syrians-brave-winter-cold-to-celebrate-two-years-since-assad-s-fall"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/syria-joyful-crowds-mark-2-years-assads-fall-138754379"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/08/celebrations-and-uncertainty-syria-two-years-after-assads-fall"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-09-08",
-   "rank": 8,
-   "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-   "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
-   "countries": [
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/culture/20261208-prolific-comic-book-artist-and-filmmaker-frank-miller-dies-age-69"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/entertainment/frank-miller-dead-comic-book-9.7452875?cmp=rss"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377351/frank-miller-comics-icon-behind-batman-dark-knight-returns-and-sin-city-dies-69"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-09-09",
-   "rank": 9,
-   "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
-   "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
-   "countries": [
-    "231",
-    "604"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/ethiopian-athletics-mourns-steeplechase-medalist-frehiwot-gesese-found-138751360"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/sport/olympics/frehiwot-gesese-ethiopian-athlete-death-b3098508.html"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-09/ethiopian-runner-frehiwot-gesese-dead-husband-main-suspect/107477954"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-09-10",
-   "rank": 10,
-   "title": "White House uses $300m in settlement funds for Trump's DC projects",
-   "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
-   "countries": [
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors"
+     "url": "https://news.sky.com/story/nvidia-cuts-jensen-huangs-salary-to-1-and-admits-it-could-face-large-penalties-13622153"
     },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/trump-plans-to-use-money-from-tiktok-settlement-to-fund-giant-arch/article71789057.ece"
+     "url": "https://www.thehindu.com/news/international/nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189-million-in-stock/article71798143.ece"
     },
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/08/trump-to-use-300mn-tiktok-settlement-to-fund-construction-of-triumphal-arch-in-washington"
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/nvidia-jensen-huang-salary-securities-filings-b3100027.html"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-10-09",
+   "rank": 9,
+   "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+   "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
+   "countries": [
+    "276"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/germany-shaken-afd-wins-post-state-governor-party-138779194"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/how-did-a-far-right-party-breach-the-german-firewall-explained/article71794104.ece"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-10-10",
+   "rank": 10,
+   "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+   "summary": "More children reported using eight out of ten platforms than they did before the ban came into effect.",
+   "countries": [
+    "036",
+    "840",
+    "826"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/marco-rubio-uk-social-media-ban-tech-firms-b3099954.html"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/australasia/article/3377475/australia-fines-tiktok-us240000-first-penalty-under-teen-social-media-ban"
     }
    ],
    "outlets": 4
   },
   {
-   "id": "2026-12-09-11",
+   "id": "2026-12-10-11",
    "rank": 11,
-   "title": "Kenya court declares $2.5bn US health deal unconstitutional",
-   "summary": "The court found the Kenyan government in breach of public participation and data protection rules.",
+   "title": "Kash Patel traveled to Russia on unannounced trip",
+   "summary": "Patel's trip marked the first visit to Russia by an FBI director since Robert Mueller traveled there in 2013.",
    "countries": [
-    "404",
+    "643",
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/kash-patel-russia-fbi/"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/kash-patel-russia-trip-9.7455024?cmp=rss"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/kash-patel-moscow-russia-secret-flight-b3099907.html"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377494/fbi-director-kash-patel-made-unannounced-visit-russia-insiders-say"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-10-12",
+   "rank": 12,
+   "title": "Iran in public shutdown over flu outbreak and gas shortages",
+   "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+   "countries": [
+    "364",
     "840"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html"
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/iran-government-and-schools-shutdown-over-gas-shortage-and-flu-outbreak-13621810"
     },
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/kenyan-court-nullifies-25bn-america-health-deal-138747785"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-09-12",
-   "rank": 12,
-   "title": "Australian police charge accountant with spying for China",
-   "summary": "A Sydney man has been arrested for allegedly spying for China's intelligence agency.",
-   "countries": [
-    "156",
-    "036",
-    "344"
-   ],
-   "sources": [
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/australian-police-charge-accountant-with-spying-for-china/a-80164690?maca=en-rss-en-world-4025-rdf"
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/09/iran-declares-public-holiday-save-gas-thwart-flu-outbreak/"
     },
     {
      "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/australasia/australia-arrest-sydney-man-china-spying-b3098500.html"
+     "url": "https://www.independent.co.uk/news/world/middle-east/iran-flu-shortages-public-shutdown-b3099347.html"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-10-13",
+   "rank": 13,
+   "title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
+   "summary": "The impromptu announcement of a one-day national shutdown underscored the challenges the country faces heading into winter.",
+   "countries": [
+    "364",
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261209-economic-asphyxiation-iran-shuts-govt-amid-energy-shortages"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-energy-crisis-shutdown-trump-us-sanctions/"
     },
     {
      "name": "South China Morning Post",
-     "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3377017/5-dividends-apecs-china-year-bringing-hong-kong"
+     "url": "https://www.scmp.com/news/world/middle-east/article/3377465/iran-shuts-government-conserve-fuel-war-strains-energy-supplies"
     }
    ],
-   "outlets": 3
+   "outlets": 4
   },
   {
-   "id": "2026-12-09-13",
-   "rank": 13,
-   "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-   "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
-   "countries": [
-    "036"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/australasia/australia-post-hacked-cyber-attack-woolworths-b3098759.html"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-09-14",
+   "id": "2026-12-10-14",
    "rank": 14,
-   "title": "Ukraine's Zelensky urges US pressure on Russia as Trump threatens more funding cuts",
-   "summary": "Ukrainian President Volodymyr Zelensky urged the United States on Monday to put pressure on Moscow to end the war in his country, as Donald Trump threatened to slash aid for Kyiv in the latest sign of strained…",
+   "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+   "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
    "countries": [
     "804",
     "840",
@@ -400,126 +414,144 @@
    ],
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/zelensky-trump-russia-launch-drones-us-b3098959.html"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-09-15",
-   "rank": 15,
-   "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-   "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
-   "countries": [
-    "156",
-    "376",
-    "840"
-   ],
-   "sources": [
-    {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/video/inside-nvidias-secret-agreement-with-china/"
+     "url": "https://www.cbsnews.com/news/rubio-zelenskyy-ungrateful-trump-ukraine-russia/"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-nato-uk-b3099277.html"
     }
    ],
-   "outlets": 2
+   "outlets": 3
   },
   {
-   "id": "2026-12-09-16",
-   "rank": 16,
-   "title": "Afghanistan says it struck targets in Pakistan’s Balochistan in retaliation for airstrikes",
-   "summary": "Afghanistan’s ​Defence Ministry said the strikes ‌targeted a facility linked to Pakistan’s Inter-Services Intelligence agency in the Nushki area of Balochistan province",
+   "id": "2026-12-10-15",
+   "rank": 15,
+   "title": "Canada’s Mark Carney to skip Indian PM Modi’s rally in Toronto",
+   "summary": "The visit by Modi marks a thaw in relations ahead of a new trade agreement as many in Canada's Sikh community object.",
    "countries": [
-    "586",
-    "004"
+    "124",
+    "356"
    ],
    "sources": [
     {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/afghanistan-strikes-pakistans-balochistan-in-retaliation-for-airstrikes/article71793274.ece"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/canada-pm-mark-carney-to-skip-modi-rally-in-toronto?traffic_source=rss"
     },
     {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3377356/afghanistan-says-it-hit-targets-pakistans-balochistan-row-over-mine-attack-deepens"
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/canadian-prime-minister-mark-carney-skip-toronto-rally-138797880"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/canadas-mark-carney-to-skip-pm-modis-toronto-rally-on-december-11/article71798177.ece"
     }
    ],
-   "outlets": 2
+   "outlets": 3
   },
   {
-   "id": "2026-12-09-17",
-   "rank": 17,
-   "title": "Cuba calls on US to prevent unauthorized incursions into its airspace",
-   "summary": "Cuba demands the United States enforce aviation regulations after a pilot flew over Havana, dropping leaflets calling for free elections and other rights",
+   "id": "2026-12-10-16",
+   "rank": 16,
+   "title": "🔴 French Holocaust survivor Ginette Kolinka dies at 101, Macron announces",
+   "summary": "Ginette Kolinka, France's most prominent remaining survivor of the Auschwitz-Birkenau death camp, has died at 101",
    "countries": [
-    "192",
+    "250"
+   ],
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20250125-liberation-auschwitz-80-years-on-ginette-kolinka-humour-survive-horror"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/ginette-kolinka-frances-prominent-remaining-survivor-auschwitz-dies-138801066"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/ginette-kolinka-dead-auschwitz-nazis-b3100007.html"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-10-17",
+   "rank": 17,
+   "title": "China 'serious concern' at report CIA sharing AI intel with US firms",
+   "summary": "Beijing expressed \"serious concern\" Wednesday after a media report said that the CIA was sharing intelligence and analysis with leading US AI firms to help them keep ahead of Chinese rivals.",
+   "countries": [
+    "156",
     "840"
    ],
    "sources": [
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/cuba-calls-us-prevent-unauthorized-incursions-airspace-138763864"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/china-serious-concern-at-report-cia-sharing-ai-intel-with-us-firms"
     },
     {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/cuba-calls-on-us-to-prevent-unauthorised-incursions-into-its-airspace/article71793281.ece"
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/cia-ai-intelligence-sharing-china-b3099783.html"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3377451/china-expresses-serious-concern-over-reports-cia-sharing-intelligence-ai-firms"
     }
    ],
-   "outlets": 2
+   "outlets": 3
   },
   {
-   "id": "2026-12-09-18",
+   "id": "2026-12-10-18",
    "rank": 18,
-   "title": "Girl, 7, Receives U.K.’s Top Civilian Honor for Bravery in Southport Attack",
-   "summary": "The girl was awarded the George Cross for shielding two other young children during the attack, which left three others dead in 2024.",
+   "title": "Canada unveils new foreign policy to cut US reliance",
+   "summary": "Canada unveiled a foreign policy aimed at reducing its reliance on the United States and resisting pressure from major powers, formalizing the approach Prime Minister Mark Carney laid out at the World Economic…",
    "countries": [
-    "826"
+    "124",
+    "840",
+    "756",
+    "156"
    ],
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/08/world/europe/southport-attack-george-cross-awarded.html"
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/canada-unveils-new-foreign-policy-cut-us-reliance-138790384"
     },
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/uk-honors-3-girls-bravery-2024-dance-class-138761868"
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/canada-mark-carney-donald-trump-davos-toronto-b3099799.html"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3377479/canada-unveils-responsible-china-pivot-first-foreign-policy-plan-20-years"
     }
    ],
-   "outlets": 2
+   "outlets": 3
   }
  ],
  "video": {
-  "edition": "2026-12-09",
-  "file": "videos/2026-12-09.mp4",
-  "title": "Far right takes power in German state for first time since World War Two",
-  "credit": "",
-  "storyId": "2026-12-09-01",
+  "edition": "2026-12-10",
+  "file": "videos/2026-12-10.mp4",
+  "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+  "credit": "Satellite view of New York City, 2026-12-02. Contains modified Copernicus Sentinel data 2026.",
+  "storyId": "2026-12-10-01",
   "tokens": [
-   "far",
-   "right",
-   "take",
-   "power",
-   "german",
-   "state",
-   "time",
-   "since",
-   "world",
-   "war"
+   "diana",
+   "iconic",
+   "revenge",
+   "dres",
+   "sell",
+   "york",
+   "auction"
   ]
  },
  "videos": [
   {
-   "edition": "2026-12-09",
-   "file": "videos/2026-12-09.mp4",
-   "title": "Far right takes power in German state for first time since World War Two",
-   "credit": ""
+   "edition": "2026-12-10",
+   "file": "videos/2026-12-10.mp4",
+   "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+   "credit": "Satellite view of New York City, 2026-12-02. Contains modified Copernicus Sentinel data 2026."
   },
   {
    "edition": "2026-12-06",
