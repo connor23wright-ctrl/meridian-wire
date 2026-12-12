@@ -1,519 +1,517 @@
 {
- "edition": "2026-12-11",
- "generated": "2026-12-11T06:36:14.025Z",
+ "edition": "2026-12-12",
+ "generated": "2026-12-12T06:33:08.595Z",
  "names": {
+  "120": "Cameroon",
   "124": "Canada",
-  "156": "China",
-  "170": "Colombia",
-  "218": "Ecuador",
-  "250": "France",
   "275": "Palestine",
+  "352": "Iceland",
   "356": "India",
   "364": "Iran",
   "376": "Israel",
-  "380": "Italy",
-  "422": "Lebanon",
-  "434": "Libya",
-  "578": "Norway",
+  "388": "Jamaica",
+  "392": "Japan",
+  "566": "Nigeria",
   "643": "Russia",
-  "710": "South Africa",
-  "756": "Switzerland",
-  "764": "Thailand",
+  "784": "United Arab Emirates",
   "804": "Ukraine",
+  "826": "United Kingdom",
   "840": "United States",
-  "050": "Bangladesh"
+  "076": "Brazil"
  },
  "stories": [
   {
-   "id": "2026-12-11-01",
+   "id": "2026-12-12-01",
    "rank": 1,
-   "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
-   "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
+   "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+   "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
    "countries": [
-    "376",
-    "275",
-    "356",
+    "643",
+    "804",
     "840"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government"
+     "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261210-live-israel-on-brink-of-new-era-as-parliament-set-to-vote-on-eisenkot-government"
-    }
-   ],
-   "outlets": 14
-  },
-  {
-   "id": "2026-12-11-02",
-   "rank": 2,
-   "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-   "summary": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
-   "countries": [
-    "643",
-    "804",
-    "434",
-    "756"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference"
-    },
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf"
-    }
-   ],
-   "outlets": 10
-  },
-  {
-   "id": "2026-12-11-03",
-   "rank": 3,
-   "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-   "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-   "countries": [
-    "840",
-    "156"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china"
-    },
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-world-4025-rdf"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/"
     }
    ],
    "outlets": 8
   },
   {
-   "id": "2026-12-11-04",
-   "rank": 4,
-   "title": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
-   "summary": "Pillay extolled UN genocide report criticised by US, Israel during Nobel Peace Prize ceremony in Oslo.",
-   "countries": [
-    "840",
-    "710",
-    "578",
-    "376",
-    "275"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261210-nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-change-is-possible"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/nobel-peace-prize-laureate-pillay-urges-europe-to-give-practical-support-to-international-criminal-court/article71799657.ece"
-    }
-   ],
-   "outlets": 7
-  },
-  {
-   "id": "2026-12-11-05",
-   "rank": 5,
-   "title": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
-   "summary": "Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns.",
-   "countries": [
-    "170",
-    "840",
-    "218"
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html"
-    },
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/colombian-president-chopper-targeted-drone-strike-abelardo-de-la-espriella/"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/colombian-president-says-his-helicopter-targeted-by-drone-strike-one-dead/article71798146.ece"
-    }
-   ],
-   "outlets": 6
-  },
-  {
-   "id": "2026-12-11-06",
-   "rank": 6,
-   "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
-   "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
-   "countries": [
-    "124",
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/canada-create-foreign-spy-service-gather-intelligence-trade-138819326"
-    },
-    {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/10/amid-strains-with-us-canada-launch-its-own-foreign-intelligence-agency/"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-11-07",
-   "rank": 7,
-   "title": "Will the US government shut down? Here’s what to know",
-   "summary": "Congressional leaders hustle to avert a government shutdown before the Friday deadline.",
-   "countries": [
-    "376",
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know?traffic_source=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/itamar-ben-gvir-pulled-israel-to-the-far-right-hes-out-but-his-influence-lingers"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/eisenkot-netanyahu-confidence-vote-analysis-9.7454990?cmp=rss"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-11-08",
-   "rank": 8,
-   "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-   "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
-   "countries": [
-    "840",
-    "250"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/uk/home-news/princess-diana-revenge-dress-auction-sold-sothebys-b3100124.html"
-    },
-    {
-     "name": "Times of India",
-     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/princess-dianas-7-2-million-revenge-dress-buyer-revealed-chiles-museo-de-la-moda-founded-by-jorge-yarur-acquires-the-iconic-gown-worn-the-night-king-charles-admitted-infidelity-and-plans-to-exhibit-it-in-paris-in-2027/articleshow/136642470.cms"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-11-09",
-   "rank": 9,
-   "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
-   "summary": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
-   "countries": [
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/10/us/meghan-markle-father-child-sexual-abuse-hearing.html"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377657/thomas-markle-pleads-not-guilty-los-angeles-child-sexual-abuse-material-charges"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-11-10",
-   "rank": 10,
-   "title": "Who is Time Person of The Year Dario Amodei?",
-   "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
-   "countries": [],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/time-names-anthropic-ceo-dario-amodei-as-person-of-the-year/article71801291.ece"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/times-person-of-the-year-dario-amodei-anthropic-b3100397.html"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-11-11",
-   "rank": 11,
-   "title": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
-   "summary": "Hadi Matar was found guilty for acting on behalf of Hezbollah, a US-designated terrorist organisation.",
-   "countries": [
-    "840",
-    "422",
-    "364"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/salman-rushdie-hadi-matar-sentence-federal-prison-9.7456279?cmp=rss"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377651/salman-rushdies-attacker-sentenced-10-years-federal-prison-over-authors-stabbing"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-11-12",
-   "rank": 12,
-   "title": "Napoleon's sword outlived his empire. Now it could fetch millions",
-   "summary": "The gold-decorated saber accompanied the feared French general into the Battle of Marengo.",
-   "countries": [
-    "250",
-    "840",
-    "380"
-   ],
-   "sources": [
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/10/nx-s1-6071489/napoleon-sword-auction-paris"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/napoleons-sword-outlived-empire-now-fetch-millions-stay-138807371"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/europe/article/3377647/napoleons-battle-sword-his-path-french-emperor-sells-us34-million-paris"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-11-13",
-   "rank": 13,
-   "title": "Hunt for an Escaped Tiger Transfixes India",
-   "summary": "Since Saturday, a search near the city of Chennai has drawn alarm, amusement and a sweeping operation to find the big cat.",
-   "countries": [
-    "356"
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/10/world/asia/tiger-south-india-search.html"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/escaped-tiger-hunt-intensifies-india/"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/10/camera-trap-captures-escaped-tiger-as-search-enters-sixth-day-in-india"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-11-14",
-   "rank": 14,
-   "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-   "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-   "countries": [
-    "050",
-    "356"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/bangladesh-urges-india-to-begin-talks-on-ganga-water-treaty/article71774783.ece"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-11-15",
-   "rank": 15,
-   "title": "Nvidia unveils AI chip supply overhaul to stop China diversion",
-   "summary": "Nvidia chief Jensen Huang pledged Thursday to overhaul how the US chip giant supplies advanced AI systems to cloud providers, saying it would retain ownership of the equipment to prevent sensitive technology…",
-   "countries": [
-    "156",
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-11-16",
-   "rank": 16,
-   "title": "Crocodiles used to disappear gang victims found in \"torture center\"",
-   "summary": "Ecuador's defense ministry announced Wednesday that it had found about a dozen crocodiles believed to be used by a criminal gang to \"disappear\" their victims.",
-   "countries": [
-    "218"
-   ],
-   "sources": [
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/crocodiles-used-disappear-victims-gang-ecuador-torture-center/"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/10/video-shows-crocodiles-gang-allegedly-used-to-disappear-victims-in-ecuador"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-11-17",
-   "rank": 17,
-   "title": "India’s Modi visits Canada with a free trade deal in sight 2 years after diplomatic expulsions",
-   "summary": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi are expected to announce Saturday that they've concluded free trade talks, two years after their countries expelled each other's top…",
+   "id": "2026-12-12-02",
+   "rank": 2,
+   "title": "Why India’s Modi visit to Canada is dividing the diaspora",
+   "summary": "As India's prime minister arrives in Canada, some communities have embraced his visit while others have objected.",
    "countries": [
     "356",
     "124",
+    "376",
+    "275",
     "840"
    ],
    "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html"
+    },
     {
      "name": "ABC News",
      "url": "https://abcnews.com/International/wireStory/indias-modi-visits-canada-free-trade-deal-sight-138838411"
     },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/us-state-secretary-rubio-on-trade-deal-with-india/article71797393.ece"
+     "url": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece"
+    }
+   ],
+   "outlets": 7
+  },
+  {
+   "id": "2026-12-12-03",
+   "rank": 3,
+   "title": "Eisenkot, Israel’s New Prime Minister, Faces Pressure to Change Course Quickly",
+   "summary": "The new prime minister’s coalition could prove fragile as pressure builds to change policy toward Palestinians and repair the country’s image.",
+   "countries": [
+    "376",
+    "275",
+    "840",
+    "356"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/video/a-new-era-for-israel-after-netanyahu-ousted-as-prime-minister/"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/gadi-eisenkotisraelprime-minister-whoare-ministers-in-new-government/article71803014.ece"
+    }
+   ],
+   "outlets": 6
+  },
+  {
+   "id": "2026-12-12-04",
+   "rank": 4,
+   "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+   "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+   "countries": [
+    "804",
+    "643"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/kyiv-car-explosion-ukraine-russia-war-deaths/"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/car-bombing-ukraine-9.7457252?cmp=rss"
+    }
+   ],
+   "outlets": 6
+  },
+  {
+   "id": "2026-12-12-05",
+   "rank": 5,
+   "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+   "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+   "countries": [
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/milwaukee-islamic-dawah-center-shooting-9.7458142?cmp=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/shooting-at-us-islamic-centre-in-milwaukee-victims/article71805771.ece"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-12-06",
+   "rank": 6,
+   "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+   "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
+   "countries": [
+    "392",
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/punch-the-monkey-dies-in-japan-zoo/"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/11/punch-monkey-who-captured-hearts-around-world-dies-japan/"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-12-07",
+   "rank": 7,
+   "title": "Senate passes funding bill to avert US government shutdown",
+   "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+   "countries": [
+    "840",
+    "364"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown"
+    },
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/us-senate-passes-stopgap-bill-to-avert-govt-shutdown-sends-to-trumps-desk-for-signature/article71806826.ece"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-12-08",
+   "rank": 8,
+   "title": "World's oldest person, Ethel Caterham, dies aged 117",
+   "summary": "Ethel Caterham, the world's oldest person, who was also the oldest person in UK history, has died at the age of 117 years and 111 days.",
+   "countries": [
+    "826",
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/worlds-oldest-person-ethel-caterham-dies-aged-117-13622752"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/worlds-oldest-person-ethel-caterham-dies-at-117-researchers/article71806760.ece"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/europe/article/3377810/worlds-oldest-person-ethel-caterham-dies-117-last-surviving-subject-edward-vii"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-12/world-oldest-person-ethel-caterham-dies-117/107492780"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-12-09",
+   "rank": 9,
+   "title": "2027 Women's World Cup: Frace to face Iceland, Jamaica and Cameroon in group stage",
+   "summary": "France have learned their group-stage opponents for the 2027 FIFA Women’s World Cup in Brazil, following Friday’s draw.",
+   "countries": [
+    "076",
+    "352",
+    "388",
+    "120",
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/sport/20261211-2027-women-s-world-cup-frace-to-face-iceland-jamaica-and-cameroon-in-group-stage"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/sports/soccer/soccer-women-s-world-cup-draw-9.7457323?cmp=rss"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-12/matildas-to-face-spain-womens-world-cup-draw/107492262"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-12-10",
+   "rank": 10,
+   "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+   "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+   "countries": [
+    "804",
+    "643"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/video/2026/12/11/ukraine-russian-strikes-kill-two-and-wound-ten-in-odesa-and-dnipro"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-12-11",
+   "rank": 11,
+   "title": "More than a landmark: Guggenheim opens in Abu Dhabi",
+   "summary": "The spectacular curves of Frank Gehry's signature style are now part of the skyline on Saadiyat island in Abu Dhabi, as the emirate welcomes the newest branch of the Guggenheim.",
+   "countries": [
+    "784"
+   ],
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/tv-shows/arts24/20261211-more-than-a-landmark-guggenheim-opens-in-abu-dhabi"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/guggenheim-abu-dhabi-opens-doors-after-20-year-138842381"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-12-12",
+   "rank": 12,
+   "title": "Japan deploys long-range missiles near Russia",
+   "summary": "The installation is part of Japan's efforts to boost its ‘counterstrike’ capabilities to discourage potential enemy attack",
+   "countries": [
+    "643",
+    "392"
+   ],
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/japan-deploys-long-range-missiles-near-russia/article71805430.ece"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/11/japan-deploys-long-range-missiles-near-russia-amid-souring-relations-with-moscow"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/week-asia/politics/article/3377749/japan-puts-long-range-missiles-hokkaido-russia-threatens-countermeasures"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-12-13",
+   "rank": 13,
+   "title": "Gunman with swastika conducts deadly ‘targeted attack’ at US mosque",
+   "summary": "​A heavily armed gunman wearing ballistic armor with a swastika opened fire outside an Islamic centre in Milwaukee, killing one person and wounding another before he was shot dead by an observer.",
+   "countries": [
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377809/2-dead-including-suspected-shooter-after-shooting-us-mosque-wisconsin"
     }
    ],
    "outlets": 2
   },
   {
-   "id": "2026-12-11-18",
-   "rank": 18,
-   "title": "Thai PM Anutin Charnvirakul survives no-confidence vote",
-   "summary": "Prime minister survives parliamentary no-confidence vote with the backing of 346 lawmakers.",
+   "id": "2026-12-12-14",
+   "rank": 14,
+   "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
+   "summary": "Former Prime Minister Benjamin Netanyahu has been Israel’s great survivor, with an unmatched record of political comebacks.",
    "countries": [
-    "764"
+    "376"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/11/israels-next-government-will-look-nothing-like-netanyahus/"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-12-15",
+   "rank": 15,
+   "title": "Maryland declares State of Emergency over cyberattacks",
+   "summary": "Maryland Governor Wes Moore declared a state of emergency after cyberattacks shut down government sites across the US.",
+   "countries": [
+    "840"
    ],
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss"
     },
     {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377678/thai-pm-anutin-wins-no-confidence-vote-parliament-over-corruption"
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/maryland-declares-state-of-emergency-cyberattacks-17-states-b3101417.html"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-12-16",
+   "rank": 16,
+   "title": "Nigerian authorities confirm major data breach of world leaders' travel documents",
+   "summary": "The Nigerian government has confirmed a large-scale data breach of its migration database",
+   "countries": [
+    "566",
+    "356"
+   ],
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/nigerian-authorities-confirm-large-scale-data-breach-world-138840373"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/nigerian-authorities-confirm-large-scale-data-breach-of-world-leaders-travel-documents-including-pm-modis/article71803437.ece"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-12-17",
+   "rank": 17,
+   "title": "What to know about the new US ban on popular hemp products",
+   "summary": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
+   "countries": [
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/hemp-ban-thc-gummies-congress-seltzers-cbd-b3101450.html"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-12-18",
+   "rank": 18,
+   "title": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal",
+   "summary": "Netflix is paying| FIFA between $3.5-$4bn for the World Cup broadcast rights, according to sources cited by US media.",
+   "countries": [
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/sports/soccer/netflix-wins-u-s-broadcast-rights-to-2030-and-2034-men-s-world-cups-reports-9.7458202?cmp=rss"
     }
    ],
    "outlets": 2
   }
  ],
  "video": {
-  "edition": "2026-12-11",
-  "file": "videos/2026-12-11.mp4",
-  "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
-  "credit": "",
-  "storyId": "2026-12-11-01",
+  "edition": "2026-12-12",
+  "file": "videos/2026-12-12.mp4",
+  "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+  "credit": "Satellite view of Holiday, 2026-11-13. Contains modified Copernicus Sentinel data 2026.",
+  "storyId": "2026-12-12-01",
   "tokens": [
-   "israeli",
-   "gadi",
-   "eisenkot",
-   "chair",
-   "cabinet",
-   "meeting",
-   "ousting",
-   "netanyahu"
+   "ukraine",
+   "russia",
+   "signal",
+   "support",
+   "trump",
+   "backed",
+   "christma",
+   "ceasefire"
   ]
  },
  "videos": [
   {
-   "edition": "2026-12-11",
-   "file": "videos/2026-12-11.mp4",
-   "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
-   "credit": ""
+   "edition": "2026-12-12",
+   "file": "videos/2026-12-12.mp4",
+   "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+   "credit": "Satellite view of Holiday, 2026-11-13. Contains modified Copernicus Sentinel data 2026."
   },
   {
    "edition": "2026-12-10",
