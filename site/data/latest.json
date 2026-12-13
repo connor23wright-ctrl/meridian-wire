@@ -1,34 +1,103 @@
 {
- "edition": "2026-12-12",
- "generated": "2026-12-12T06:33:08.595Z",
+ "edition": "2026-12-13",
+ "generated": "2026-12-13T05:13:34.957Z",
  "names": {
-  "120": "Cameroon",
+  "104": "Myanmar",
   "124": "Canada",
+  "156": "China",
+  "222": "El Salvador",
+  "250": "France",
   "275": "Palestine",
-  "352": "Iceland",
+  "332": "Haiti",
+  "344": "Hong Kong",
   "356": "India",
   "364": "Iran",
   "376": "Israel",
-  "388": "Jamaica",
+  "380": "Italy",
   "392": "Japan",
-  "566": "Nigeria",
+  "458": "Malaysia",
   "643": "Russia",
-  "784": "United Arab Emirates",
+  "682": "Saudi Arabia",
+  "688": "Serbia",
+  "710": "South Africa",
+  "724": "Spain",
   "804": "Ukraine",
   "826": "United Kingdom",
+  "832": "Jersey",
   "840": "United States",
-  "076": "Brazil"
+  "887": "Yemen",
+  "056": "Belgium"
  },
  "stories": [
   {
-   "id": "2026-12-12-01",
+   "id": "2026-12-13-01",
    "rank": 1,
+   "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+   "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+   "countries": [
+    "688",
+    "156"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/serbia-massive-blasts-at-explosives-factory-hundreds-wounded"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+    }
+   ],
+   "outlets": 12
+  },
+  {
+   "id": "2026-12-13-02",
+   "rank": 2,
+   "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+   "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+   "countries": [
+    "376",
+    "275"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike"
+    },
+    {
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/doctors-save-baby-in-gaza-by-c-section-after-mother-killed-in-israeli-airstrike-13623246"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/baby-delivered-alive-after-israeli-strike-kills-his-parents-gaza/"
+    }
+   ],
+   "outlets": 8
+  },
+  {
+   "id": "2026-12-13-03",
+   "rank": 3,
    "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
    "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
    "countries": [
-    "643",
     "804",
-    "840"
+    "643",
+    "840",
+    "250",
+    "832"
    ],
    "sources": [
     {
@@ -37,176 +106,226 @@
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss"
     },
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/putin-agrees-to-holiday-ceasefire"
     },
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/"
+     "url": "https://www.cbsnews.com/news/trump-ukraine-russia-war-putin-escalations/"
     }
    ],
    "outlets": 8
   },
   {
-   "id": "2026-12-12-02",
-   "rank": 2,
-   "title": "Why India’s Modi visit to Canada is dividing the diaspora",
-   "summary": "As India's prime minister arrives in Canada, some communities have embraced his visit while others have objected.",
+   "id": "2026-12-13-04",
+   "rank": 4,
+   "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+   "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+   "countries": [
+    "724",
+    "056"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile"
+    },
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-world-4025-rdf"
+    }
+   ],
+   "outlets": 8
+  },
+  {
+   "id": "2026-12-13-05",
+   "rank": 5,
+   "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+   "summary": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
    "countries": [
     "356",
     "124",
-    "376",
-    "275",
+    "840",
+    "156"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/carney-sees-predecessors-diplomacy-preachy-adviser-canada-india-138868896"
+    }
+   ],
+   "outlets": 6
+  },
+  {
+   "id": "2026-12-13-06",
+   "rank": 6,
+   "title": "Family of Chinese chef killed in subway attack arrive in US, Trump confirms",
+   "summary": "The family of a Chinese immigrant who died after being attacked by teenagers on a New York City subway have arrived in the US.",
+   "countries": [
+    "840",
+    "156"
+   ],
+   "sources": [
+    {
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/family-of-chinese-chef-killed-in-subway-attack-arrive-in-us-trump-confirms-13623244"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/nationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack/article71809005.ece"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/12/rallies-worldwide-honor-jacky-liang-chinese-chef-who-was-killed-ny-subway/"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/world/us/we-are-jacky-rallies-across-100-us-cities-honour-chinese-chef-killed-in-subway-attack/articleshow/136692821.cms"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-13-07",
+   "rank": 7,
+   "title": "Belgium's prime minister resigns after failed budget negotiations",
+   "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+   "countries": [
+    "056"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/belgiums-prime-minister-resigns-after-failing-to-break-budget-deadlock/article71808231.ece"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/bart-de-wever-resigns-belgium-b3101638.html"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-13-08",
+   "rank": 8,
+   "title": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
+   "summary": "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.",
+   "countries": [
+    "887",
+    "682",
+    "364"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/houthis-say-55-killed-in-prison-strike"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/death-toll-strike-houthi-run-prison-climbs-41-138868235"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/yemens-houthis-say-55-killed-in-prison-strike/article71808696.ece"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-13-09",
+   "rank": 9,
+   "title": "Ethel Caterham, World’s Oldest Person, Dies at 117",
+   "summary": "Ms. Caterham was the first British person to reach 117 years old.",
+   "countries": [
+    "826",
     "840"
    ],
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss"
-    },
-    {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html"
+     "url": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html"
     },
     {
      "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/indias-modi-visits-canada-free-trade-deal-sight-138838411"
+     "url": "https://abcnews.com/International/wireStory/ethel-caterham-worlds-oldest-person-dies-117-title-138868417"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/world-oldest-person-ethel-caterham-obit-9.7459072?cmp=rss"
     },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece"
+     "url": "https://www.thehindu.com/news/international/worlds-oldest-person-ethel-caterham-dies-at-117-researchers/article71806760.ece"
     }
    ],
-   "outlets": 7
+   "outlets": 4
   },
   {
-   "id": "2026-12-12-03",
-   "rank": 3,
-   "title": "Eisenkot, Israel’s New Prime Minister, Faces Pressure to Change Course Quickly",
-   "summary": "The new prime minister’s coalition could prove fragile as pressure builds to change policy toward Palestinians and repair the country’s image.",
+   "id": "2026-12-13-10",
+   "rank": 10,
+   "title": "Protests in Israel as Netanyahu rallies supporters against Eisenkot",
+   "summary": "Thousands of Israelis took to the streets of Tel Aviv to protest Gadi Eisenkot’s government.",
    "countries": [
-    "376",
-    "275",
-    "840",
-    "356"
+    "376"
    ],
    "sources": [
     {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss"
+    },
+    {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/video/a-new-era-for-israel-after-netanyahu-ousted-as-prime-minister/"
+     "url": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html"
     },
     {
      "name": "The Hindu",
      "url": "https://www.thehindu.com/news/international/gadi-eisenkotisraelprime-minister-whoare-ministers-in-new-government/article71803014.ece"
     }
    ],
-   "outlets": 6
+   "outlets": 3
   },
   {
-   "id": "2026-12-12-04",
-   "rank": 4,
-   "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-   "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
-   "countries": [
-    "804",
-    "643"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/kyiv-car-explosion-ukraine-russia-war-deaths/"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/car-bombing-ukraine-9.7457252?cmp=rss"
-    }
-   ],
-   "outlets": 6
-  },
-  {
-   "id": "2026-12-12-05",
-   "rank": 5,
-   "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-   "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-   "countries": [
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/milwaukee-islamic-dawah-center-shooting-9.7458142?cmp=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/shooting-at-us-islamic-centre-in-milwaukee-victims/article71805771.ece"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-12-06",
-   "rank": 6,
-   "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-   "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
-   "countries": [
-    "392",
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/punch-the-monkey-dies-in-japan-zoo/"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece"
-    },
-    {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/11/punch-monkey-who-captured-hearts-around-world-dies-japan/"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-12-07",
-   "rank": 7,
+   "id": "2026-12-13-11",
+   "rank": 11,
    "title": "Senate passes funding bill to avert US government shutdown",
-   "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+   "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
    "countries": [
-    "840",
-    "364"
+    "840"
    ],
    "sources": [
     {
@@ -214,299 +333,193 @@
      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown"
-    },
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-world-4025-rdf"
-    },
-    {
      "name": "The Hindu",
      "url": "https://www.thehindu.com/news/international/us-senate-passes-stopgap-bill-to-avert-govt-shutdown-sends-to-trumps-desk-for-signature/article71806826.ece"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-12-08",
-   "rank": 8,
-   "title": "World's oldest person, Ethel Caterham, dies aged 117",
-   "summary": "Ethel Caterham, the world's oldest person, who was also the oldest person in UK history, has died at the age of 117 years and 111 days.",
-   "countries": [
-    "826",
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/worlds-oldest-person-ethel-caterham-dies-aged-117-13622752"
     },
     {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/worlds-oldest-person-ethel-caterham-dies-at-117-researchers/article71806760.ece"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/europe/article/3377810/worlds-oldest-person-ethel-caterham-dies-117-last-surviving-subject-edward-vii"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-12/world-oldest-person-ethel-caterham-dies-117/107492780"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-12-09",
-   "rank": 9,
-   "title": "2027 Women's World Cup: Frace to face Iceland, Jamaica and Cameroon in group stage",
-   "summary": "France have learned their group-stage opponents for the 2027 FIFA Women’s World Cup in Brazil, following Friday’s draw.",
-   "countries": [
-    "076",
-    "352",
-    "388",
-    "120",
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/sport/20261211-2027-women-s-world-cup-frace-to-face-iceland-jamaica-and-cameroon-in-group-stage"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/sports/soccer/soccer-women-s-world-cup-draw-9.7457323?cmp=rss"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-12/matildas-to-face-spain-womens-world-cup-draw/107492262"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-12-10",
-   "rank": 10,
-   "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-   "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-   "countries": [
-    "804",
-    "643"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/video/2026/12/11/ukraine-russian-strikes-kill-two-and-wound-ten-in-odesa-and-dnipro"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-12-11",
-   "rank": 11,
-   "title": "More than a landmark: Guggenheim opens in Abu Dhabi",
-   "summary": "The spectacular curves of Frank Gehry's signature style are now part of the skyline on Saadiyat island in Abu Dhabi, as the emirate welcomes the newest branch of the Guggenheim.",
-   "countries": [
-    "784"
-   ],
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/tv-shows/arts24/20261211-more-than-a-landmark-guggenheim-opens-in-abu-dhabi"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/guggenheim-abu-dhabi-opens-doors-after-20-year-138842381"
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-senate-government-shutdown-b3101628.html"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-12-12",
+   "id": "2026-12-13-12",
    "rank": 12,
-   "title": "Japan deploys long-range missiles near Russia",
-   "summary": "The installation is part of Japan's efforts to boost its ‘counterstrike’ capabilities to discourage potential enemy attack",
+   "title": "1,450 Myanmar nationals arrive from Malaysia in 2nd sea-based repatriation despite safety concerns",
+   "summary": "A group of 1,450 Myanmar nationals sent back from Malaysia earlier this week arrived in the country's largest city on Saturday as the two countries continued their cooperation on a second large-scale…",
    "countries": [
-    "643",
+    "104",
+    "458"
+   ],
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/1450-myanmar-nationals-arrive-malaysia-2nd-sea-based-138866198"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/1450-myanmar-nationals-arrive-from-malaysia-in-2nd-sea-based-repatriation-despite-safety-concerns/article71808607.ece"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377826/almost-1500-myanmar-nationals-sent-back-malaysia-return-amid-safety-concerns"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-13-13",
+   "rank": 13,
+   "title": "Rest in peace, Punch: Japan bids tearful adieu to beloved baby monkey",
+   "summary": "Punch, an orphaned baby monkey who survived the odds at Tokyo's Ichikawa zoo became a celebrity earlier this year with fans posting under the hashtag #HangInTherePunch.",
+   "countries": [
     "392"
    ],
    "sources": [
     {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/japan-deploys-long-range-missiles-near-russia/article71805430.ece"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261212-rest-in-peace-punch-japan-bids-tearful-adieu-to-beloved-baby-monkey"
     },
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/11/japan-deploys-long-range-missiles-near-russia-amid-souring-relations-with-moscow"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/punch-the-monkey-dies-in-japan-zoo/"
     },
     {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/week-asia/politics/article/3377749/japan-puts-long-range-missiles-hokkaido-russia-threatens-countermeasures"
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/tearful-fans-pray-japanese-zoo-after-punch-orphaned-138867322"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-12-13",
-   "rank": 13,
-   "title": "Gunman with swastika conducts deadly ‘targeted attack’ at US mosque",
-   "summary": "​A heavily armed gunman wearing ballistic armor with a swastika opened fire outside an Islamic centre in Milwaukee, killing one person and wounding another before he was shot dead by an observer.",
-   "countries": [
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377809/2-dead-including-suspected-shooter-after-shooting-us-mosque-wisconsin"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-12-14",
+   "id": "2026-12-13-14",
    "rank": 14,
-   "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
-   "summary": "Former Prime Minister Benjamin Netanyahu has been Israel’s great survivor, with an unmatched record of political comebacks.",
+   "title": "Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion",
+   "summary": "Serbian officials have not yet narrowed down the possible causes of the fatal explosion.",
    "countries": [
-    "376"
+    "688"
    ],
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html"
+     "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html"
     },
     {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/11/israels-next-government-will-look-nothing-like-netanyahus/"
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-13/what-we-know-serbia-prva-iskra-explosion-why-it-matters/107493994"
     }
    ],
    "outlets": 2
   },
   {
-   "id": "2026-12-12-15",
+   "id": "2026-12-13-15",
    "rank": 15,
-   "title": "Maryland declares State of Emergency over cyberattacks",
-   "summary": "Maryland Governor Wes Moore declared a state of emergency after cyberattacks shut down government sites across the US.",
+   "title": "Belgian government collapses: King accepts PM's resignation after budget talks fail",
+   "summary": "Belgium’s government has collapsed after Prime Minister Bart De Wever submitted his resignation to the King on Saturday, according to the Royal Palace.",
    "countries": [
-    "840"
+    "056",
+    "250",
+    "380"
+   ],
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail"
+    },
+    {
+     "name": "RFI",
+     "url": "https://www.rfi.fr/en/international/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-13-16",
+   "rank": 16,
+   "title": "South Africa probing teen’s flight to Hong Kong without documents check",
+   "summary": "Authorities say the 16-year-old skipped the check-in and boarding processes for the flight from Johannesburg.",
+   "countries": [
+    "710",
+    "344"
    ],
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss"
     },
     {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/maryland-declares-state-of-emergency-cyberattacks-17-states-b3101417.html"
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/hong-kong/transport/article/3377819/cathay-helps-probe-how-teen-boarded-south-africa-hong-kong-flight-without-checks"
     }
    ],
    "outlets": 2
   },
   {
-   "id": "2026-12-12-16",
-   "rank": 16,
-   "title": "Nigerian authorities confirm major data breach of world leaders' travel documents",
-   "summary": "The Nigerian government has confirmed a large-scale data breach of its migration database",
+   "id": "2026-12-13-17",
+   "rank": 17,
+   "title": "Haiti evacuates thousands from city near capital as forces battle gangs",
+   "summary": "The mass exodus begins days after troops from El Salvador landed in Carrefour to oust gangs controlling the city.",
    "countries": [
-    "566",
-    "356"
+    "332",
+    "222"
    ],
    "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss"
+    },
     {
      "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/nigerian-authorities-confirm-large-scale-data-breach-world-138840373"
-    },
+     "url": "https://abcnews.com/International/wireStory/thousands-evacuated-city-haitis-capital-international-forces-battle-138878752"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-13-18",
+   "rank": 18,
+   "title": "Vance tells U.S. executives at G20 ‘era of globalism is over’",
+   "summary": "J.D. Vance warned corporate leaders that sending jobs and factories oversees was no longer celebrated as \"efficiency\" and was instead a liability",
+   "countries": [
+    "840"
+   ],
+   "sources": [
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/nigerian-authorities-confirm-large-scale-data-breach-of-world-leaders-travel-documents-including-pm-modis/article71803437.ece"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-12-17",
-   "rank": 17,
-   "title": "What to know about the new US ban on popular hemp products",
-   "summary": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
-   "countries": [
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.thehindu.com/news/international/vance-tells-us-executives-at-g20-era-of-globalism-is-over/article71809900.ece"
     },
     {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/hemp-ban-thc-gummies-congress-seltzers-cbd-b3101450.html"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-12-18",
-   "rank": 18,
-   "title": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal",
-   "summary": "Netflix is paying| FIFA between $3.5-$4bn for the World Cup broadcast rights, according to sources cited by US media.",
-   "countries": [
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/sports/soccer/netflix-wins-u-s-broadcast-rights-to-2030-and-2034-men-s-world-cups-reports-9.7458202?cmp=rss"
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/us/politics/article/3377859/globalism-over-vance-says-vice-president-sets-tone-us-hosting-g20"
     }
    ],
    "outlets": 2
   }
  ],
  "video": {
-  "edition": "2026-12-12",
-  "file": "videos/2026-12-12.mp4",
-  "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-  "credit": "Satellite view of Holiday, 2026-11-13. Contains modified Copernicus Sentinel data 2026.",
-  "storyId": "2026-12-12-01",
+  "edition": "2026-12-13",
+  "file": "videos/2026-12-13.mp4",
+  "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+  "credit": "Satellite view of Belgrade, 2026-12-09. Contains modified Copernicus Sentinel data 2026.",
+  "storyId": "2026-12-13-01",
   "tokens": [
-   "ukraine",
-   "russia",
-   "signal",
-   "support",
-   "trump",
-   "backed",
-   "christma",
-   "ceasefire"
+   "blast",
+   "serbia",
+   "explosive",
+   "factory",
+   "kill",
+   "injure",
+   "700"
   ]
  },
  "videos": [
+  {
+   "edition": "2026-12-13",
+   "file": "videos/2026-12-13.mp4",
+   "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+   "credit": "Satellite view of Belgrade, 2026-12-09. Contains modified Copernicus Sentinel data 2026."
+  },
   {
    "edition": "2026-12-12",
    "file": "videos/2026-12-12.mp4",
@@ -541,12 +554,6 @@
    "edition": "2026-12-03",
    "file": "videos/2026-12-03.mp4",
    "title": "LIVE: Nvidia CEO Jensen Huang testifies at Senate hearing on China chips",
-   "credit": ""
-  },
-  {
-   "edition": "2026-12-02",
-   "file": "videos/2026-12-02.mp4",
-   "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
    "credit": ""
   }
  ]
