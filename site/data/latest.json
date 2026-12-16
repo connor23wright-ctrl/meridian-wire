@@ -1,536 +1,512 @@
 {
- "edition": "2026-12-15",
- "generated": "2026-12-15T10:48:43.652Z",
+ "edition": "2026-12-16",
+ "generated": "2026-12-16T06:33:49.287Z",
  "names": {
+  "112": "Belarus",
   "124": "Canada",
   "156": "China",
-  "170": "Colombia",
-  "192": "Cuba",
-  "218": "Ecuador",
-  "250": "France",
-  "275": "Palestine",
+  "158": "Taiwan",
   "276": "Germany",
+  "332": "Haiti",
   "356": "India",
-  "364": "Iran",
-  "376": "Israel",
   "392": "Japan",
   "408": "North Korea",
   "410": "South Korea",
   "484": "Mexico",
-  "504": "Morocco",
-  "558": "Nicaragua",
-  "604": "Peru",
-  "616": "Poland",
+  "554": "New Zealand",
   "643": "Russia",
-  "704": "Vietnam",
-  "710": "South Africa",
+  "784": "United Arab Emirates",
   "804": "Ukraine",
-  "826": "United Kingdom",
   "840": "United States",
   "862": "Venezuela",
-  "076": "Brazil"
+  "056": "Belgium"
  },
  "stories": [
   {
-   "id": "2026-12-15-01",
+   "id": "2026-12-16-01",
    "rank": 1,
-   "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-   "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
    "countries": [
-    "643",
     "840",
     "804",
-    "276",
-    "710"
+    "643",
+    "156",
+    "158"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit"
     },
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
+     "url": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus"
     }
    ],
-   "outlets": 12
+   "outlets": 10
   },
   {
-   "id": "2026-12-15-02",
+   "id": "2026-12-16-02",
    "rank": 2,
-   "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-   "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+   "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+   "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
    "countries": [
-    "076"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94"
-    },
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf"
-    }
-   ],
-   "outlets": 9
-  },
-  {
-   "id": "2026-12-15-03",
-   "rank": 3,
-   "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-   "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-   "countries": [
-    "156"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/"
-    }
-   ],
-   "outlets": 8
-  },
-  {
-   "id": "2026-12-15-04",
-   "rank": 4,
-   "title": "US signs trade deals with Vietnam and India at G20",
-   "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-   "countries": [
+    "643",
+    "804",
+    "112",
     "840",
-    "356",
-    "704",
-    "124",
-    "484"
+    "784"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss"
+     "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss"
     },
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/mexico-us-push-interim-trade-deal-ahead-g20-138899350"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says"
+    }
+   ],
+   "outlets": 10
+  },
+  {
+   "id": "2026-12-16-03",
+   "rank": 3,
+   "title": "US Border Patrol agent charged with murder of Alex Pretti",
+   "summary": "US Border Patrol agent Jesus Ochoa, has been charged with the murder of Alex Pretti, an intensive care nurse shot dead.",
+   "countries": [
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss"
     },
     {
      "name": "CBC",
-     "url": "https://www.cbc.ca/news/politics/modi-carney-trade-deal-details-9.7461395?cmp=rss"
-    }
-   ],
-   "outlets": 7
-  },
-  {
-   "id": "2026-12-15-05",
-   "rank": 5,
-   "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-   "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-   "countries": [
-    "376",
-    "275"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.cbc.ca/news/world/federal-officer-charged-death-alex-pretti-9.7462754?cmp=rss"
     },
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html"
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti"
     },
     {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/eisenkot-prime-minister-israel-inquiry-october-7-attack/"
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/alex-pretti-border-patrol-jesus-ochao-shooting-charges-b3103364.html"
     }
    ],
    "outlets": 6
   },
   {
-   "id": "2026-12-15-06",
-   "rank": 6,
-   "title": "Judge throws out classified leak case against former FBI boss James Comey",
-   "summary": "The criminal case was the third filed by the Department of Justice against Comey, a prominent critic of Trump.",
+   "id": "2026-12-16-04",
+   "rank": 4,
+   "title": "Venezuela pardons more than 1,000 people detained over political protests",
+   "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
    "countries": [
-    "840"
+    "862"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&amp;at_campaign=rss"
     },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/james-comey-charges-thrown-out-classified-info-leak-9.7461339?cmp=rss"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/james-comey-criminal-case-doj-dismissed-b3102647.html"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-15-07",
-   "rank": 7,
-   "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-   "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
-   "countries": [
-    "643",
-    "804",
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/russia-ukraine-war-ceasefire-christmas-new-year-holidays/"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/us-president-trump-says-vladimir-putin-agreed-to-ukraine-holiday-ceasefires-prisoner-swap/article71815252.ece"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-15-08",
-   "rank": 8,
-   "title": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
-   "summary": "The announcement came amid warnings that the Kremlin is likely to increase so-called hybrid attacks next year.",
-   "countries": [
-    "643",
-    "826",
-    "616"
-   ],
-   "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/russia-uk-britain-energy-cyberattack-hack/"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/player/play/9.7461745?cmp=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/uks-burnham-accuses-russia-of-cyberattack-on-energy-sector-moscow-denies-accusation/article71813324.ece"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-15-09",
-   "rank": 9,
-   "title": "Venezuela’s Rodriguez pardons 1,200 people in major amnesty push",
-   "summary": "Venezuela’s Interim President Delcy Rodriguez pardoned about 1,200 people on Monday – including hundreds held in custody – in what she called the largest amnesty in the country’s history.",
-   "countries": [
-    "862",
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push"
+     "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html"
     },
     {
      "name": "ABC News",
      "url": "https://abcnews.com/International/wireStory/venezuelas-delcy-rodrguez-announces-pardons-1000-people-138926506"
     },
     {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/venezuela-releases-some-prisoners-after-rodriguez-announces-pardons-for-more-than-1000-people/article71816633.ece"
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/venezuela-rodriguez-pardon-prisoners-9.7462065?cmp=rss"
+    }
+   ],
+   "outlets": 6
+  },
+  {
+   "id": "2026-12-16-05",
+   "rank": 5,
+   "title": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
+   "summary": "Police seek extradition of unnamed suspect arrested abroad on Tuesday.",
+   "countries": [
+    "554"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss"
     },
     {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/14/venezuelas-acting-president-announces-sweeping-pardon-more-than-1000-people/"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/manslaughter-charges-filed-2010-new-zealand-mine-explosion-138959078"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/australasia/new-zealand-pike-river-explosion-suspect-arrest-b3103487.html"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-16-06",
+   "rank": 6,
+   "title": "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners: report",
+   "summary": "People briefed ‌on ⁠his classified testimony to the House Intelligence Committee did not offer a ⁠time frame for when those affairs occurred but said Mr.",
+   "countries": [
+    "840",
+    "158",
+    "156"
+   ],
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-acknowledged-more-affairs-with-foreigners-report/article71820750.ece"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/nvidia-jensen-huang-affairs-foreigners-congress-b3103490.html"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/world/us/nvidia-ceo-jensen-huang-admits-to-more-affairs-with-foreign-women-including-in-taiwan/articleshow/136774941.cms"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing"
     }
    ],
    "outlets": 4
   },
   {
-   "id": "2026-12-15-10",
-   "rank": 10,
-   "title": "Colombia severs diplomatic ties with Cuba and Nicaragua",
-   "summary": "Colombia President Abelardo de la Espriella has formally severed diplomatic relations with Cuba and Nicaragua.",
+   "id": "2026-12-16-07",
+   "rank": 7,
+   "title": "Three people injured after planes clip tails at JFK airport in New York",
+   "summary": "Authorities say three people received minor injuries and that the airport is running as normal.",
    "countries": [
-    "170",
-    "192",
-    "558",
-    "840",
-    "364"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua-president/article71816367.ece"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/15/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua-president-de-la-espriella-says"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-15-11",
-   "rank": 11,
-   "title": "North Korea to revise nuclear posture over threats from South Korea and Japan",
-   "summary": "North Korea said on Tuesday it would overhaul its nuclear defence strategy in response to growing military cooperation between the US, South Korea and Japan, announcing plans to accelerate its weapons…",
-   "countries": [
-    "392",
-    "408",
-    "410",
     "840"
-   ],
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/15/north-korea-says-us-south-korea-japan-threats-prompt-nuclear-policy-shift"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/asia/east-asia/article/3378075/north-korea-blames-us-south-korea-japan-nuclear-posture-reset"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-15-12",
-   "rank": 12,
-   "title": "'Some of them I do not like', Trump on G20 leaders",
-   "summary": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
-   "countries": [
-    "840",
-    "156"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261215-g20-leaders-to-tackle-ai-risks-ahead-of-trump-xi-dinner"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-melania-joke-g20-summit-b3102865.html"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-15-13",
-   "rank": 13,
-   "title": "Colombia plans to extradite four suspects to US over plot against president",
-   "summary": "Authorities say the suspects belong to a rebel group Washington designated as a 'terrorist organisation' in 2021.",
-   "countries": [
-    "840",
-    "170"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/15/colombia-plans-to-extradite-four-suspects-to-us-over-plot-against-president?traffic_source=rss"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/colombia-seeks-extradite-suspects-us-alleged-plot-kill-138907055"
+     "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/colombia-seeks-to-extradite-suspects-to-us-over-alleged-plot-to-kill-president/article71815548.ece"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-15-14",
-   "rank": 14,
-   "title": "Ecuador declares 90-day national emergency over El Nino",
-   "summary": "This year's El Nino is the strongest since modern records began in 1950, according to the UN's World Meteorological Organization",
-   "countries": [
-    "218",
-    "604"
-   ],
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/ecuador-declares-90-day-national-emergency-over-el-nino/article71812965.ece"
+     "url": "https://www.thehindu.com/news/international/two-aircraft-collide-on-taxiway-at-new-yorks-jfk-airport-report/article71817061.ece"
     },
     {
      "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/14/ecuador-declares-90-day-national-emergency-over-el-nino-related-storm-damage"
+     "url": "https://www.euronews.com/2026/12/15/three-injured-after-two-planes-collide-at-jfk-international-airport"
     },
     {
      "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/peru-dengue-el-nino-heatwave-national-emergency-b3102598.html"
+     "url": "https://www.independent.co.uk/news/world/americas/jfk-airport-planes-collision-b3102831.html"
     }
    ],
-   "outlets": 3
+   "outlets": 4
   },
   {
-   "id": "2026-12-15-15",
-   "rank": 15,
-   "title": "Trump won’t reveal if Jensen Huang is coming to his G20 dinner at Mar-a-Lago",
-   "summary": "Trump is hosting world leaders and business executives at his personal Mar-a-Lago club for global dinner on Monday that will include China’s Xi Jinping",
+   "id": "2026-12-16-08",
+   "rank": 8,
+   "title": "At least 62 killed in strong earthquake in China",
+   "summary": "China's President Xi Jinping is in Miami for the G20 summit meeting as a strong earthquake strikes northwestern China's Gansu province.",
    "countries": [
-    "840",
     "156"
    ],
    "sources": [
     {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/people-displaced-deadly-earthquake-northwest-china-face-freezing-138930780"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/video/2026/12/15/china-earthquake-survivors-struggle-to-stay-warm-in-emergency-shelters"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-16-09",
+   "rank": 9,
+   "title": "Charges refiled against actor Timothy Busfield accusing him of sexual contact with a child",
+   "summary": "New Mexico prosecutors refiled charges Tuesday accusing actor Timothy Busfield of criminal sexual contact with a child, months after a judge dismissed an indictment against him.",
+   "countries": [
+    "484",
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/entertainment/timothy-busfield-charges-refiled-9.7463339?cmp=rss"
+    },
+    {
      "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-jensen-huang-g20-dinner-b3102651.html"
+     "url": "https://www.independent.co.uk/news/world/americas/new-mexico-santa-fe-b3103471.html"
     },
     {
      "name": "South China Morning Post",
-     "url": "https://www.scmp.com/tech/big-tech/article/3378085/nvidia-ceo-jensen-huang-skips-trumps-mar-lago-g20-dinner-amid-china-export-scrutiny"
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378265/us-prosecutors-refile-child-sex-contact-charges-against-west-wing-actor-timothy-busfield"
     }
    ],
-   "outlets": 2
+   "outlets": 3
   },
   {
-   "id": "2026-12-15-16",
-   "rank": 16,
-   "title": "🔴 Morocco appoints Zineb Bentahila as first ever ambassador to Israel",
-   "summary": "Bentahila is a career diplomat and last served as deputy chief of mission at Morocco’s embassy to the United States in Washington.",
+   "id": "2026-12-16-10",
+   "rank": 10,
+   "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
+   "summary": "UN has expressed concern over the high death toll in an ongoing offensive in Carrefour, west of Port-au-Prince.",
    "countries": [
-    "504",
-    "376",
+    "332"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/un-denounces-killings-anti-gang-haiti-9.7462832?cmp=rss"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-16-11",
+   "rank": 11,
+   "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+   "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+   "countries": [
+    "276"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/german-far-right-state-leader-to-establish-remigration-office/article71818964.ece"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-16-12",
+   "rank": 12,
+   "title": "ICC urges EU to act 'now' and protect it from looming US sanctions",
+   "summary": "The International Criminal Court (ICC) on Tuesday called on the EU to help it keep operating in the face of US sanctions which will come into force in April.",
+   "countries": [
     "840"
    ],
    "sources": [
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel"
+     "url": "https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions"
     },
     {
      "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/15/morocco-appoints-zineb-bentahila-as-first-ever-ambassador-to-israel-years-after-abraham-ac"
+     "url": "https://www.euronews.com/2026/12/15/time-to-act-is-now-icc-urges-eu-to-take-action-to-protect-it-against-us-sanctions"
+    },
+    {
+     "name": "RFI",
+     "url": "https://www.rfi.fr/en/international/20261215-icc-urges-eu-to-act-now-to-protect-it-against-us-sanctions"
     }
    ],
-   "outlets": 2
+   "outlets": 3
   },
   {
-   "id": "2026-12-15-17",
-   "rank": 17,
-   "title": "Microsoft restores services after Azure outage that grounded over 250 IndiGo flights",
-   "summary": "The Microsoft Azure outage that halted IndiGo’s operations led to passengers being stranded in airports across India",
+   "id": "2026-12-16-13",
+   "rank": 13,
+   "title": "North Korea vows to bolster nuclear forces",
+   "summary": "North Korea says it is facing growing hostilities from the United States and its allies.",
+   "countries": [
+    "408",
+    "840",
+    "643",
+    "410",
+    "392"
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/north-korea-nuclear-us-south-korea-bolstering-forces/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/north-korea-decisive-steps-bolstering-nuclear-forces-upcoming-138925631"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/15/north-korea-says-us-south-korea-japan-threats-prompt-nuclear-policy-shift"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-16-14",
+   "rank": 14,
+   "title": "Death toll from India’s mine blast rises to at least 18",
+   "summary": "Rescuers have retrieved another seven bodies from a mine in India where the death toll from an explosion has killed 18.",
    "countries": [
     "356"
    ],
    "sources": [
     {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/sci-tech/technology/microsoft-restores-services-after-azure-outage-that-grounded-over-250-indigo-flights/article71813079.ece"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss"
     },
     {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/business/2026/12/14/microsoft-outage-affects-flights-india/"
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/india-coal-mine-blast-toll-climbs-8-dozens-138965431"
     }
    ],
    "outlets": 2
   },
   {
-   "id": "2026-12-15-18",
-   "rank": 18,
-   "title": "Brazil mourns Amazon defender Chief Raoni ahead of village burial",
-   "summary": "Brazil is in mourning for Raoni Metuktire, the Kayapo leader who spent five decades fighting to protect the Amazon and its Indigenous peoples.",
+   "id": "2026-12-16-15",
+   "rank": 15,
+   "title": "Two air traffic controllers fired for leaving LaGuardia tower before fatal Air Canada crash",
+   "summary": "Two air traffic controllers have been fired for leaving the tower at New York’s LaGuardia Airport an hour early on the night that an Air Canada jet smashed into a fire truck crossing the runway, killing both…",
    "countries": [
-    "076",
-    "250"
+    "840",
+    "124"
    ],
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261214-brazil-mourns-amazon-defender-chief-raoni-ahead-of-village-burial"
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/world/us/two-air-traffic-controllers-fired-for-leaving-laguardia-tower-before-fatal-air-canada-crash/articleshow/136779131.cms"
     },
     {
-     "name": "RFI",
-     "url": "https://www.rfi.fr/en/international/20261215-world-mourns-amazon-defender-chief-raoni-ahead-of-village-burial"
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378242/us-fires-2-air-traffic-controllers-who-left-early-night-deadly-laguardia-crash"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-16-16",
+   "rank": 16,
+   "title": "MacKenzie Scott donates $1 billion to Feeding America, her largest publicly disclosed gift",
+   "summary": "Feeding America, the largest domestic network of hunger-relief groups in the United States, is receiving a $1 billion gift from the philanthropist MacKenzie Scott",
+   "countries": [
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/mackenzie-scott-united-states-new-york-donald-trump-americans-b3103379.html"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/technology/tech-news/jeff-bezos-ex-wife-mackenzie-scott-makes-record-1-billion-donation-to-us-hunger-relief-charity-feeding-america-more-than-250-food-banks-will-receive-unrestricted-funding-as-grocery-prices-rise-food-pantry-visits-surge-and-millions-of-americans-face-possible-snap-eligibility-cuts/articleshow/136778075.cms"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-16-17",
+   "rank": 17,
+   "title": "U.S. police probe 15 bodies found in idling truck",
+   "summary": "Police say that at this stage there is no indication the deaths were the result of foul play",
+   "countries": [
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/us-police-probe-15-bodies-found-in-idling-truck/article71821111.ece"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/decomposed-bodies-truck-los-angeles-b3103031.html"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-16-18",
+   "rank": 18,
+   "title": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
+   "summary": "Talks for the agreement started in 2007, but several disagreements led to their suspension and delay.",
+   "countries": [
+    "356",
+    "840",
+    "056"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/asia/india/india-us-trade-deal-modi-trump-election-b3102763.html"
     }
    ],
    "outlets": 2
   }
  ],
  "video": {
-  "edition": "2026-12-15",
-  "file": "videos/2026-12-15.mp4",
-  "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-  "credit": "Satellite view of Vladimir, 2026-11-01. Contains modified Copernicus Sentinel data 2026.",
-  "storyId": "2026-12-15-01",
+  "edition": "2026-12-16",
+  "file": "videos/2026-12-16.mp4",
+  "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+  "credit": "Satellite view of Beaumont, 2026-12-13. Contains modified Copernicus Sentinel data 2026.",
+  "storyId": "2026-12-16-01",
   "tokens": [
    "trump",
-   "take",
-   "tango",
-   "end",
-   "war",
-   "ukraine",
+   "close",
+   "g20",
+   "summit",
+   "saying",
    "putin",
-   "addresse",
-   "g20"
+   "want",
+   "deal",
+   "zelensky",
+   "does"
   ]
  },
  "videos": [
+  {
+   "edition": "2026-12-16",
+   "file": "videos/2026-12-16.mp4",
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "credit": "Satellite view of Beaumont, 2026-12-13. Contains modified Copernicus Sentinel data 2026."
+  },
   {
    "edition": "2026-12-15",
    "file": "videos/2026-12-15.mp4",
@@ -565,12 +541,6 @@
    "edition": "2026-12-06",
    "file": "videos/2026-12-06.mp4",
    "title": "Eisenkot announces new government in Israel",
-   "credit": ""
-  },
-  {
-   "edition": "2026-12-05",
-   "file": "videos/2026-12-05.mp4",
-   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
    "credit": ""
   }
  ]
