@@ -1,513 +1,506 @@
 {
- "edition": "2026-12-16",
- "generated": "2026-12-16T21:42:53.124Z",
+ "edition": "2026-12-17",
+ "generated": "2026-12-17T18:26:00.375Z",
  "names": {
   "112": "Belarus",
   "124": "Canada",
   "156": "China",
   "250": "France",
-  "275": "Palestine",
-  "332": "Haiti",
-  "336": "Vatican",
+  "276": "Germany",
   "356": "India",
   "364": "Iran",
   "376": "Israel",
-  "404": "Kenya",
-  "484": "Mexico",
   "524": "Nepal",
-  "554": "New Zealand",
+  "566": "Nigeria",
+  "608": "Philippines",
   "634": "Qatar",
   "643": "Russia",
+  "688": "Serbia",
   "710": "South Africa",
-  "716": "Zimbabwe",
   "760": "Syria",
   "804": "Ukraine",
   "826": "United Kingdom",
-  "840": "United States"
+  "840": "United States",
+  "862": "Venezuela",
+  "036": "Australia"
  },
  "stories": [
   {
-   "id": "2026-12-16-01",
+   "id": "2026-12-17-01",
    "rank": 1,
-   "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-   "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-   "countries": [
-    "643",
-    "804",
-    "840",
-    "112"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
-    }
-   ],
-   "outlets": 10
-  },
-  {
-   "id": "2026-12-16-02",
-   "rank": 2,
-   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-   "countries": [
-    "840",
-    "804",
-    "156",
-    "643",
-    "250"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/beyond-politics-viral-moments-from-this-years-g20-summit?traffic_source=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261216-did-trump-really-say-he-has-no-respect-for-emmanuel-macron-at-the-g20"
-    }
-   ],
-   "outlets": 10
-  },
-  {
-   "id": "2026-12-16-03",
-   "rank": 3,
-   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-   "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-   "countries": [
-    "376",
-    "760",
-    "524"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers"
-    }
-   ],
-   "outlets": 8
-  },
-  {
-   "id": "2026-12-16-04",
-   "rank": 4,
-   "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-   "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
-   "countries": [
-    "404"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/hippo-meat-anthrax-kenya-human-deaths/"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/anthrax-infected-hippo-meat-kills-5-people-sends-138965933"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/anthrax-infected-hippo-meat-kills-5-people-sends-23-others-to-hospital-in-kenya/article71821922.ece"
-    }
-   ],
-   "outlets": 7
-  },
-  {
-   "id": "2026-12-16-05",
-   "rank": 5,
-   "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
-   "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-   "countries": [
-    "840",
-    "156"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/federal-officer-charged-death-alex-pretti-9.7462754?cmp=rss"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-16-06",
-   "rank": 6,
-   "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-   "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+   "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+   "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
    "countries": [
     "840"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss"
     },
     {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-e-jean-carroll-verdict-supreme-court-b3103926.html"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261217-trump-claims-will-veto-epstein-bill-again-and-again"
     },
     {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378369/supreme-court-hear-trumps-appeal-us83-million-e-jean-carroll-verdict"
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick"
     }
    ],
-   "outlets": 5
+   "outlets": 11
   },
   {
-   "id": "2026-12-16-07",
-   "rank": 7,
-   "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-   "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
+   "id": "2026-12-17-02",
+   "rank": 2,
+   "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+   "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
    "countries": [
-    "376",
-    "275"
+    "608"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html"
+     "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
     },
     {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/israel-pm-vows-crackdown-after-racist-anti-arab-riot/article71824219.ece"
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
     },
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/16/israels-pm-gadi-eisenkot-vows-crackdown-on-racist-violence-against-arab-citizens"
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/philippines-vice-president-sara-duterte-removed-from-post-over-unexplained-wealth-13624830"
     }
    ],
-   "outlets": 4
+   "outlets": 9
   },
   {
-   "id": "2026-12-16-08",
-   "rank": 8,
-   "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
-   "summary": "A massive anti-gang offensive in Carrefour failed to protect its half million civilians, many of whom are risking their lives in an attempt to escape.",
-   "countries": [
-    "332"
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/rights-chief-denounces-killings-anti-gang-offensive-thousands-138948099"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/un-denounces-killings-anti-gang-haiti-9.7462832?cmp=rss"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-16-09",
-   "rank": 9,
-   "title": "Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later",
-   "summary": "A person arrested overseas is expected to be extradited to face charges over the deaths of 29 miners in the disaster, one of the worst in the country’s history.",
-   "countries": [
-    "554"
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/manslaughter-charges-filed-2010-new-zealand-mine-explosion-138959078"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/australasia/new-zealand-pike-river-explosion-suspect-arrest-b3103487.html"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-16-10",
-   "rank": 10,
-   "title": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
-   "summary": "Ferran Torres and Quinten Ndjantou net in Paris-Saint Germain's 2-0 win over Mamelodi Sundowns of South Africa.",
-   "countries": [
-    "250",
-    "634",
-    "710"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/sport/20261216-psg-see-off-sundowns-to-retain-intercontinental-cup"
-    },
-    {
-     "name": "RFI",
-     "url": "https://www.rfi.fr/en/sports/20261216-history-men-psg-beat-mamelodi-sundowns-to-retain-intercontinental-cup"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-16-11",
-   "rank": 11,
-   "title": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
-   "summary": "A British court sentenced Robinson, whose real name is Stephen Yaxley-Lennon, for harassing two journalists.",
+   "id": "2026-12-17-03",
+   "rank": 3,
+   "title": "UK’s Burnham announces plan to replace House of Lords with elected senate",
+   "summary": "In a rare intervention, Buckingham Palace issued a statement that appeared to raise concerns over the plan.",
    "countries": [
     "826"
    ],
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html"
+     "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/uk-house-of-lords-andy-burnham-plan-to-abolish-parliamentary-chamber/"
     },
     {
      "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/british-activist-tommy-robinson-avoids-jail-term-harassing-138967851"
+     "url": "https://abcnews.com/International/wireStory/andy-burnham-10-year-plan-fix-britain-decade-138996179"
+    }
+   ],
+   "outlets": 8
+  },
+  {
+   "id": "2026-12-17-04",
+   "rank": 4,
+   "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+   "summary": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
+   "countries": [
+    "376",
+    "760",
+    "524",
+    "356"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/israeli-strike-syria-kills-peacekeepers-9.7463794?cmp=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/india-condemns-accidental-israeli-strike-on-un-post-in-syria-three-nepalese-personnel-killed/article71825420.ece"
+    }
+   ],
+   "outlets": 7
+  },
+  {
+   "id": "2026-12-17-05",
+   "rank": 5,
+   "title": "France’s Far Right Joins Memorial to Holocaust Survivor, Spurring Furor",
+   "summary": "The family of Ginette Kolinka, who died last week, asked the far-right National Rally not to attend.",
+   "countries": [
+    "250",
+    "276"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/17/world/europe/france-holocaust-kolinka-far-right.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261217-replay-france-pays-national-tribute-to-holocaust-survivor-ginette-kolinka"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/macron-honors-holocaust-survivor-ginette-kolinka-urges-france-139005692"
+    },
+    {
+     "name": "RFI",
+     "url": "https://www.rfi.fr/en/france/20261217-france-honours-holocaust-survivor-kolinka-with-call-to-fight-anti-semitism"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-17-06",
+   "rank": 6,
+   "title": "Former fighter pilot extradited from Australia to face charges in US",
+   "summary": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
+   "countries": [
+    "840",
+    "036",
+    "156",
+    "710",
+    "826"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/daniel-duggan-extradited-australia-china-pilots/"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/daniel-duggan-extradited-australia-us-b3104453.html"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/australasia/article/3378453/ex-us-marine-duggan-extradited-australia-face-chinese-training-charges"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-17-07",
+   "rank": 7,
+   "title": "Witnessing a Russia-Ukraine Prisoner Swap",
+   "summary": "Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war.",
+   "countries": [
+    "804",
+    "643",
+    "840",
+    "112"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/video/inside-largest-ukraine-russia-prisoner-swap-since-war-began/"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/us-envoys-kushner-witkoff-confront-limits-of-diplomacy-in-ukraine/article71825473.ece"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-16-12",
+   "id": "2026-12-17-08",
+   "rank": 8,
+   "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+   "summary": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
+   "countries": [
+    "862"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/icc-unseals-arrest-warrants-2-venezuelan-officials-crimes-138999903"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-17-09",
+   "rank": 9,
+   "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
+   "summary": "President Trump said Ukraine did not want to end the war.",
+   "countries": [
+    "804",
+    "643",
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/16/trumps-g-20-putin-got-platform-zelensky-got-blame/"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/trump-putin-zelensky-prisoner-swap-ukraine-b3104314.html"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-17-10",
+   "rank": 10,
+   "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
+   "summary": "Alice Huang and Kang Wei face potential indictment over billions of dollars worth of Nvidia AI chips smuggled to China.",
+   "countries": [
+    "840",
+    "156"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/17/us-commerce-chief-lutnick-says-alice-huang-will-be-indicted-very-soon"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/us/diplomacy/article/3378525/lutnick-rejects-allegations-weak-china-chip-controls-fiery-us-senate-hearing"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-17-11",
+   "rank": 11,
+   "title": "EU fines TikTok $2 billion over ‘harmful impact’ on users",
+   "summary": "TikTok has been fined a record 1.9 billion euros ($2.1bn) by the European Commission over its “addictive” features.",
+   "countries": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/eu-hits-tiktok-hit-record-19-billion-euro-138999375"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-17/tiktok-fined-billions-by-eu-over-harmful-addictive-designs/107514502"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-17-12",
    "rank": 12,
-   "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-   "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+   "title": "Canada’s Spy Chief Sees Signs of Iran in Toronto Shootings",
+   "summary": "Dan Rogers, director of the Canadian Security Intelligence Service, pointed to Tehran for attacks on synagogues, Jewish businesses and the U.S.",
+   "countries": [
+    "124",
+    "364",
+    "840",
+    "643",
+    "156"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/canadas-spy-chief-points-iranian-role-shootings-synagogues-138984420"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/canada-spy-chief-says-threats-rising-from-russia-iran-and-china-does-not-list-india/article71824684.ece"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-17-13",
+   "rank": 13,
+   "title": "EU Commission president visits Serbia after deadly factory blast",
+   "summary": "European Commission President Ursula von der Leyen is visiting Serbia, saying she wants to show European Union solidarity with the Balkan country after a series of blasts killed 14 people and injured more than…",
+   "countries": [
+    "688"
+   ],
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/eu-commission-president-visits-serbia-after-deadly-factory-139003107"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/video/2026/12/17/serbia-residents-return-to-devastated-homes-after-deadly-factory-blasts"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-17-14",
+   "rank": 14,
+   "title": "France scraps legal obligation for married couples to have sex",
+   "summary": "France on Thursday changed its law to explicitly state that married couples are not obilged to have sex with each other.",
    "countries": [
     "250"
    ],
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&amp;at_campaign=rss"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/france/20261217-france-scraps-legal-obligation-for-married-couples-to-have-sex"
     },
     {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/le-pen-national-rally-auschwitz-rn-b3103551.html"
-    },
-    {
-     "name": "RFI",
-     "url": "https://www.rfi.fr/en/france/20261216-french-far-right-to-attend-holocaust-survivor-s-tribute-against-family-wishes-ginette-kolinka"
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/europe/article/3378530/france-scraps-notion-marital-duty-have-sex"
     }
    ],
-   "outlets": 3
+   "outlets": 2
   },
   {
-   "id": "2026-12-16-13",
-   "rank": 13,
-   "title": "U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo",
-   "summary": "The memo from Christian Turner, the ambassador to the U.S., described President Trump’s “friendship” with President Vladimir V.",
+   "id": "2026-12-17-15",
+   "rank": 15,
+   "title": "REPLAY: US Commerce secretary faces Senate grilling amid Nvidia scandal",
+   "summary": "US Commerce Secretary Howard Lutnick took a combative tone Thursday as he testified before lawmakers on the Nvidia scandal, pushing back on accusations that he was soft on national security.",
    "countries": [
     "840",
-    "826",
-    "643",
-    "804"
+    "156"
    ],
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html"
-    },
-    {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/16/uk-investigating-leak-ambassadors-angry-bird-trump-memo/"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261217-replay-us-commerce-secretary-faces-senate-grilling-amid-nvidia-scandal"
     },
     {
      "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/trump-putin-uk-ambassador-russia-ukraine-b3103126.html"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-16-14",
-   "rank": 14,
-   "title": "Zimbabwe mine collapse death toll climbs to 9 as search ends",
-   "summary": "The death toll from a mine collapse in Zimbabwe has risen to nine after six more bodies were recovered",
-   "countries": [
-    "356",
-    "716"
-   ],
-   "sources": [
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/zimbabwe-mine-collapse-death-toll-climbs-9-search-138974738"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/16/east-india-mine-blast-death-toll-rises-to-18-as-hopes-fade-for-finding-those-missing"
+     "url": "https://www.independent.co.uk/news/world/americas/nvidia-howard-lutnick-donald-trump-china-commerce-department-b3104599.html"
     }
    ],
    "outlets": 2
   },
   {
-   "id": "2026-12-16-15",
-   "rank": 15,
-   "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
-   "summary": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
+   "id": "2026-12-17-16",
+   "rank": 16,
+   "title": "Nigeria hit by nationwide blackouts after power grid collapse",
+   "summary": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
    "countries": [
-    "484",
-    "124",
-    "840"
+    "566"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&amp;at_campaign=rss"
     },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/monarch-butterflies-migration-scroller-9.7463643?cmp=rss"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-16-16",
-   "rank": 16,
-   "title": "Pentagon approves first conscientious objector discharge of the Iran war",
-   "summary": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
-   "countries": [
-    "364",
-    "840"
-   ],
-   "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/air-force-officer-leaves-iran-war-b3103961.html"
+     "url": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss"
     }
    ],
    "outlets": 2
   },
   {
-   "id": "2026-12-16-17",
+   "id": "2026-12-17-17",
    "rank": 17,
-   "title": "Alaska says no criminality in same-name US Senate race investigation",
-   "summary": "Critics accuse Democrats of recruiting candidate with same name as Republican; officials say no evidence laws broken.",
+   "title": "FIFA to 'revamp' Peace Prize after Trump controversy",
+   "summary": "FIFA will rework its Peace Prize to focus more on football impact - a year after its inaugural award to Donald Trump.",
    "countries": [
-    "840"
+    "840",
+    "634"
    ],
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss"
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/fifa-to-revamp-peace-prize-after-trump-controversy-13624644"
     },
     {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/dan-sullivan-investigation-alaska-senate-race-b3104146.html"
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/sports/football/top-stories/donald-trump-left-as-sole-winner-after-fifa-cancels-2026-peace-prize-and-orders-football-focused-relaunch/articleshow/136827058.cms"
     }
    ],
    "outlets": 2
   },
   {
-   "id": "2026-12-16-18",
+   "id": "2026-12-17-18",
    "rank": 18,
-   "title": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
-   "summary": "The pope urged President Herzog to resume efforts at diplomatic dialogue and work towards a 'just and lasting peace'.",
+   "title": "Netanyahu calls for new rally against government after days of violent protests",
+   "summary": "The former prime minister also condemned violence by his supporters, saying it could undermine “the just struggle to topple the government of fraud and surrender.”",
    "countries": [
-    "275",
-    "336",
     "376"
    ],
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss"
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
     },
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/pope-call-israel-president-raises-humanitarian-crisis-gaza-138978736"
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/middle-east/netanyahu-israel-protests-b3104554.html"
     }
    ],
    "outlets": 2
   }
  ],
  "video": {
-  "edition": "2026-12-16",
-  "file": "videos/2026-12-16.mp4",
-  "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+  "edition": "2026-12-17",
+  "file": "videos/2026-12-17.mp4",
+  "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
   "credit": "",
-  "storyId": "2026-12-16-01",
+  "storyId": "2026-12-17-01",
   "tokens": [
-   "envoy",
-   "kushner",
-   "witkoff",
-   "attend",
-   "largest",
-   "ukraine",
-   "russia",
-   "prisoner",
-   "swap"
+   "moment",
+   "trump",
+   "last",
+   "minute",
+   "veto",
+   "epstein",
+   "bill",
+   "read",
+   "house"
   ]
  },
  "videos": [
+  {
+   "edition": "2026-12-17",
+   "file": "videos/2026-12-17.mp4",
+   "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+   "credit": ""
+  },
   {
    "edition": "2026-12-16",
    "file": "videos/2026-12-16.mp4",
@@ -543,12 +536,6 @@
    "file": "videos/2026-12-10.mp4",
    "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
    "credit": "Satellite view of New York City, 2026-12-02. Contains modified Copernicus Sentinel data 2026."
-  },
-  {
-   "edition": "2026-12-06",
-   "file": "videos/2026-12-06.mp4",
-   "title": "Eisenkot announces new government in Israel",
-   "credit": ""
   }
  ]
 }
