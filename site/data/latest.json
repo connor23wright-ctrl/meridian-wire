@@ -1,66 +1,34 @@
 {
- "edition": "2026-12-18",
- "generated": "2026-12-18T18:06:29.973Z",
+ "edition": "2026-12-19",
+ "generated": "2026-12-19T17:37:35.713Z",
  "names": {
   "156": "China",
-  "208": "Denmark",
-  "242": "Fiji",
   "250": "France",
   "275": "Palestine",
-  "276": "Germany",
-  "300": "Greece",
-  "348": "Hungary",
   "356": "India",
   "376": "Israel",
   "380": "Italy",
+  "392": "Japan",
+  "408": "North Korea",
+  "410": "South Korea",
   "422": "Lebanon",
   "434": "Libya",
-  "498": "Moldova",
+  "470": "Malta",
   "524": "Nepal",
-  "608": "Philippines",
+  "642": "Romania",
   "643": "Russia",
-  "646": "Rwanda",
+  "706": "Somalia",
   "760": "Syria",
   "788": "Tunisia",
   "804": "Ukraine",
-  "826": "United Kingdom",
   "840": "United States",
   "862": "Venezuela",
-  "036": "Australia",
-  "040": "Austria"
+  "050": "Bangladesh"
  },
  "stories": [
   {
-   "id": "2026-12-18-01",
+   "id": "2026-12-19-01",
    "rank": 1,
-   "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
-   "summary": "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.",
-   "countries": [
-    "826"
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/uk-house-of-lords-andy-burnham-plan-to-abolish-parliamentary-chamber/"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/burnham-denies-rift-king-charles-iii-uk-leaders-139035192"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/uk-parliament-house-of-lords-burnham-9.7465237?cmp=rss"
-    }
-   ],
-   "outlets": 8
-  },
-  {
-   "id": "2026-12-18-02",
-   "rank": 2,
    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
    "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
    "countries": [
@@ -74,7 +42,7 @@
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss"
     },
     {
      "name": "CBS News",
@@ -85,267 +53,340 @@
      "url": "https://www.thehindu.com/news/international/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike/article71831963.ece"
     }
    ],
-   "outlets": 8
+   "outlets": 6
   },
   {
-   "id": "2026-12-18-03",
-   "rank": 3,
-   "title": "US Congress overrides Trump's Epstein veto in humiliating rebuke",
-   "summary": "US lawmakers voted overwhelmingly Thursday to override Donald Trump's veto of a bill to force the release of more files on Jeffrey Epstein, with Republicans joining Democrats to hand a stunning rebuke to the…",
+   "id": "2026-12-19-02",
+   "rank": 2,
+   "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+   "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
    "countries": [
     "840"
    ],
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "DW",
-     "url": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-world-4025-rdf"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo"
     },
     {
      "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/us-congress-veto-override-votes-epstein-9.7465463?cmp=rss"
+     "url": "https://www.cbc.ca/news/world/luigi-mangione-sentencing-9.7466993?cmp=rss"
     },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/epstein-records-bill-becomes-law-as-united-us-congress-swiftly-overrides-trumps-veto/article71828616.ece"
+     "url": "https://www.thehindu.com/news/international/ny-judge-sentences-mangione-to-35-years-in-prison-in-health-exec-killing/article71832960.ece"
     }
    ],
    "outlets": 6
   },
   {
-   "id": "2026-12-18-04",
-   "rank": 4,
-   "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-   "summary": "Eight of them were women and seven were children.",
+   "id": "2026-12-19-03",
+   "rank": 3,
+   "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
+   "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
    "countries": [
-    "380",
-    "434",
-    "788"
+    "862",
+    "840"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261218-15-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa"
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528"
     },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/soldier-convicted-polymarket-maduro-betting-9.7468301?cmp=rss"
+    }
+   ],
+   "outlets": 6
+  },
+  {
+   "id": "2026-12-19-04",
+   "rank": 4,
+   "title": "19 migrants, including 9 children, dead in shipwreck off Italian island",
+   "summary": "Lampedusa sits just 90 miles off the coast of Tunisia and is an entry point for migrants hoping to reach Europe.",
+   "countries": [
+    "380",
+    "788",
+    "470",
+    "434"
+   ],
+   "sources": [
     {
      "name": "CBS News",
      "url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/death-toll-migrant-shipwreck-off-italy-rises-19-139058522"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/death-toll-in-migrant-shipwreck-off-italy-rises-to-19-including-nine-children/article71835559.ece"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/lampedusa-migrant-shipwreck-deaths-italy-b3105692.html"
     }
    ],
    "outlets": 5
   },
   {
-   "id": "2026-12-18-05",
+   "id": "2026-12-19-05",
    "rank": 5,
-   "title": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
-   "summary": "Syria has pushed back on claims that the strike was a 'mistake', pointing to hundreds of recent Israeli incursions.",
+   "title": "France deploys 70,000 police nationwide ahead of cost-of-living protests",
+   "summary": "Interior Ministry bans protests in key cities following October 17 clashes and looting incidents.",
    "countries": [
-    "376",
-    "760",
-    "524",
-    "356",
-    "242"
+    "250"
    ],
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss"
     },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/israel-error-preventive-firing-aimed-infiltration-routes-caused-139019334"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/nepal-foreign-minister-to-visit-syria-israel-after-four-peacekeepers-killed-in-strike/article71830257.ece"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-18-06",
-   "rank": 6,
-   "title": "Jewish Australians still at risk after Bondi attacks, inquiry finds",
-   "summary": "An inquiry into last year's Bondi shootings cleared Australia's intelligence agencies from blame on Friday but said that Jewish Australians face a \"significant and continuing\" threat in a climate of…",
-   "countries": [
-    "036"
-   ],
-   "sources": [
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261218-jewish-australians-still-at-risk-after-bondi-attacks-inquiry-finds"
-    },
-    {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/bondi-beach-shooting-inquiry-finds-no-intelligence-failure-before-attack-on-jewish-hanukkah-event-13625223"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/18/australian-inquiry-on-antisemitism-finds-no-intelligence-failures-before-bondi-hanukkah-sh"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/australasia/australia-bondi-beach-attack-anthony-albanese-royal-commission-b3104995.html"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-18-07",
-   "rank": 7,
-   "title": "India mine explosion deaths rise as hopes fade of finding survivors",
-   "summary": "The number of people killed in an explosion at an underground coal mine in India has risen to 42 as hopes fade of finding survivors.",
-   "countries": [
-    "356"
-   ],
-   "sources": [
-    {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/india-mine-explosion-deaths-rise-to-42-as-hopes-fade-of-finding-survivors-13625199"
+     "url": "https://www.france24.com/en/france-deploys-70-000-police-and-imposes-restrictions-on-cost-of-living"
     },
     {
      "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/death-toll-explosion-hit-coal-mine-eastern-india-139030258"
+     "url": "https://abcnews.com/International/wireStory/france-deploys-70000-police-imposes-restrictions-ahead-cost-139058120"
     },
     {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/india-west-bengal-chinakuri-mine-9.7466926?cmp=rss"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause"
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/europe/article/3378688/france-deploys-70000-police-prevent-repeat-october-riots"
     }
    ],
    "outlets": 4
   },
   {
-   "id": "2026-12-18-08",
-   "rank": 8,
-   "title": "The EU fines TikTok $2 billion over its 'addictive' design",
-   "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
+   "id": "2026-12-19-06",
+   "rank": 6,
+   "title": "US says thousands of Somali refugees could be deported",
+   "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
    "countries": [
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/eu-hits-tiktok-hit-record-19-billion-euro-138999375"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/business/brussels-eu-tiktok-penalty-9.7465099?cmp=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/sci-tech/technology/eus-record-fine-on-tik-tok-over-its-addictive-design-explained/article71830380.ece"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-18-09",
-   "rank": 9,
-   "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-   "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
-   "countries": [
-    "608"
+    "840",
+    "706"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported"
     },
     {
-     "name": "DW",
-     "url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-world-4025-rdf"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/"
     },
     {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/week-asia/politics/article/3378667/will-philippines-marcos-pick-vice-president-who-wont-outshine-him"
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-somalia-refugees-marco-rubio-deport-b3105700.html"
     }
    ],
    "outlets": 4
   },
   {
-   "id": "2026-12-18-10",
-   "rank": 10,
-   "title": "Trump says would be 'great' if Rubio and Vance run together for White House",
-   "summary": "Marco Rubio has publicly said he will not run if J.D.",
+   "id": "2026-12-19-07",
+   "rank": 7,
+   "title": "Trump says to meet North Korea's Kim Jong Un 'sometime next year'",
+   "summary": "Trump had predicted a meeting with Kim several times in 2026, but none have occurred.",
    "countries": [
-    "840"
+    "840",
+    "408",
+    "410"
    ],
    "sources": [
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/trump-says-would-be-great-if-rubio-and-vance-run-together-for-white-house/article71829909.ece"
+     "url": "https://www.thehindu.com/news/international/trump-says-to-meet-north-koreas-kim-jong-un-sometime-next-year/article71834357.ece"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/19/trump-to-meet-north-korean-leader-kim-jong-un-sometime-next-year"
     },
     {
      "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/marco-rubio-2028-trump-vance-b3105447.html"
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-north-korea-kim-meeting-seoul-b3105619.html"
     },
     {
-     "name": "Times of India",
-     "url": "https://timesofindia.indiatimes.com/world/us/marco-rubio-lukewarm-on-2028-presidential-run-if-jd-vance-enters-race-trump-endorsement-could-change-his-mind-report-says/articleshow/136857001.cms"
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-19-08",
+   "rank": 8,
+   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+   "countries": [
+    "643",
+    "642",
+    "804",
+    "250"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-crimea-bridge-b3105004.html"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-18-11",
-   "rank": 11,
-   "title": "Rwanda eyes January deal to take migrants rejected by 5 EU countries",
-   "summary": "Rwanda could sign an agreement in January to take migrants ordered to leave five European Union countries",
+   "id": "2026-12-19-09",
+   "rank": 9,
+   "title": "U.S. approves $6 billion in arms sales to Israel",
+   "summary": "After more than three years of war, Israel continues to strike Gaza frequently, killing at least 1,735 Palestinians since a ceasefire was brokered",
    "countries": [
-    "646",
-    "276",
-    "208",
-    "040",
-    "300"
+    "840",
+    "376",
+    "275"
+   ],
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378699/united-states-approves-us6-billion-arms-sales-israel"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-19-10",
+   "rank": 10,
+   "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
+   "summary": "There were drone attacks on three commercial vessels in the Black Sea.",
+   "countries": [
+    "643",
+    "642"
    ],
    "sources": [
     {
      "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/rwanda-eyes-january-deal-migrants-rejected-5-eu-139007290"
+     "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece"
     },
     {
      "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/rwanda-migrants-deal-greece-switzerland-b3105021.html"
-    },
-    {
-     "name": "RFI",
-     "url": "https://www.rfi.fr/en/africa/20261218-rwanda-says-first-migrants-rejected-by-group-of-eu-countries-to-arrive-mid-2027"
+     "url": "https://www.independent.co.uk/news/world/europe/russia-black-sea-drone-strikes-romania-ships-ukraine-war-b3105727.html"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-18-12",
+   "id": "2026-12-19-11",
+   "rank": 11,
+   "title": "\"Dune\" screening cancellations in China linked to Dalai Lama comments",
+   "summary": "The cancellations of the highly anticipated film were linked to a costume designer saying the Dalai Lama was an inspiration for a robe which appears on screen.",
+   "countries": [
+    "156"
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/dune-part-three-china-cancelled-dalai-lama/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/china-cancels-dune-part-premiere-screenings-139057289"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-19/china-cancels-dune-screenings-dalai-lama-inspired-costume/107520502"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-19-12",
    "rank": 12,
-   "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-   "summary": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
+   "title": "Trump threatens to pull U.S. troops from South Korea unless two countries reach deal on trade",
+   "summary": "‘Hopefully we can work something out.",
+   "countries": [
+    "840",
+    "410"
+   ],
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-deal-on-trade/article71832965.ece"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-19-13",
+   "rank": 13,
+   "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+   "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+   "countries": [
+    "392",
+    "156"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis/article71830892.ece"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-19-14",
+   "rank": 14,
+   "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+   "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
    "countries": [
     "840",
     "156"
@@ -353,74 +394,80 @@
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/new-york-subway-attack-jacky-liang-9.7467144?cmp=rss"
     },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/judge-releases-the-15-year-old-girl-arrested-after-the-nyc-subway-beating-that-killed-liang-jiecai/article71828799.ece"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/crime/jacky-liang-suspect-released-subway-killing-nyc-b3104909.html"
+     "url": "https://www.thehindu.com/news/international/mourners-say-goodbye-to-chinese-chef-killed-in-new-york-subway-station/article71834423.ece"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-18-13",
-   "rank": 13,
-   "title": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
-   "summary": "The International Criminal Court’s first public charges in Venezuela accuse two men of overseeing torture, rape and persecution.",
+   "id": "2026-12-19-15",
+   "rank": 15,
+   "title": "Magnitude 7.2 quake shakes Japan",
+   "summary": "A powerful offshore quake with a magnitude of 7.2 has struck near Japan's northern island of Hokkaido",
    "countries": [
-    "862"
+    "392"
    ],
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html"
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido/article71832802.ece"
     },
     {
      "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity"
-    },
-    {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/17/icc-seeks-venezuelan-military-officials-over-alleged-crimes-against-humanity/"
+     "url": "https://www.euronews.com/2026/12/18/magnitude-72-earthquake-strikes-off-northern-japan"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-18-14",
-   "rank": 14,
-   "title": "Luigi Mangione set to be sentenced on federal charges in killing of UnitedHealthcare CEO",
-   "summary": "Federal prosecutors are seeking a life sentence for what they called “a heinous act of violence\" and a crime akin to terrorism",
-   "countries": [],
+   "id": "2026-12-19-16",
+   "rank": 16,
+   "title": "Gaza family mourns mother and daughter killed in Israeli strike",
+   "summary": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
+   "countries": [
+    "376",
+    "275",
+    "760",
+    "524",
+    "422"
+   ],
    "sources": [
     {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo/article71830078.ece"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss"
     },
     {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/luigi-mangione-brian-thompson-manhattan-new-york-pennsylvania-b3105311.html"
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-four-peacekeepers/article71835827.ece"
     }
    ],
    "outlets": 2
   },
   {
-   "id": "2026-12-18-15",
-   "rank": 15,
-   "title": "Israel approves new West Bank settler plans - but orders illegal homes evacuation",
-   "summary": "Israel has approved plans for thousands of settler homes in the occupied West Bank while also ordering the evacuation of illegal outposts in parts of the occupied territory.",
+   "id": "2026-12-19-17",
+   "rank": 17,
+   "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+   "summary": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
    "countries": [
     "376",
     "275"
    ],
    "sources": [
     {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/israel-approves-new-west-bank-settler-plans-but-also-orders-illegal-homes-evacuation-13625105"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss"
     },
     {
      "name": "The Hindu",
@@ -430,91 +477,49 @@
    "outlets": 2
   },
   {
-   "id": "2026-12-18-16",
-   "rank": 16,
-   "title": "United Nations to vote on drawdown of nearly 50-year peacekeeping force in Lebanon",
-   "summary": "The resolution would enable the peacekeeping force, known as the UN Interim Force in Lebanon, to escort humanitarian convoys and assist the Lebanese armed forces with certain tasks during the drawdown that is…",
-   "countries": [
-    "422",
-    "376",
-    "250"
-   ],
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/united-nations-to-vote-on-drawdown-of-nearly-50-year-peacekeeping-force-in-lebanon/article71830143.ece"
-    },
-    {
-     "name": "RFI",
-     "url": "https://www.rfi.fr/en/international/20261218-what-next-for-southern-lebanon-after-nearly-50-years-of-un-peacekeeping-unifil"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-18-17",
-   "rank": 17,
-   "title": "'Shared success': Ukraine, Moldova reach milestone in EU accession bids",
-   "summary": "The European Union opened the remaining areas of accession negotiations with Ukraine and Moldova, marking progress in their bids to join the bloc.",
-   "countries": [
-    "804",
-    "498",
-    "348"
-   ],
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261218-shared-success-ukraine-moldova-reach-milestone-in-eu-accession-bids"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/ukraine-moldova-take-new-step-in-eu-accession-bids/article71832515.ece"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-18-18",
+   "id": "2026-12-19-18",
    "rank": 18,
-   "title": "Southeast Asians 'tricked' into fighting for Russia in Ukraine",
-   "summary": "Hundreds of men from Southeast Asia are now serving in the Russian army, and families across the region are urging their governments to bring them home.",
+   "title": "5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina",
+   "summary": "Security forces have clashed with supporters of ousted Bangladeshi leader Sheikh Hasina, leaving at least five people dead and more than 60 injured",
    "countries": [
-    "643",
-    "804",
-    "608"
+    "050",
+    "356"
    ],
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/tv-shows/access-asia/20261218-southeast-asians-tricked-into-fighting-for-russia-in-ukraine"
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/5-killed-scores-hurt-after-bangladesh-security-forces-139060309"
     },
     {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/russia-southeast-asia-workers-war-b3105110.html"
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3378727/4-die-bangladesh-clashes-between-ex-pm-hasina-supporters-and-police"
     }
    ],
    "outlets": 2
   }
  ],
  "video": {
-  "edition": "2026-12-18",
-  "file": "videos/2026-12-18.mp4",
-  "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
-  "credit": "Satellite view of Burnham-on-Sea, 2026-11-29. Contains modified Copernicus Sentinel data 2026.",
-  "storyId": "2026-12-18-01",
+  "edition": "2026-12-19",
+  "file": "videos/2026-12-19.mp4",
+  "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+  "credit": "Satellite view of Zaporizhzhya, 2026-11-26. Contains modified Copernicus Sentinel data 2026.",
+  "storyId": "2026-12-19-01",
   "tokens": [
-   "leader",
-   "burnham",
-   "vows",
-   "abolish",
-   "house",
-   "lord",
-   "replace",
-   "elected",
-   "senate"
+   "ukraine",
+   "strike",
+   "russian",
+   "bridge",
+   "crimea",
+   "russia"
   ]
  },
  "videos": [
+  {
+   "edition": "2026-12-19",
+   "file": "videos/2026-12-19.mp4",
+   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "credit": "Satellite view of Zaporizhzhya, 2026-11-26. Contains modified Copernicus Sentinel data 2026."
+  },
   {
    "edition": "2026-12-18",
    "file": "videos/2026-12-18.mp4",
@@ -550,12 +555,6 @@
    "file": "videos/2026-12-12.mp4",
    "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
    "credit": "Satellite view of Holiday, 2026-11-13. Contains modified Copernicus Sentinel data 2026."
-  },
-  {
-   "edition": "2026-12-10",
-   "file": "videos/2026-12-10.mp4",
-   "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-   "credit": "Satellite view of New York City, 2026-12-02. Contains modified Copernicus Sentinel data 2026."
   }
  ]
 }
