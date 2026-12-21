@@ -1,70 +1,153 @@
 {
- "edition": "2026-12-20",
- "generated": "2026-12-20T17:44:59.095Z",
+ "edition": "2026-12-21",
+ "generated": "2026-12-21T21:40:10.910Z",
  "names": {
-  "104": "Myanmar",
   "156": "China",
-  "170": "Colombia",
   "192": "Cuba",
   "250": "France",
-  "336": "Vatican",
+  "275": "Palestine",
+  "304": "Greenland",
+  "328": "Guyana",
+  "352": "Iceland",
   "364": "Iran",
   "376": "Israel",
-  "380": "Italy",
-  "400": "Jordan",
   "422": "Lebanon",
-  "642": "Romania",
+  "484": "Mexico",
   "643": "Russia",
   "688": "Serbia",
+  "702": "Singapore",
   "764": "Thailand",
-  "788": "Tunisia",
   "804": "Ukraine",
+  "818": "Egypt",
   "826": "United Kingdom",
-  "840": "United States",
-  "056": "Belgium",
-  "036": "Australia",
-  "050": "Bangladesh"
+  "840": "United States"
  },
  "stories": [
   {
-   "id": "2026-12-20-01",
+   "id": "2026-12-21-01",
    "rank": 1,
-   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-   "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+   "title": "France’s foreign minister briefly visits Gaza",
+   "summary": "The French foreign minister visited Gaza alongside a convoy of seven trucks delivering aid to Palestinian families.",
    "countries": [
-    "643",
-    "642",
+    "275",
+    "250",
+    "376"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261221-france-barrot-steps-into-gaza-to-deliver-aid-in-first-for-foreign-minister-since-war"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/french-foreign-minister-barrot-enters-gaza/"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/21/french-foreign-minister-briefly-enters-gaza-to-help-deliver-aid"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-21-02",
+   "rank": 2,
+   "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+   "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+   "countries": [
     "804",
-    "250"
+    "643"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+    },
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/21/ukrainian-strikes-knock-out-rail-service-crimean-bridge/"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-21-03",
+   "rank": 3,
+   "title": "Two polar bears killed in Iceland after rare sighting in country",
+   "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+   "countries": [
+    "352",
+    "304"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/"
+     "url": "https://www.cbsnews.com/news/polar-bears-killed-iceland-likely-mother-cub/"
     },
     {
      "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914"
+     "url": "https://abcnews.com/International/wireStory/police-kill-polar-bears-mother-cub-iceland-139086730"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/polar-bears-killed-iceland-9.7470644?cmp=rss"
     }
    ],
-   "outlets": 8
+   "outlets": 5
   },
   {
-   "id": "2026-12-20-02",
-   "rank": 2,
+   "id": "2026-12-21-04",
+   "rank": 4,
+   "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
+   "summary": "Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans.",
+   "countries": [
+    "376",
+    "275",
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/israeli-president-meets-eisenkot-netanyahu-to-condemn-protest-violence/article71841118.ece"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/21/israels-newly-appointed-prime-minister-eisenkot-condemns-anti-government-demonstrations-th"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-21-05",
+   "rank": 5,
    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
    "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
    "countries": [
     "422",
-    "840",
     "364"
    ],
    "sources": [
@@ -77,440 +160,345 @@
      "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html"
     },
     {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/gunfire-beirut-hezbollah-rally-casualties-lebanon-updates/article71838634.ece"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-21-06",
+   "rank": 6,
+   "title": "Serbian police arrest former PM and eight others over corruption",
+   "summary": "The detainees are being held on suspicion of abuse of office, money laundering and tax evasion.",
+   "countries": [
+    "688"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss"
     },
     {
      "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/hezbollah-supporters-stream-beirut-biggest-anti-government-protest-139071172"
+     "url": "https://abcnews.com/International/wireStory/former-serbian-prime-minister-arrested-alleged-corruption-139085245"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/serbias-former-pm-vucevic-arrested-in-corruption-investigation/article71840961.ece"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/serbia-milos-vucevic-arrest-corruption-b3106252.html"
     }
    ],
-   "outlets": 7
+   "outlets": 4
   },
   {
-   "id": "2026-12-20-03",
-   "rank": 3,
-   "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-   "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
+   "id": "2026-12-21-07",
+   "rank": 7,
+   "title": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
+   "summary": "On Saturday, the UNSC recommended senior UN official Catherine Pollard as interim-SG for two months afterafter another inconclusive meeting on the issue taken up by UNSC members on the sidelines of G-20",
+   "countries": [
+    "328"
+   ],
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/security-council-picks-top-official-catherine-pollard-as-interim-un-chief/article71842843.ece"
+    },
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169042"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-21-08",
+   "rank": 8,
+   "title": "🔴 Ex-president Aoun among senior officials targeted as Lebanese judge issues indictment over 2020 Beirut port blast",
+   "summary": "No one has yet been punished for the disaster, which authorities say was sparked by a fire in a warehouse where tonnes of ammonium nitrate fertiliser had been stored haphazardly for years, despite warnings to…",
+   "countries": [
+    "422",
+    "250"
+   ],
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/lebanon-arrests-ex-army-chief-senior-officers-over-2020-beirut-port-blast/article71842405.ece"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3378899/lebanon-begins-legal-action-against-ex-president-michel-aoun-over-2020-port-blast"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-21-09",
+   "rank": 9,
+   "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
+   "summary": "Joanne Young chose to waive her anonymity, saying she hoped case would encourage other victims to come forward.",
+   "countries": [
+    "826",
+    "250"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261221-uk-man-who-raped-wife-in-pelicot-like-case-given-life-sentence"
+    },
+    {
+     "name": "RFI",
+     "url": "https://www.rfi.fr/en/international/20261221-uk-man-who-raped-wife-in-pelicot-like-case-handed-minimum-24-year-jail-term"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-21-10",
+   "rank": 10,
+   "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+   "summary": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
    "countries": [
     "840"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957?cmp=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/melania-trump-accuses-republican-lawmaker-of-baseless-lies-about-epstein-files/article71836337.ece"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/thomas-massie-melania-trump-epstein-files-veto-b3105975.html"
-    }
-   ],
-   "outlets": 6
-  },
-  {
-   "id": "2026-12-20-04",
-   "rank": 4,
-   "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-   "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-   "countries": [
-    "376"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office/article71836361.ece"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent"
-    }
-   ],
-   "outlets": 6
-  },
-  {
-   "id": "2026-12-20-05",
-   "rank": 5,
-   "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
-   "summary": "At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said.",
-   "countries": [
-    "376"
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/thousands-expected-israels-biggest-protest-eisenkot-office-139063667"
-    },
-    {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/"
-    }
-   ],
-   "outlets": 6
-  },
-  {
-   "id": "2026-12-20-06",
-   "rank": 6,
-   "title": "Jordan executes three men over deadly church shooting",
-   "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-   "countries": [
-    "400",
-    "056"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/jordan-executes-3-convicted-church-attack-mideast-news-139070690"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/jordan-executes-nine-people-convicted-in-church-attack/article71837992.ece"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-20-07",
-   "rank": 7,
-   "title": "Hundreds arrested in French cost-of-living protests",
-   "summary": "French police have arrested 662 people nationwide after protesters defied bans to take part in demonstrations over the cost of living.",
-   "countries": [
-    "250"
-   ],
-   "sources": [
-    {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/france-deploys-70000-police-imposes-restrictions-ahead-cost-139058120"
-    },
-    {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/19/france-deploys-70000-police-staunch-protests-over-high-costs/"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/france-protests-police-cost-of-living-paris-arrests-b3105801.html"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-20-08",
-   "rank": 8,
-   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-   "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-   "countries": [
-    "643",
-    "804"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike/article71831963.ece"
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378898/lance-henriksen-star-aliens-and-terminator-dead-86"
     },
     {
      "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344"
+     "url": "https://www.abc.net.au/news/2026-12-22/lance-henriksen-actor-millenium-aliens-mass-effect-died-86-years/107526494"
     }
    ],
-   "outlets": 4
+   "outlets": 3
   },
   {
-   "id": "2026-12-20-09",
-   "rank": 9,
-   "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-   "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+   "id": "2026-12-21-11",
+   "rank": 11,
+   "title": "Lebanon: Macron visits French peacekeepers",
+   "summary": "🇱🇧 🇫🇷 French President Emmanuel #Macron visited French peacekeepers in #Lebanon on December 21.",
    "countries": [
-    "036"
+    "250",
+    "422",
+    "364"
    ],
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261221-lebanon-macron-visits-french-peacekeepers"
     },
     {
      "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack"
+     "url": "https://www.euronews.com/2026/12/21/macron-calls-for-new-multinational-mission-in-southern-lebanon-as-he-visits-french-troops"
     },
     {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/australasia/australia-home-department-cyber-crime-hacking-b3105839.html"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-20-10",
-   "rank": 10,
-   "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
-   "summary": "The strike was the latest by the military since the Trump administration began targeting ships allegedly involved in the South American drug trade.",
-   "countries": [
-    "840",
-    "170"
-   ],
-   "sources": [
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says/article71836360.ece"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/usa-military-strike-caribbean-sea-deaths-b3105920.html"
+     "name": "RFI",
+     "url": "https://www.rfi.fr/en/international/20261221-macron-in-lebanon-to-celebrate-christmas-with-french-peacekeepers"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-20-11",
-   "rank": 11,
-   "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
-   "summary": "In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer.",
-   "countries": [
-    "804",
-    "336",
-    "192",
-    "643"
-   ],
-   "sources": [
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/pope-welcomes-christmas-initiatives-cuba-prisoner-release-russia-139071829"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-20-12",
+   "id": "2026-12-21-12",
    "rank": 12,
-   "title": "Serbia seeks international help to investigate factory explosion",
-   "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+   "title": "Singapore appoints inspector to investigate Megaspeed amid alleged chip diversion to China",
+   "summary": "Megaspeed has been under investigation in Singapore since February 2025 over suspected false declarations involving purchases of computer servers",
    "countries": [
-    "688",
-    "840",
-    "643"
+    "702",
+    "156",
+    "840"
    ],
    "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/serbia-belgrade-explosion-russia-cause-b3105856.html"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-20-13",
-   "rank": 13,
-   "title": "19 migrants, including 9 children, dead in shipwreck off Italian island",
-   "summary": "Lampedusa sits just 90 miles off the coast of Tunisia and is an entry point for migrants hoping to reach Europe.",
-   "countries": [
-    "380",
-    "788"
-   ],
-   "sources": [
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/death-toll-migrant-shipwreck-off-italy-rises-19-139058522"
-    },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/death-toll-in-migrant-shipwreck-off-italy-rises-to-19-including-nine-children/article71835559.ece"
+     "url": "https://www.thehindu.com/news/international/singapore-appoints-inspector-to-investigate-megaspeed-amid-alleged-chip-diversion-to-china/article71840250.ece"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/21/singapore-appoints-inspector-megaspeed-investigation-widens/"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/week-asia/economics/article/3378834/us-chip-row-damaged-singapores-reputation-minister-says"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-20-14",
-   "rank": 14,
-   "title": "\"Dune\" screening cancellations in China linked to Dalai Lama comments",
-   "summary": "The cancellations of the highly anticipated film were linked to a costume designer saying the Dalai Lama was an inspiration for a robe which appears on screen.",
-   "countries": [
-    "156"
-   ],
-   "sources": [
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/dune-part-three-china-cancelled-dalai-lama/"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/china-cancels-dune-part-premiere-screenings-139057289"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-20-15",
-   "rank": 15,
-   "title": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
-   "summary": "If the House does not pass the three bills by then, the Senate will have to start from scratch when newly elected lawmakers take office in early January, following the November midterm elections",
+   "id": "2026-12-21-13",
+   "rank": 13,
+   "title": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
+   "summary": "US Senators approved a bill on Sunday which would further tighten the export of advanced artificial intelligence chips.",
    "countries": [
     "840",
     "156"
    ],
    "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal"
+    },
     {
      "name": "The Hindu",
      "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece"
     },
     {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal"
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal"
     }
    ],
-   "outlets": 2
+   "outlets": 3
   },
   {
-   "id": "2026-12-20-16",
-   "rank": 16,
-   "title": "Thailand finds more than 120 migrants on island as human trafficking probe widens",
-   "summary": "The discovery of 122 people from Bangladesh and Myanmar comes after authorities uncovered a makeshift camp where migrants said they had been held against their will.",
+   "id": "2026-12-21-14",
+   "rank": 14,
+   "title": "Thailand finds 240 migrants on uninhabited islands after discovery of traffickers' camp",
+   "summary": "Thai police on Monday said they rescued another group of migrants, most of them Bangladeshis, on an island off the popular Thai tourist destination of Krabi, days after two men escaped a makeshift jungle camp…",
    "countries": [
-    "764",
-    "050",
-    "104"
+    "764"
    ],
    "sources": [
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/20/thailand-finds-more-than-120-migrants-on-island-as-human-trafficking-probe-widens"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261221-thailand-finds-240-migrants-on-uninhabited-islands-after-discovery-of-traffickers-camp"
     },
     {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378764/migrants-found-remote-thai-island-prompt-human-trafficking-probe"
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/21/thailand-finds-240-migrants-on-uninhabited-islands-amid-human-trafficking-probe"
     }
    ],
    "outlets": 2
   },
   {
-   "id": "2026-12-20-17",
-   "rank": 17,
-   "title": "Explosion near Tehran kills two in suspected assassination",
-   "summary": "Iran's judiciary orders an inquiry into the blast that killed 'senior expert' and his driver.",
+   "id": "2026-12-21-15",
+   "rank": 15,
+   "title": "Egyptian music legend Mohamed Mounir dies at 72",
+   "summary": "El Malik (The King) and Egyptian music legend Mohamed Mounir has died at the age of 72.",
    "countries": [
-    "364"
+    "818"
    ],
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss"
     },
     {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/two-killed-in-vehicle-explosion-near-irans-tehran-probe-on/article71838151.ece"
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/renowned-egyptian-singer-mohamed-mounir-dies-72-139086032"
     }
    ],
    "outlets": 2
   },
   {
-   "id": "2026-12-20-18",
-   "rank": 18,
-   "title": "U.K. PM says briefings against King over Lords must ‘stop immediately’",
-   "summary": "The proposed reform, which threatens a lengthy battle between lawmakers, drew a rare intervention from Buckingham Palace, which appeared to express concern about protecting the \"existing strengths\" of the Lords",
+   "id": "2026-12-21-16",
+   "rank": 16,
+   "title": "'Looksmaxxing' streamer Clavicular pleads not guilty to rape of 17-year-old",
+   "summary": "The \"looksmaxxing\" livestreamer known as Clavicular pleaded not guilty Monday to charges that he gave a 17-year-old girl alcohol and then raped her at his family's Cape Cod home.",
    "countries": [
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/entertainment/looksmaxxing-streamer-clavicular-pleads-not-guilty-to-rape-of-17-year-old-9.7470672?cmp=rss"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/crime/clavicular-court-appearance-looksmaxxing-charges-b3106633.html"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-21-17",
+   "rank": 17,
+   "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
+   "summary": "Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled.",
+   "countries": [
+    "250",
     "826"
    ],
    "sources": [
     {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/uk-pm-says-briefings-against-king-over-lords-must-stop-immediately/article71837843.ece"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html"
     },
     {
-     "name": "Times of India",
-     "url": "https://timesofindia.indiatimes.com/world/uk/unauthorised-briefings-must-stop-immediately-andy-burnham-backs-king-charles-amid-house-of-lords-row/articleshow/136897712.cms"
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/british-man-sentenced-joanne-young-9.7470128?cmp=rss"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-21-18",
+   "rank": 18,
+   "title": "Mexico warns against military action in Cuba amid U.S. pressure",
+   "summary": "Mexico's president warned against military action in Cuba, amid growing speculation that U.S.",
+   "countries": [
+    "192",
+    "840",
+    "484"
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure/"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/politics/2026/12/21/top-democrat-says-trump-needs-congresss-approval-any-military-action-cuba/"
     }
    ],
    "outlets": 2
   }
  ],
  "video": {
-  "edition": "2026-12-20",
-  "file": "videos/2026-12-20.mp4",
-  "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-  "credit": "",
-  "storyId": "2026-12-20-01",
+  "edition": "2026-12-21",
+  "file": "videos/2026-12-21.mp4",
+  "title": "France’s foreign minister briefly visits Gaza",
+  "credit": "Satellite view of Gaza, 2026-12-20. Contains modified Copernicus Sentinel data 2026.",
+  "storyId": "2026-12-21-01",
   "tokens": [
-   "romania",
-   "accuse",
-   "russia",
-   "attacking",
-   "cargo",
-   "ship",
-   "nato",
-   "country",
-   "water"
+   "france",
+   "foreign",
+   "minister",
+   "briefly",
+   "visit",
+   "gaza"
   ]
  },
  "videos": [
+  {
+   "edition": "2026-12-21",
+   "file": "videos/2026-12-21.mp4",
+   "title": "France’s foreign minister briefly visits Gaza",
+   "credit": "Satellite view of Gaza, 2026-12-20. Contains modified Copernicus Sentinel data 2026."
+  },
   {
    "edition": "2026-12-20",
    "file": "videos/2026-12-20.mp4",
@@ -546,12 +534,6 @@
    "file": "videos/2026-12-14.mp4",
    "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
    "credit": "Satellite view of Belgrade, 2026-12-13. Contains modified Copernicus Sentinel data 2026."
-  },
-  {
-   "edition": "2026-12-13",
-   "file": "videos/2026-12-13.mp4",
-   "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-   "credit": "Satellite view of Belgrade, 2026-12-09. Contains modified Copernicus Sentinel data 2026."
   }
  ]
 }
