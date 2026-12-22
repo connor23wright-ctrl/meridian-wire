@@ -1,257 +1,161 @@
 {
- "edition": "2026-12-21",
- "generated": "2026-12-21T21:40:10.910Z",
+ "edition": "2026-12-22",
+ "generated": "2026-12-22T20:01:33.103Z",
  "names": {
   "156": "China",
-  "192": "Cuba",
   "250": "France",
   "275": "Palestine",
   "304": "Greenland",
   "328": "Guyana",
-  "352": "Iceland",
+  "356": "India",
   "364": "Iran",
+  "368": "Iraq",
   "376": "Israel",
+  "392": "Japan",
+  "408": "North Korea",
+  "410": "South Korea",
+  "414": "Kuwait",
   "422": "Lebanon",
-  "484": "Mexico",
+  "604": "Peru",
   "643": "Russia",
   "688": "Serbia",
-  "702": "Singapore",
-  "764": "Thailand",
+  "724": "Spain",
+  "760": "Syria",
   "804": "Ukraine",
   "818": "Egypt",
   "826": "United Kingdom",
-  "840": "United States"
+  "840": "United States",
+  "862": "Venezuela",
+  "032": "Argentina"
  },
  "stories": [
   {
-   "id": "2026-12-21-01",
+   "id": "2026-12-22-01",
    "rank": 1,
-   "title": "France’s foreign minister briefly visits Gaza",
-   "summary": "The French foreign minister visited Gaza alongside a convoy of seven trucks delivering aid to Palestinian families.",
+   "title": "Iran blames US for deadly drone strike in Iraq",
+   "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
    "countries": [
-    "275",
-    "250",
-    "376"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261221-france-barrot-steps-into-gaza-to-deliver-aid-in-first-for-foreign-minister-since-war"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/french-foreign-minister-barrot-enters-gaza/"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/21/french-foreign-minister-briefly-enters-gaza-to-help-deliver-aid"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-21-02",
-   "rank": 2,
-   "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-   "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-   "countries": [
-    "804",
-    "643"
+    "368",
+    "364",
+    "840",
+    "414",
+    "422"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+     "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html"
     },
     {
-     "name": "DW",
-     "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/21/ukrainian-strikes-knock-out-rail-service-crimean-bridge/"
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/iran-blames-us-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi/article71846462.ece"
     }
    ],
-   "outlets": 5
+   "outlets": 8
   },
   {
-   "id": "2026-12-21-03",
-   "rank": 3,
-   "title": "Two polar bears killed in Iceland after rare sighting in country",
-   "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+   "id": "2026-12-22-02",
+   "rank": 2,
+   "title": "Six members of Maradona's medical team guilty of contributing to his death",
+   "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
    "countries": [
-    "352",
-    "304"
+    "032"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/polar-bears-killed-iceland-likely-mother-cub/"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss"
     },
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/police-kill-polar-bears-mother-cub-iceland-139086730"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors"
     },
     {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/polar-bears-killed-iceland-9.7470644?cmp=rss"
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/maradona-doctors-convicted-of-criminal-responsibility-for-his-death/article71846502.ece"
     }
    ],
-   "outlets": 5
+   "outlets": 7
   },
   {
-   "id": "2026-12-21-04",
-   "rank": 4,
-   "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
-   "summary": "Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans.",
+   "id": "2026-12-22-03",
+   "rank": 3,
+   "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+   "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
    "countries": [
+    "840",
     "376",
     "275",
+    "364",
+    "760"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks"
+    }
+   ],
+   "outlets": 7
+  },
+  {
+   "id": "2026-12-22-04",
+   "rank": 4,
+   "title": "UN Security Council picks interim chief",
+   "summary": "Catherine Pollard is being described as a safe pair of hands, capable of keeping a close eye on spending.",
+   "countries": [
+    "328",
+    "356",
     "840"
    ],
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/un-security-council-picks-interim-chief"
     },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/israeli-president-meets-eisenkot-netanyahu-to-condemn-protest-violence/article71841118.ece"
+     "url": "https://www.thehindu.com/news/international/a-divided-security-council-leaves-the-un-turning-to-an-interim-leader/article71837780.ece"
     },
     {
      "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/21/israels-newly-appointed-prime-minister-eisenkot-condemns-anti-government-demonstrations-th"
+     "url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief"
     },
     {
      "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/"
+     "url": "https://www.washingtonpost.com/world/2026/12/21/un-agrees-temporarily-appoint-guyanas-catherine-powell-caretaker-chief/"
     }
    ],
    "outlets": 5
   },
   {
-   "id": "2026-12-21-05",
+   "id": "2026-12-22-05",
    "rank": 5,
-   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-   "countries": [
-    "422",
-    "364"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/gunfire-beirut-hezbollah-rally-casualties-lebanon-updates/article71838634.ece"
-    },
-    {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-21-06",
-   "rank": 6,
-   "title": "Serbian police arrest former PM and eight others over corruption",
-   "summary": "The detainees are being held on suspicion of abuse of office, money laundering and tax evasion.",
-   "countries": [
-    "688"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/former-serbian-prime-minister-arrested-alleged-corruption-139085245"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/serbias-former-pm-vucevic-arrested-in-corruption-investigation/article71840961.ece"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/serbia-milos-vucevic-arrest-corruption-b3106252.html"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-21-07",
-   "rank": 7,
-   "title": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
-   "summary": "On Saturday, the UNSC recommended senior UN official Catherine Pollard as interim-SG for two months afterafter another inconclusive meeting on the issue taken up by UNSC members on the sidelines of G-20",
-   "countries": [
-    "328"
-   ],
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/security-council-picks-top-official-catherine-pollard-as-interim-un-chief/article71842843.ece"
-    },
-    {
-     "name": "UN News",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169042"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-21-08",
-   "rank": 8,
-   "title": "🔴 Ex-president Aoun among senior officials targeted as Lebanese judge issues indictment over 2020 Beirut port blast",
-   "summary": "No one has yet been punished for the disaster, which authorities say was sparked by a fire in a warehouse where tonnes of ammonium nitrate fertiliser had been stored haphazardly for years, despite warnings to…",
-   "countries": [
-    "422",
-    "250"
-   ],
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/lebanon-arrests-ex-army-chief-senior-officers-over-2020-beirut-port-blast/article71842405.ece"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/middle-east/article/3378899/lebanon-begins-legal-action-against-ex-president-michel-aoun-over-2020-port-blast"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-21-09",
-   "rank": 9,
-   "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
-   "summary": "Joanne Young chose to waive her anonymity, saying she hoped case would encourage other victims to come forward.",
+   "title": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
+   "summary": "Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK's consent laws.",
    "countries": [
     "826",
     "250"
@@ -259,57 +163,222 @@
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261221-uk-man-who-raped-wife-in-pelicot-like-case-given-life-sentence"
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/europe/article/3379029/uk-jails-sixth-man-pelicot-rape-case"
     },
     {
      "name": "RFI",
      "url": "https://www.rfi.fr/en/international/20261221-uk-man-who-raped-wife-in-pelicot-like-case-handed-minimum-24-year-jail-term"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-23/sixth-man-jailed-in-joanne-young-rape-trial/106984402"
     }
    ],
-   "outlets": 3
+   "outlets": 4
   },
   {
-   "id": "2026-12-21-10",
-   "rank": 10,
-   "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
-   "summary": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
+   "id": "2026-12-22-06",
+   "rank": 6,
+   "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
+   "summary": "Top Democrat says no-bid deal to sell historic DC property to Donald J Trump Presidential Library Foundation 'corrupt'.",
    "countries": [
     "840"
    ],
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&amp;at_campaign=rss"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/22/trump-eyes-historic-red-cross-headquarters-for-white-house-expansion"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-red-cross-presidential-library-sale-b3107235.html"
     },
     {
      "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378898/lance-henriksen-star-aliens-and-terminator-dead-86"
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379042/trump-says-red-cross-building-become-part-white-house-complex"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-22-07",
+   "rank": 7,
+   "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+   "summary": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
+   "countries": [
+    "422"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-22/lance-henriksen-actor-millenium-aliens-mass-effect-died-86-years/107526494"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/prominent-arrests-over-2020-beirut-blast"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/lebanon-arrests-ex-army-chief-senior-officers-over-2020-beirut-port-blast/article71842405.ece"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-22-08",
+   "rank": 8,
+   "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+   "summary": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.",
+   "countries": [
+    "408",
+    "410",
+    "392"
+   ],
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/north-korean-leader-kim-calls-expansion-nuclear-forces-139108560"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027/article71843639.ece"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-22-09",
+   "rank": 9,
+   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+   "countries": [
+    "643",
+    "804"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/video/russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire/"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-christmas-ceasefire-b3106809.html"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-21-11",
-   "rank": 11,
-   "title": "Lebanon: Macron visits French peacekeepers",
-   "summary": "🇱🇧 🇫🇷 French President Emmanuel #Macron visited French peacekeepers in #Lebanon on December 21.",
+   "id": "2026-12-22-10",
+   "rank": 10,
+   "title": "China and EU criticise US move to restrict AI chip exports",
+   "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
    "countries": [
-    "250",
-    "422",
-    "364"
+    "156",
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-22-11",
+   "rank": 11,
+   "title": "Egyptologists uncover site linked to Ramses II's son",
+   "summary": "Egyptian authorities announced the discovery of an archaeological site linked to a son of Ramses II in Saqqara, south of Cairo.",
+   "countries": [
+    "818"
    ],
    "sources": [
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261221-lebanon-macron-visits-french-peacekeepers"
+     "url": "https://www.france24.com/en/egyptologists-uncover-site-linked-to-ramses-ii-s-son"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/burial-shaft-treasures-king-ramses-ii-son-found-egypt/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/archaeologists-egypt-discover-burial-shaft-linked-son-king-139091601"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-22-12",
+   "rank": 12,
+   "title": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
+   "summary": "A landslide buried cars and buses on a remote stretch of highway in Peru, killing at least 23 people, including five children",
+   "countries": [
+    "604"
+   ],
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/landslide-kills-23-peru-el-nio-brings-heavy-139127392"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/peru-landslide-kills-at-least-23-in-puno-second-major-disaster-in-two-weeks/articleshow/136959704.cms"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/americas/article/3379043/least-23-killed-new-el-nino-fuelled-landslide-peru"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-22-13",
+   "rank": 13,
+   "title": "France’s Macron proposes new multinational force in Lebanon",
+   "summary": "Macron calls for Israeli withdrawal from southern Lebanon, pledges support for Beirut as end of UN peacekeeping mission lo",
+   "countries": [
+    "250",
+    "422",
+    "376",
+    "364"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss"
     },
     {
      "name": "Euronews",
@@ -323,118 +392,81 @@
    "outlets": 3
   },
   {
-   "id": "2026-12-21-12",
-   "rank": 12,
-   "title": "Singapore appoints inspector to investigate Megaspeed amid alleged chip diversion to China",
-   "summary": "Megaspeed has been under investigation in Singapore since February 2025 over suspected false declarations involving purchases of computer servers",
-   "countries": [
-    "702",
-    "156",
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/singapore-appoints-inspector-to-investigate-megaspeed-amid-alleged-chip-diversion-to-china/article71840250.ece"
-    },
-    {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/21/singapore-appoints-inspector-megaspeed-investigation-widens/"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/week-asia/economics/article/3378834/us-chip-row-damaged-singapores-reputation-minister-says"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-21-13",
-   "rank": 13,
-   "title": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
-   "summary": "US Senators approved a bill on Sunday which would further tighten the export of advanced artificial intelligence chips.",
-   "countries": [
-    "840",
-    "156"
-   ],
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-21-14",
+   "id": "2026-12-22-14",
    "rank": 14,
-   "title": "Thailand finds 240 migrants on uninhabited islands after discovery of traffickers' camp",
-   "summary": "Thai police on Monday said they rescued another group of migrants, most of them Bangladeshis, on an island off the popular Thai tourist destination of Krabi, days after two men escaped a makeshift jungle camp…",
+   "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+   "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
    "countries": [
-    "764"
+    "688",
+    "643"
    ],
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/asia-pacific/20261221-thailand-finds-240-migrants-on-uninhabited-islands-after-discovery-of-traffickers-camp"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/21/thailand-finds-240-migrants-on-uninhabited-islands-amid-human-trafficking-probe"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-21-15",
-   "rank": 15,
-   "title": "Egyptian music legend Mohamed Mounir dies at 72",
-   "summary": "El Malik (The King) and Egyptian music legend Mohamed Mounir has died at the age of 72.",
-   "countries": [
-    "818"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/renowned-egyptian-singer-mohamed-mounir-dies-72-139086032"
+     "url": "https://abcnews.com/International/wireStory/death-toll-serbias-explosives-factory-blasts-climbs-20-139115800"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/death-toll-from-serbias-explosives-factory-blasts-climbs-to-20/article71846521.ece"
     }
    ],
-   "outlets": 2
+   "outlets": 3
   },
   {
-   "id": "2026-12-21-16",
-   "rank": 16,
-   "title": "'Looksmaxxing' streamer Clavicular pleads not guilty to rape of 17-year-old",
-   "summary": "The \"looksmaxxing\" livestreamer known as Clavicular pleaded not guilty Monday to charges that he gave a 17-year-old girl alcohol and then raped her at his family's Cape Cod home.",
+   "id": "2026-12-22-15",
+   "rank": 15,
+   "title": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile",
+   "summary": "Ukrainian President Volodymyr Zelenskyy says that Ukraine has successfully used its homemade FP-7 ballistic missile to hit a Russian military target",
    "countries": [
-    "840"
+    "804",
+    "643"
    ],
    "sources": [
     {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/entertainment/looksmaxxing-streamer-clavicular-pleads-not-guilty-to-rape-of-17-year-old-9.7470672?cmp=rss"
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/zelenskyy-claims-successful-strike-russian-target-ukrainian-made-139116534"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article71846424.ece"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-22-16",
+   "rank": 16,
+   "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+   "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+   "countries": [
+    "724"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss"
     },
     {
      "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/crime/clavicular-court-appearance-looksmaxxing-charges-b3106633.html"
+     "url": "https://www.independent.co.uk/news/world/europe/spain-luis-rubiales-jenni-hermoso-court-b3107139.html"
     }
    ],
-   "outlets": 2
+   "outlets": 3
   },
   {
-   "id": "2026-12-21-17",
+   "id": "2026-12-22-17",
    "rank": 17,
    "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
    "summary": "Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled.",
@@ -448,51 +480,65 @@
      "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html"
     },
     {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/ex-husband-of-joanne-young-guilty-of-drugging-raping-wife"
+    },
+    {
      "name": "CBC",
      "url": "https://www.cbc.ca/news/world/british-man-sentenced-joanne-young-9.7470128?cmp=rss"
     }
    ],
-   "outlets": 2
+   "outlets": 3
   },
   {
-   "id": "2026-12-21-18",
+   "id": "2026-12-22-18",
    "rank": 18,
-   "title": "Mexico warns against military action in Cuba amid U.S. pressure",
-   "summary": "Mexico's president warned against military action in Cuba, amid growing speculation that U.S.",
+   "title": "Greenland's PM says he feared Maduro-style US military capture",
+   "summary": "Greenland's prime minister says he feared early this year that he could be captured in a US military operation similar to the one ordered by Donald Trump against Nicolas Maduro.",
    "countries": [
-    "192",
+    "862",
     "840",
-    "484"
+    "304"
    ],
    "sources": [
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure/"
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/greenlands-pm-says-he-feared-maduro-style-us-military-capture-13626662"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/greenland-government-prepared-us-capture-prime-minister-venezuelas-139095556"
     },
     {
      "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/politics/2026/12/21/top-democrat-says-trump-needs-congresss-approval-any-military-action-cuba/"
+     "url": "https://www.washingtonpost.com/world/2026/12/21/greenland-leader-feared-being-seized-by-us-like-venezuelas-maduro/"
     }
    ],
-   "outlets": 2
+   "outlets": 3
   }
  ],
  "video": {
-  "edition": "2026-12-21",
-  "file": "videos/2026-12-21.mp4",
-  "title": "France’s foreign minister briefly visits Gaza",
-  "credit": "Satellite view of Gaza, 2026-12-20. Contains modified Copernicus Sentinel data 2026.",
-  "storyId": "2026-12-21-01",
+  "edition": "2026-12-22",
+  "file": "videos/2026-12-22.mp4",
+  "title": "Iran blames US for deadly drone strike in Iraq",
+  "credit": "Satellite view of Kuwait City, 2026-12-15. Contains modified Copernicus Sentinel data 2026.",
+  "storyId": "2026-12-22-01",
   "tokens": [
-   "france",
-   "foreign",
-   "minister",
-   "briefly",
-   "visit",
-   "gaza"
+   "iran",
+   "blame",
+   "deadly",
+   "drone",
+   "strike",
+   "iraq"
   ]
  },
  "videos": [
+  {
+   "edition": "2026-12-22",
+   "file": "videos/2026-12-22.mp4",
+   "title": "Iran blames US for deadly drone strike in Iraq",
+   "credit": "Satellite view of Kuwait City, 2026-12-15. Contains modified Copernicus Sentinel data 2026."
+  },
   {
    "edition": "2026-12-21",
    "file": "videos/2026-12-21.mp4",
@@ -528,12 +574,6 @@
    "file": "videos/2026-12-15.mp4",
    "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
    "credit": "Satellite view of Vladimir, 2026-11-01. Contains modified Copernicus Sentinel data 2026."
-  },
-  {
-   "edition": "2026-12-14",
-   "file": "videos/2026-12-14.mp4",
-   "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-   "credit": "Satellite view of Belgrade, 2026-12-13. Contains modified Copernicus Sentinel data 2026."
   }
  ]
 }
