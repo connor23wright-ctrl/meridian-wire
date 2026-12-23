@@ -1,348 +1,293 @@
 {
- "edition": "2026-12-22",
- "generated": "2026-12-22T20:01:33.103Z",
+ "edition": "2026-12-23",
+ "generated": "2026-12-23T19:35:48.364Z",
  "names": {
   "156": "China",
+  "178": "Congo",
+  "180": "DR Congo",
+  "192": "Cuba",
+  "246": "Finland",
   "250": "France",
   "275": "Palestine",
-  "304": "Greenland",
-  "328": "Guyana",
+  "344": "Hong Kong",
   "356": "India",
   "364": "Iran",
-  "368": "Iraq",
   "376": "Israel",
-  "392": "Japan",
-  "408": "North Korea",
-  "410": "South Korea",
-  "414": "Kuwait",
+  "404": "Kenya",
   "422": "Lebanon",
+  "554": "New Zealand",
   "604": "Peru",
   "643": "Russia",
-  "688": "Serbia",
-  "724": "Spain",
-  "760": "Syria",
+  "800": "Uganda",
   "804": "Ukraine",
-  "818": "Egypt",
   "826": "United Kingdom",
   "840": "United States",
-  "862": "Venezuela",
+  "050": "Bangladesh",
+  "076": "Brazil",
+  "040": "Austria",
   "032": "Argentina"
  },
  "stories": [
   {
-   "id": "2026-12-22-01",
+   "id": "2026-12-23-01",
    "rank": 1,
-   "title": "Iran blames US for deadly drone strike in Iraq",
-   "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+   "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
    "countries": [
-    "368",
-    "364",
-    "840",
-    "414",
-    "422"
+    "804",
+    "643",
+    "250",
+    "840"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html"
+     "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
     },
     {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/iran-blames-us-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi/article71846462.ece"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire"
+    },
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf"
+    }
+   ],
+   "outlets": 11
+  },
+  {
+   "id": "2026-12-23-02",
+   "rank": 2,
+   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "countries": [
+    "840",
+    "376",
+    "364",
+    "275",
+    "250"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
+    }
+   ],
+   "outlets": 10
+  },
+  {
+   "id": "2026-12-23-03",
+   "rank": 3,
+   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+   "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+   "countries": [
+    "422",
+    "364"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut"
     }
    ],
    "outlets": 8
   },
   {
-   "id": "2026-12-22-02",
-   "rank": 2,
-   "title": "Six members of Maradona's medical team guilty of contributing to his death",
-   "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-   "countries": [
-    "032"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/maradona-doctors-convicted-of-criminal-responsibility-for-his-death/article71846502.ece"
-    }
-   ],
-   "outlets": 7
-  },
-  {
-   "id": "2026-12-22-03",
-   "rank": 3,
-   "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-   "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-   "countries": [
-    "840",
-    "376",
-    "275",
-    "364",
-    "760"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks"
-    }
-   ],
-   "outlets": 7
-  },
-  {
-   "id": "2026-12-22-04",
+   "id": "2026-12-23-04",
    "rank": 4,
-   "title": "UN Security Council picks interim chief",
-   "summary": "Catherine Pollard is being described as a safe pair of hands, capable of keeping a close eye on spending.",
-   "countries": [
-    "328",
-    "356",
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/un-security-council-picks-interim-chief"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/a-divided-security-council-leaves-the-un-turning-to-an-interim-leader/article71837780.ece"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief"
-    },
-    {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/21/un-agrees-temporarily-appoint-guyanas-catherine-powell-caretaker-chief/"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-22-05",
-   "rank": 5,
-   "title": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
-   "summary": "Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK's consent laws.",
-   "countries": [
-    "826",
-    "250"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/europe/article/3379029/uk-jails-sixth-man-pelicot-rape-case"
-    },
-    {
-     "name": "RFI",
-     "url": "https://www.rfi.fr/en/international/20261221-uk-man-who-raped-wife-in-pelicot-like-case-handed-minimum-24-year-jail-term"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-23/sixth-man-jailed-in-joanne-young-rape-trial/106984402"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-22-06",
-   "rank": 6,
-   "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
-   "summary": "Top Democrat says no-bid deal to sell historic DC property to Donald J Trump Presidential Library Foundation 'corrupt'.",
+   "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+   "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
    "countries": [
     "840"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/22/trump-eyes-historic-red-cross-headquarters-for-white-house-expansion"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-red-cross-presidential-library-sale-b3107235.html"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379042/trump-says-red-cross-building-become-part-white-house-complex"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-22-07",
-   "rank": 7,
-   "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
-   "summary": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
-   "countries": [
-    "422"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/clint-eastwood-from-hollywood-to-politics"
+    },
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/entertainment/clint-eastwood-tributes-9.7473101?cmp=rss"
+    }
+   ],
+   "outlets": 7
+  },
+  {
+   "id": "2026-12-23-05",
+   "rank": 5,
+   "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+   "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+   "countries": [
+    "404",
+    "180",
+    "800",
+    "178"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/health/kenya-ebola-outbreak-over-9.7472785?cmp=rss"
+    }
+   ],
+   "outlets": 6
+  },
+  {
+   "id": "2026-12-23-06",
+   "rank": 6,
+   "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+   "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+   "countries": [
+    "344",
+    "826",
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html"
+     "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/prominent-arrests-over-2020-beirut-blast"
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962"
     },
     {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/lebanon-arrests-ex-army-chief-senior-officers-over-2020-beirut-port-blast/article71842405.ece"
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/23/jimmy-lai-hospitalized-us-uk-urge-democracy-advocates-release/"
     }
    ],
    "outlets": 4
   },
   {
-   "id": "2026-12-22-08",
-   "rank": 8,
-   "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-   "summary": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.",
+   "id": "2026-12-23-07",
+   "rank": 7,
+   "title": "Finnish fighter jets shoot down suspected drone flying over Finland's airspace",
+   "summary": "Finnish fighter jets shot down what was believed to be a drone flying through Finland's airspace",
    "countries": [
-    "408",
-    "410",
-    "392"
-   ],
-   "sources": [
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/north-korean-leader-kim-calls-expansion-nuclear-forces-139108560"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027/article71843639.ece"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-22-09",
-   "rank": 9,
-   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-   "countries": [
+    "246",
     "643",
     "804"
    ],
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/video/russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire/"
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/finnish-fighter-jets-shoot-suspected-drone-flying-finlands-139143095"
     },
     {
      "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-christmas-ceasefire-b3106809.html"
+     "url": "https://www.independent.co.uk/news/world/europe/finland-drone-air-force-shooting-b3107619.html"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/europe/article/3379170/finlands-air-force-shoots-down-suspected-drone-latest-security-incident"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-22-10",
-   "rank": 10,
-   "title": "China and EU criticise US move to restrict AI chip exports",
-   "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+   "id": "2026-12-23-08",
+   "rank": 8,
+   "title": "New Zealand mayor is censured for allegedly threatening a reporter",
+   "summary": "Auckland's council members have censured Mayor Wayne Brown and endorsed conflict resolution training for him",
    "countries": [
-    "156",
-    "840"
+    "554",
+    "156"
    ],
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&amp;at_campaign=rss"
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/new-zealand-mayor-censured-auckland-council-allegedly-threatening-139141161"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures"
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/australasia/new-zealand-auckland-mayor-wayne-brown-b3107450.html"
     },
     {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece"
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-24/auckland-mayor-refuses-to-quit-after-threat/107533638"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-22-11",
-   "rank": 11,
-   "title": "Egyptologists uncover site linked to Ramses II's son",
-   "summary": "Egyptian authorities announced the discovery of an archaeological site linked to a son of Ramses II in Saqqara, south of Cairo.",
+   "id": "2026-12-23-09",
+   "rank": 9,
+   "title": "US forces stage exercises near Cuba",
+   "summary": "Turning to Cuba, where the Pentagon is reportedly increasing its troop presence at the US naval base in Guantanamo Bay and stepping up surveillance flights along the Cuban coastline as part of a broader…",
    "countries": [
-    "818"
+    "840",
+    "192"
    ],
    "sources": [
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/egyptologists-uncover-site-linked-to-ramses-ii-s-son"
+     "url": "https://www.france24.com/en/us-forces-stage-exercises-near-cuba"
     },
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/burial-shaft-treasures-king-ramses-ii-son-found-egypt/"
+     "url": "https://www.cbsnews.com/video/us-conducts-training-exercises-near-cuba/"
     },
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/archaeologists-egypt-discover-burial-shaft-linked-son-king-139091601"
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/us-military-training-exercises-cuba-9.7472231?cmp=rss"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-22-12",
-   "rank": 12,
+   "id": "2026-12-23-10",
+   "rank": 10,
    "title": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
    "summary": "A landslide buried cars and buses on a remote stretch of highway in Peru, killing at least 23 people, including five children",
    "countries": [
@@ -354,185 +299,204 @@
      "url": "https://abcnews.com/International/wireStory/landslide-kills-23-peru-el-nio-brings-heavy-139127392"
     },
     {
-     "name": "Times of India",
-     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/peru-landslide-kills-at-least-23-in-puno-second-major-disaster-in-two-weeks/articleshow/136959704.cms"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/americas/article/3379043/least-23-killed-new-el-nino-fuelled-landslide-peru"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-22-13",
-   "rank": 13,
-   "title": "France’s Macron proposes new multinational force in Lebanon",
-   "summary": "Macron calls for Israeli withdrawal from southern Lebanon, pledges support for Beirut as end of UN peacekeeping mission lo",
-   "countries": [
-    "250",
-    "422",
-    "376",
-    "364"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss"
-    },
-    {
      "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/21/macron-calls-for-new-multinational-mission-in-southern-lebanon-as-he-visits-french-troops"
-    },
-    {
-     "name": "RFI",
-     "url": "https://www.rfi.fr/en/international/20261221-macron-in-lebanon-to-celebrate-christmas-with-french-peacekeepers"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-22-14",
-   "rank": 14,
-   "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-   "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-   "countries": [
-    "688",
-    "643"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/death-toll-serbias-explosives-factory-blasts-climbs-20-139115800"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/death-toll-from-serbias-explosives-factory-blasts-climbs-to-20/article71846521.ece"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-22-15",
-   "rank": 15,
-   "title": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile",
-   "summary": "Ukrainian President Volodymyr Zelenskyy says that Ukraine has successfully used its homemade FP-7 ballistic missile to hit a Russian military target",
-   "countries": [
-    "804",
-    "643"
-   ],
-   "sources": [
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/zelenskyy-claims-successful-strike-russian-target-ukrainian-made-139116534"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article71846424.ece"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-22-16",
-   "rank": 16,
-   "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-   "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
-   "countries": [
-    "724"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss"
+     "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead"
     },
     {
      "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/spain-luis-rubiales-jenni-hermoso-court-b3107139.html"
+     "url": "https://www.independent.co.uk/news/world/americas/puno-peru-landslide-dead-injured-b3107313.html"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-22-17",
-   "rank": 17,
-   "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
-   "summary": "Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled.",
+   "id": "2026-12-23-11",
+   "rank": 11,
+   "title": "France's 2027 presidential election brought forward to avoid post-May Day vote",
+   "summary": "France's two-round presidential election has been brought forward to April 11 and 25, the Élysée Palace announced Wednesday, ending weeks of speculation after right-wing parties had protested initial plans to…",
    "countries": [
     "250",
     "826"
    ],
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html"
-    },
-    {
      "name": "France 24",
-     "url": "https://www.france24.com/en/ex-husband-of-joanne-young-guilty-of-drugging-raping-wife"
+     "url": "https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote"
     },
     {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/british-man-sentenced-joanne-young-9.7470128?cmp=rss"
+     "name": "RFI",
+     "url": "https://www.rfi.fr/en/france/20261223-france-s-2027-presidential-election-date-moved-to-before-may-day-protests"
     }
    ],
-   "outlets": 3
+   "outlets": 2
   },
   {
-   "id": "2026-12-22-18",
-   "rank": 18,
-   "title": "Greenland's PM says he feared Maduro-style US military capture",
-   "summary": "Greenland's prime minister says he feared early this year that he could be captured in a US military operation similar to the one ordered by Donald Trump against Nicolas Maduro.",
+   "id": "2026-12-23-12",
+   "rank": 12,
+   "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+   "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
    "countries": [
-    "862",
-    "840",
-    "304"
+    "050",
+    "356"
    ],
    "sources": [
     {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/greenlands-pm-says-he-feared-maduro-style-us-military-capture-13626662"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/greenland-government-prepared-us-capture-prime-minister-venezuelas-139095556"
-    },
-    {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/21/greenland-leader-feared-being-seized-by-us-like-venezuelas-maduro/"
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3379177/ex-pm-hasina-return-bangladesh-saturday-aide-says"
     }
    ],
-   "outlets": 3
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-23-13",
+   "rank": 13,
+   "title": "Brazilian police target alleged plot to attack capital ahead of Lula’s inauguration",
+   "summary": "Brazilian police said they are making searches in 15 addresses in eight states to dismantle an alleged network plotting attacks in capital Brasilia ahead of the Jan.",
+   "countries": [
+    "076"
+   ],
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/brazilian-police-target-alleged-plot-attack-capital-ahead-139150055"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/americas/article/3379175/brazil-police-say-they-foiled-attack-plot-lulas-swearing"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-23-14",
+   "rank": 14,
+   "title": "Bad weather threatens havoc on US holiday travel",
+   "summary": "Holiday travelers in the United States braced Wednesday for bruising winter storms that were expected to result in airport delays and dangerous road conditions.",
+   "countries": [
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261223-bad-weather-threatens-havoc-on-us-holiday-travel"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/severe-storms-threaten-to-snarl-holiday-travel-in-us-as-seattle-faces-lingering-power-outages/article71847531.ece"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-23-15",
+   "rank": 15,
+   "title": "Man fined £126 after loud 5am alarm clock ‘rang for days’ and woke up neighbours in Austria",
+   "summary": "Authorities said the alarm had rung out loudly for several consecutive days before Mr Bacher’s neighbours finally snapped",
+   "countries": [
+    "040"
+   ],
+   "sources": [
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/austria-alarm-clock-fine-jail-b3107536.html"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/world/europe/austrian-man-fined-150-over-loud-alarm-clock-that-kept-waking-neighbours-who-now-want-the-penalty-to-be-revoked-because-its-too-much/articleshow/136988879.cms"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-23-16",
+   "rank": 16,
+   "title": "What to Know About the Mysterious New MERS Cases in China",
+   "summary": "Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.",
+   "countries": [
+    "156"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/video/what-we-know-mers-chinese-officials-report-3-confirmed-cases/"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-23-17",
+   "rank": 17,
+   "title": "Trump is caught between China and Congress on chip control bill",
+   "summary": "U.S. President Donald Trump risks a deepening high-tech materials trade war with China if he signs new chip export controls into law — or he could face another bipartisan rebuke in Congress if he doesn't.",
+   "countries": [
+    "840",
+    "156"
+   ],
+   "sources": [
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479?cmp=rss"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-ai-chip-bill-trade-war-b3107636.html"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-23-18",
+   "rank": 18,
+   "title": "Maradona fans relive Argentina icon’s death as doctors sentenced to prison",
+   "summary": "Some fans wanted tougher sentences for members of Maradona's medical team convicted on charges related to his death.",
+   "countries": [
+    "032"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/23/maradona-fans-relieve-argentina-icons-death-as-doctors-sentenced-to-prison?traffic_source=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/maradona-doctors-convicted-of-criminal-responsibility-for-his-death/article71846502.ece"
+    }
+   ],
+   "outlets": 2
   }
  ],
  "video": {
-  "edition": "2026-12-22",
-  "file": "videos/2026-12-22.mp4",
-  "title": "Iran blames US for deadly drone strike in Iraq",
-  "credit": "Satellite view of Kuwait City, 2026-12-15. Contains modified Copernicus Sentinel data 2026.",
-  "storyId": "2026-12-22-01",
+  "edition": "2026-12-23",
+  "file": "videos/2026-12-23.mp4",
+  "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+  "credit": "Satellite view of Kyiv, 2026-11-15. Contains modified Copernicus Sentinel data 2026.",
+  "storyId": "2026-12-23-01",
   "tokens": [
-   "iran",
-   "blame",
-   "deadly",
-   "drone",
+   "russian",
    "strike",
-   "iraq"
+   "kill",
+   "least",
+   "ukraine",
+   "christma",
+   "ceasefire",
+   "approache"
   ]
  },
  "videos": [
+  {
+   "edition": "2026-12-23",
+   "file": "videos/2026-12-23.mp4",
+   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+   "credit": "Satellite view of Kyiv, 2026-11-15. Contains modified Copernicus Sentinel data 2026."
+  },
   {
    "edition": "2026-12-22",
    "file": "videos/2026-12-22.mp4",
@@ -568,12 +532,6 @@
    "file": "videos/2026-12-16.mp4",
    "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
    "credit": ""
-  },
-  {
-   "edition": "2026-12-15",
-   "file": "videos/2026-12-15.mp4",
-   "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-   "credit": "Satellite view of Vladimir, 2026-11-01. Contains modified Copernicus Sentinel data 2026."
   }
  ]
 }
