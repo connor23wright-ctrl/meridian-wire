@@ -1,327 +1,359 @@
 {
- "edition": "2026-12-23",
- "generated": "2026-12-23T19:35:48.364Z",
+ "edition": "2026-12-24",
+ "generated": "2026-12-24T19:31:11.965Z",
  "names": {
+  "124": "Canada",
   "156": "China",
-  "178": "Congo",
-  "180": "DR Congo",
   "192": "Cuba",
-  "246": "Finland",
   "250": "France",
   "275": "Palestine",
   "344": "Hong Kong",
   "356": "India",
+  "360": "Indonesia",
   "364": "Iran",
   "376": "Israel",
-  "404": "Kenya",
   "422": "Lebanon",
-  "554": "New Zealand",
+  "528": "Netherlands",
+  "586": "Pakistan",
   "604": "Peru",
   "643": "Russia",
-  "800": "Uganda",
+  "702": "Singapore",
+  "710": "South Africa",
   "804": "Ukraine",
   "826": "United Kingdom",
   "840": "United States",
+  "860": "Uzbekistan",
+  "004": "Afghanistan",
   "050": "Bangladesh",
-  "076": "Brazil",
-  "040": "Austria",
-  "032": "Argentina"
+  "056": "Belgium"
  },
  "stories": [
   {
-   "id": "2026-12-23-01",
+   "id": "2026-12-24-01",
    "rank": 1,
-   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-   "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+   "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+   "summary": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
    "countries": [
     "804",
     "643",
-    "250",
-    "840"
+    "840",
+    "250"
    ],
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
+     "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html"
     },
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire"
+     "url": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins"
     },
     {
-     "name": "DW",
-     "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf"
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+    },
+    {
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170"
     }
    ],
    "outlets": 11
   },
   {
-   "id": "2026-12-23-02",
+   "id": "2026-12-24-02",
    "rank": 2,
-   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+   "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
    "countries": [
-    "840",
-    "376",
-    "364",
-    "275",
-    "250"
+    "586",
+    "004"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html"
     },
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran"
+     "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan"
     },
     {
      "name": "NPR",
-     "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
+     "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
+    }
+   ],
+   "outlets": 9
+  },
+  {
+   "id": "2026-12-24-03",
+   "rank": 3,
+   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+   "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+   "countries": [
+    "804",
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use"
     },
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
+     "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/"
     }
    ],
-   "outlets": 10
+   "outlets": 7
   },
   {
-   "id": "2026-12-23-03",
-   "rank": 3,
-   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-   "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+   "id": "2026-12-24-04",
+   "rank": 4,
+   "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+   "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+   "countries": [
+    "050",
+    "356"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/bangladeshs-ousted-leader-hasina-plans-end-exile-india-139161482"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-24-05",
+   "rank": 5,
+   "title": "US and China agree to extend trade truce by six months",
+   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+   "countries": [
+    "840",
+    "156"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-china-trade-truce-extension-chip-curbs-b3108001.html"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-24-06",
+   "rank": 6,
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+   "countries": [
+    "528",
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-24-07",
+   "rank": 7,
+   "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
+   "summary": "Scouts march in city centre before arrival of Cardinal Pierbattista Pizzaballa, who will lead Midnight Mass.",
+   "countries": [
+    "275",
+    "376",
+    "840",
+    "364"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank"
+    },
+    {
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/thousands-gather-christmas-bethlehem-cautious-hope-139163997"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-24-08",
+   "rank": 8,
+   "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
+   "summary": "News media reports have renewed attention on the condition of Mr.",
+   "countries": [
+    "344",
+    "840",
+    "826"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/23/jimmy-lai-hospitalized-us-uk-urge-democracy-advocates-release/"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/hong-kong-jimmy-lai-us-state-department-latest-update-b3107931.html"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379271/are-hong-kongs-restaurants-cooking-their-best-christmas-covid"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-24-09",
+   "rank": 9,
+   "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+   "summary": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.",
    "countries": [
     "422",
     "364"
    ],
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss"
-    },
-    {
      "name": "New York Times",
      "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut"
-    }
-   ],
-   "outlets": 8
-  },
-  {
-   "id": "2026-12-23-04",
-   "rank": 4,
-   "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-   "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-   "countries": [
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/clint-eastwood-from-hollywood-to-politics"
-    },
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/entertainment/clint-eastwood-tributes-9.7473101?cmp=rss"
-    }
-   ],
-   "outlets": 7
-  },
-  {
-   "id": "2026-12-23-05",
-   "rank": 5,
-   "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-   "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-   "countries": [
-    "404",
-    "180",
-    "800",
-    "178"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/health/kenya-ebola-outbreak-over-9.7472785?cmp=rss"
-    }
-   ],
-   "outlets": 6
-  },
-  {
-   "id": "2026-12-23-06",
-   "rank": 6,
-   "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-   "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
-   "countries": [
-    "344",
-    "826",
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html"
-    },
-    {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962"
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/beirut-christmas-tree-torched-hezbollah-supporters-block-roads-139142802"
     },
     {
      "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/23/jimmy-lai-hospitalized-us-uk-urge-democracy-advocates-release/"
+     "url": "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
+    },
+    {
+     "name": "RFI",
+     "url": "https://www.rfi.fr/en/international/20261223-crowds-block-beirut-roads-as-hezbollah-ramps-up-protests-against-government"
     }
    ],
    "outlets": 4
   },
   {
-   "id": "2026-12-23-07",
-   "rank": 7,
-   "title": "Finnish fighter jets shoot down suspected drone flying over Finland's airspace",
-   "summary": "Finnish fighter jets shot down what was believed to be a drone flying through Finland's airspace",
-   "countries": [
-    "246",
-    "643",
-    "804"
-   ],
-   "sources": [
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/finnish-fighter-jets-shoot-suspected-drone-flying-finlands-139143095"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/finland-drone-air-force-shooting-b3107619.html"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/europe/article/3379170/finlands-air-force-shoots-down-suspected-drone-latest-security-incident"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-23-08",
-   "rank": 8,
-   "title": "New Zealand mayor is censured for allegedly threatening a reporter",
-   "summary": "Auckland's council members have censured Mayor Wayne Brown and endorsed conflict resolution training for him",
-   "countries": [
-    "554",
-    "156"
-   ],
-   "sources": [
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/new-zealand-mayor-censured-auckland-council-allegedly-threatening-139141161"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/australasia/new-zealand-auckland-mayor-wayne-brown-b3107450.html"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-24/auckland-mayor-refuses-to-quit-after-threat/107533638"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-23-09",
-   "rank": 9,
-   "title": "US forces stage exercises near Cuba",
-   "summary": "Turning to Cuba, where the Pentagon is reportedly increasing its troop presence at the US naval base in Guantanamo Bay and stepping up surveillance flights along the Cuban coastline as part of a broader…",
-   "countries": [
-    "840",
-    "192"
-   ],
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/us-forces-stage-exercises-near-cuba"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/video/us-conducts-training-exercises-near-cuba/"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/us-military-training-exercises-cuba-9.7472231?cmp=rss"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-23-10",
+   "id": "2026-12-24-10",
    "rank": 10,
-   "title": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
-   "summary": "A landslide buried cars and buses on a remote stretch of highway in Peru, killing at least 23 people, including five children",
+   "title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
+   "summary": "In San Bagan, southeastern Peru, heavy rain triggered a mudslide that destroyed a two-kilometre stretch of highway.",
    "countries": [
     "604"
    ],
    "sources": [
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/landslide-kills-23-peru-el-nio-brings-heavy-139127392"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino"
     },
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead"
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece"
     },
     {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/puno-peru-landslide-dead-injured-b3107313.html"
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-23-11",
+   "id": "2026-12-24-11",
    "rank": 11,
-   "title": "France's 2027 presidential election brought forward to avoid post-May Day vote",
-   "summary": "France's two-round presidential election has been brought forward to April 11 and 25, the Élysée Palace announced Wednesday, ending weeks of speculation after right-wing parties had protested initial plans to…",
+   "title": "ISS astronauts make Christmas Eve spacewalk to replace failed pump",
+   "summary": "Canadian astronaut Joshua Kutryk and NASA’s Anil Menon started a Christmas Eve spacewalk outside the International Space Station on Thursday to replace a failed external cooling pump.",
    "countries": [
-    "250",
-    "826"
+    "124"
    ],
    "sources": [
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote"
+     "url": "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379291/astronauts-make-christmas-eve-spacewalk-replace-iss-cooling-pump"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-24-12",
+   "rank": 12,
+   "title": "France's presidential election: Shorter campaigns \"favour better-known candidates\"",
+   "summary": "France’s government decided on Wednesday to bring forward next year’s presidential election by a week, following complaints from candidates and concerns about potential unrest around May Day demonstrations.",
+   "countries": [
+    "250"
+   ],
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261224-france-s-presidential-election-shorter-campaigns-favour-better-known-candidates"
     },
     {
      "name": "RFI",
@@ -331,166 +363,155 @@
    "outlets": 2
   },
   {
-   "id": "2026-12-23-12",
-   "rank": 12,
-   "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-   "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+   "id": "2026-12-24-13",
+   "rank": 13,
+   "title": "Why talk of US military action against Cuba is growing",
+   "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
    "countries": [
-    "050",
-    "356"
+    "840",
+    "192"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3379177/ex-pm-hasina-return-bangladesh-saturday-aide-says"
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/cuba-trump-havana-military-war-b3108190.html"
     }
    ],
    "outlets": 2
   },
   {
-   "id": "2026-12-23-13",
-   "rank": 13,
-   "title": "Brazilian police target alleged plot to attack capital ahead of Lula’s inauguration",
-   "summary": "Brazilian police said they are making searches in 15 addresses in eight states to dismantle an alleged network plotting attacks in capital Brasilia ahead of the Jan.",
-   "countries": [
-    "076"
-   ],
-   "sources": [
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/brazilian-police-target-alleged-plot-attack-capital-ahead-139150055"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/americas/article/3379175/brazil-police-say-they-foiled-attack-plot-lulas-swearing"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-23-14",
+   "id": "2026-12-24-14",
    "rank": 14,
-   "title": "Bad weather threatens havoc on US holiday travel",
-   "summary": "Holiday travelers in the United States braced Wednesday for bruising winter storms that were expected to result in airport delays and dangerous road conditions.",
+   "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+   "summary": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched.",
    "countries": [
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261223-bad-weather-threatens-havoc-on-us-holiday-travel"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/severe-storms-threaten-to-snarl-holiday-travel-in-us-as-seattle-faces-lingering-power-outages/article71847531.ece"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-23-15",
-   "rank": 15,
-   "title": "Man fined £126 after loud 5am alarm clock ‘rang for days’ and woke up neighbours in Austria",
-   "summary": "Authorities said the alarm had rung out loudly for several consecutive days before Mr Bacher’s neighbours finally snapped",
-   "countries": [
-    "040"
-   ],
-   "sources": [
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/austria-alarm-clock-fine-jail-b3107536.html"
-    },
-    {
-     "name": "Times of India",
-     "url": "https://timesofindia.indiatimes.com/world/europe/austrian-man-fined-150-over-loud-alarm-clock-that-kept-waking-neighbours-who-now-want-the-penalty-to-be-revoked-because-its-too-much/articleshow/136988879.cms"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-23-16",
-   "rank": 16,
-   "title": "What to Know About the Mysterious New MERS Cases in China",
-   "summary": "Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.",
-   "countries": [
-    "156"
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/video/what-we-know-mers-chinese-officials-report-3-confirmed-cases/"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-23-17",
-   "rank": 17,
-   "title": "Trump is caught between China and Congress on chip control bill",
-   "summary": "U.S. President Donald Trump risks a deepening high-tech materials trade war with China if he signs new chip export controls into law — or he could face another bipartisan rebuke in Congress if he doesn't.",
-   "countries": [
-    "840",
-    "156"
-   ],
-   "sources": [
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479?cmp=rss"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-ai-chip-bill-trade-war-b3107636.html"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-23-18",
-   "rank": 18,
-   "title": "Maradona fans relive Argentina icon’s death as doctors sentenced to prison",
-   "summary": "Some fans wanted tougher sentences for members of Maradona's medical team convicted on charges related to his death.",
-   "countries": [
-    "032"
+    "422",
+    "376"
    ],
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/12/23/maradona-fans-relieve-argentina-icons-death-as-doctors-sentenced-to-prison?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss"
     },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/maradona-doctors-convicted-of-criminal-responsibility-for-his-death/article71846502.ece"
+     "url": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-24-15",
+   "rank": 15,
+   "title": "Belgium's king uses Christmas message to call for end to political crisis",
+   "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+   "countries": [
+    "360",
+    "056"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-25/christmas-message-reflects-calls-against-injustice-in-indonesia/107528698"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-24-16",
+   "rank": 16,
+   "title": "Megaspeed to face criminal charges in Singapore",
+   "summary": "Singapore authorities are set to charge cloud computing company Megaspeed, a former Nvidia customer, with violating domestic anti-corruption law.",
+   "countries": [
+    "702",
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/asia/megaspeed-charges-nvidia-scandal-huang-b3108215.html"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-24-17",
+   "rank": 17,
+   "title": "Bangladesh inks deal for purchase of Chinese J-10CE fighter jets",
+   "summary": "The Bangladeshi Defence Ministry did not disclose the number of jets purchased, the delivery timeline, or the final contract value of the agreement",
+   "countries": [
+    "050",
+    "156",
+    "586",
+    "860"
+   ],
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/bangladesh-inks-deal-for-purchase-of-chinese-j-10ce-fighter-jets/article71854133.ece"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/china/military/article/3379248/bangladesh-buy-j-10ce-fighters-boost-chinese-military-aircraft-exports"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-24-18",
+   "rank": 18,
+   "title": "A lightning strike kills 6 and injures 11 at a soccer tournament in South Africa",
+   "summary": "Officials in South Africa say that a lightning strike has killed six people including amateur soccer players during a tournament in the northern part of the country",
+   "countries": [
+    "710"
+   ],
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/lightning-strike-kills-6-injures-11-soccer-tournament-139168133"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/africa/south-africa-mopani-lightning-kills-footballers-b3108142.html"
     }
    ],
    "outlets": 2
   }
  ],
  "video": {
-  "edition": "2026-12-23",
-  "file": "videos/2026-12-23.mp4",
-  "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-  "credit": "Satellite view of Kyiv, 2026-11-15. Contains modified Copernicus Sentinel data 2026.",
-  "storyId": "2026-12-23-01",
+  "edition": "2026-12-24",
+  "file": "videos/2026-12-24.mp4",
+  "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+  "credit": "",
+  "storyId": "2026-12-24-01",
   "tokens": [
-   "russian",
-   "strike",
-   "kill",
-   "least",
-   "ukraine",
    "christma",
-   "ceasefire",
-   "approache"
+   "truce",
+   "ukraine",
+   "mostly",
+   "hold",
+   "far"
   ]
  },
  "videos": [
+  {
+   "edition": "2026-12-24",
+   "file": "videos/2026-12-24.mp4",
+   "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+   "credit": ""
+  },
   {
    "edition": "2026-12-23",
    "file": "videos/2026-12-23.mp4",
@@ -526,12 +547,6 @@
    "file": "videos/2026-12-18.mp4",
    "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
    "credit": "Satellite view of Burnham-on-Sea, 2026-11-29. Contains modified Copernicus Sentinel data 2026."
-  },
-  {
-   "edition": "2026-12-16",
-   "file": "videos/2026-12-16.mp4",
-   "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-   "credit": ""
   }
  ]
 }
