@@ -1,176 +1,203 @@
 {
- "edition": "2026-12-27",
- "generated": "2026-12-27T18:29:36.271Z",
+ "edition": "2026-12-28",
+ "generated": "2026-12-28T23:22:18.620Z",
  "names": {
   "120": "Cameroon",
-  "178": "Congo",
-  "180": "DR Congo",
+  "156": "China",
+  "158": "Taiwan",
   "192": "Cuba",
+  "231": "Ethiopia",
   "246": "Finland",
   "250": "France",
   "275": "Palestine",
   "356": "India",
-  "364": "Iran",
   "376": "Israel",
-  "384": "Ivory Coast",
   "392": "Japan",
-  "422": "Lebanon",
-  "524": "Nepal",
+  "508": "Mozambique",
   "566": "Nigeria",
-  "634": "Qatar",
   "643": "Russia",
-  "682": "Saudi Arabia",
   "688": "Serbia",
-  "760": "Syria",
+  "702": "Singapore",
+  "706": "Somalia",
+  "729": "Sudan",
+  "764": "Thailand",
+  "792": "Turkey",
   "804": "Ukraine",
-  "818": "Egypt",
   "840": "United States",
-  "887": "Yemen",
   "050": "Bangladesh",
   "076": "Brazil"
  },
  "stories": [
   {
-   "id": "2026-12-27-01",
+   "id": "2026-12-28-01",
    "rank": 1,
-   "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "title": "Why has the US launched an attack on Cuba?",
+   "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
    "countries": [
-    "422",
-    "376",
-    "364",
     "840",
-    "634"
+    "192",
+    "250",
+    "729",
+    "231"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world"
     },
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/israel-lebanon-senior-hezbollah-figure-killed-9.7475205?cmp=rss"
+     "url": "https://www.france24.com/en/americas/20261228-strikes-on-cuba-met-with-scattered-support-but-widespread-doubt-in-the-united-states"
     }
    ],
-   "outlets": 11
+   "outlets": 16
   },
   {
-   "id": "2026-12-27-02",
+   "id": "2026-12-28-02",
    "rank": 2,
-   "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-   "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+   "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+   "summary": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident.",
+   "countries": [
+    "643",
+    "246",
+    "804"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says"
+    },
+    {
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568"
+    }
+   ],
+   "outlets": 10
+  },
+  {
+   "id": "2026-12-28-03",
+   "rank": 3,
+   "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+   "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
    "countries": [
     "120",
-    "250",
-    "384"
+    "250"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "New York Times",
      "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/killed-stampede-ahead-french-rapper-tiakolas-concert-cameroon-139193605"
     }
    ],
-   "outlets": 9
+   "outlets": 8
   },
   {
-   "id": "2026-12-27-03",
-   "rank": 3,
-   "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
-   "summary": "Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza",
+   "id": "2026-12-28-04",
+   "rank": 4,
+   "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+   "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
    "countries": [
-    "422",
-    "376",
-    "275"
+    "050",
+    "356"
    ],
    "sources": [
     {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html"
+     "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
     },
     {
-     "name": "DW",
-     "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998"
     }
    ],
    "outlets": 7
   },
   {
-   "id": "2026-12-27-04",
-   "rank": 4,
-   "title": "What to Know About the Anti-Government Protests in Israel",
-   "summary": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
+   "id": "2026-12-28-05",
+   "rank": 5,
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
    "countries": [
-    "376",
-    "422"
+    "840",
+    "156",
+    "158"
    ],
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/"
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/trump-export-control-bill-signature-9.7475394?cmp=rss"
     },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel"
+     "url": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece"
     }
    ],
-   "outlets": 6
+   "outlets": 7
   },
   {
-   "id": "2026-12-27-05",
-   "rank": 5,
-   "title": "Serbia to choose a president",
-   "summary": "Serbians are heading to the polls this Sunday to elect their next president, as a student-led movement seeks to build on its historic victory over the long-ruling nationalist party in October’s parliamentary…",
+   "id": "2026-12-28-06",
+   "rank": 6,
+   "title": "Serbia's student-led movement declares victory in presidential election",
+   "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
    "countries": [
     "688"
    ],
    "sources": [
     {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
      "name": "France 24",
-     "url": "https://www.france24.com/en/serbia-to-choose-a-president"
+     "url": "https://www.france24.com/en/video/20261228-serbia-election-who-is-radomir-saicic-the-declared-winner"
     },
     {
      "name": "DW",
-     "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+     "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf"
     },
     {
      "name": "ABC News",
@@ -180,126 +207,10 @@
    "outlets": 6
   },
   {
-   "id": "2026-12-27-06",
-   "rank": 6,
-   "title": "Russian attacks kill at least 12 across Ukraine",
-   "summary": "Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.",
-   "countries": [
-    "804",
-    "643"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article71861804.ece"
-    },
-    {
-     "name": "Times of India",
-     "url": "https://timesofindia.indiatimes.com/world/europe/russian-strikes-kill-12-in-ukraine-damage-homes-and-red-cross-warehouse/articleshow/137087673.cms"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-27-07",
+   "id": "2026-12-28-07",
    "rank": 7,
-   "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-   "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-   "countries": [
-    "376",
-    "422",
-    "364"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires"
-    },
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/police-protesters-israel-9.7475171?cmp=rss"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-27-08",
-   "rank": 8,
-   "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-   "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-   "countries": [
-    "050",
-    "356"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece"
-    },
-    {
-     "name": "Times of India",
-     "url": "https://timesofindia.indiatimes.com/world/south-asia/sheikh-hasina-to-be-escorted-by-hundreds-of-supporters-from-kolkata-to-benapole-police-officer-shot-dead-in-bangladesh-top-developments/articleshow/137086360.cms"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-27-09",
-   "rank": 9,
-   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-   "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-   "countries": [
-    "566"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/women-killed-second-nigeria-stampede-christmas-food-distribution/"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/stampede-nigeria-2-days-kills-12-people-139197059"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-27-10",
-   "rank": 10,
-   "title": "Tracking the US warship spotted off Cuba",
-   "summary": "On December 24 and 25, Al Jazeera tracked the USS Hershel 'Woody' Williams as it approached the Cuban coast.",
+   "title": "Damage and destruction at Cuban site after US strikes",
+   "summary": "Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard.",
    "countries": [
     "840",
     "192"
@@ -307,109 +218,156 @@
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html"
     },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/cuban-president-says-will-not-surrender-in-face-of-us-aggression-reports/article71861215.ece"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/cuban-military-trump-cuba-diesel-ship-seized-b3108765.html"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-27-11",
-   "rank": 11,
-   "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-   "summary": "Health officials say Israeli fire has killed at least four people in Gaza.",
-   "countries": [
-    "275",
-    "376",
-    "076",
-    "422",
-    "887"
-   ],
-   "sources": [
     {
      "name": "NPR",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/fire-brazilian-retirement-home-kills-14-people-139186393"
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike"
     },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/israeli-forces-kill-people-in-gaza-civil-defence/article71859466.ece"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/porto-belo-brazil-fire-lirios-do-campo-b3108694.html"
+     "url": "https://www.thehindu.com/news/international/cuban-president-rejects-us-justification-for-strike-says-military-ready-to-respond/article71865035.ece"
     }
    ],
-   "outlets": 4
+   "outlets": 5
   },
   {
-   "id": "2026-12-27-12",
-   "rank": 12,
-   "title": "Ebola cases soar to 14,000 in DR Congo",
-   "summary": "A sharp surge from the previous day's numbers and the latest in the country's fastest-growing Ebola outbreak.",
+   "id": "2026-12-28-08",
+   "rank": 8,
+   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
    "countries": [
-    "180",
-    "178"
+    "702",
+    "840"
    ],
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/singapore-megapseed-nvidia-charged-ai-chips/"
     },
     {
      "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/ebola-congo-tops-14000-confirmed-cases-139195713"
+     "url": "https://abcnews.com/International/wireStory/singapore-charges-megaspeed-alleged-illegal-transfers-nvidia-ai-139204791"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-28-09",
+   "rank": 9,
+   "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+   "countries": [
+    "804",
+    "643"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-fp-7-homemade-ballistic-missile-russia-strike-b3109038.html"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-27-13",
-   "rank": 13,
-   "title": "Helicopter crash in Nepal kills all four on board",
-   "summary": "The aircraft was carrying workers and construction supplies to a hydroelectric power project.",
+   "id": "2026-12-28-10",
+   "rank": 10,
+   "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+   "summary": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
    "countries": [
-    "524"
+    "275",
+    "376"
    ],
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss"
     },
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/helicopter-crash-nepal-mountain-kills-4-aboard-139193193"
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/gaza-death-toll-israel-hamas-war-9.7475553?cmp=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-says-gazas-health-ministry/article71866242.ece"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-28-11",
+   "rank": 11,
+   "title": "Six injured in ‘targeted’ attack at a Sikh temple in California",
+   "summary": "Authorities in French Camp describe the shooting incident as isolated, with no ongoing threat to public safety.",
+   "countries": [
+    "840",
+    "250"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/shooting-at-gurdwara-in-california-one-arrested/article71864024.ece"
     },
     {
      "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3379459/nepal-helicopter-crash-kills-4"
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379597/shooting-california-sikh-temple-leaves-6-hospitalised"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-27-14",
-   "rank": 14,
-   "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-   "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+   "id": "2026-12-28-12",
+   "rank": 12,
+   "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+   "summary": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.",
+   "countries": [
+    "764"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/thailands-supreme-court-suspends-25-senators-alleged-vote-139214072"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379570/thai-court-suspends-25-senators-vote-rigging-case"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-28-13",
+   "rank": 13,
+   "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+   "summary": "Russian strikes on Ukraine killed at least four people and caused blackouts in the capital Kyiv, officials said Monday, ahead of the second of three planned holiday truces.",
    "countries": [
     "804",
     "643",
@@ -418,12 +376,12 @@
    ],
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
     },
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/russian-strikes-ukraine-kill-4-bring-new-blackouts-139205793"
     },
     {
      "name": "RFI",
@@ -433,121 +391,136 @@
    "outlets": 3
   },
   {
-   "id": "2026-12-27-15",
-   "rank": 15,
-   "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-   "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+   "id": "2026-12-28-14",
+   "rank": 14,
+   "title": "Trump seeks to ban remittances from U.S. to Somalia",
+   "summary": "Mr. Trump ‌has singled out Somali refugees ​for criticism repeatedly during his second term in the White House",
    "countries": [
-    "682",
-    "887",
-    "364",
-    "818",
-    "760"
+    "840",
+    "706"
    ],
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html"
-    },
-    {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/2-women-killed-in-saudi-capital-by-debris-from-intercepted-missile/article71860002.ece"
+     "url": "https://www.thehindu.com/news/international/trump-seeks-to-ban-remittances-from-us-to-somalia/article71862882.ece"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/africa/article/3379598/somalis-deeply-concerned-trump-plan-ban-money-transfers-us"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-27-16",
-   "rank": 16,
-   "title": "Fire in a town in Japan's Hokkaido leaves at least two dead",
-   "summary": "Authorities say a fire broke out in a town on Japan's northern main island of Hokkaido, leaving two people dead and three missing",
+   "id": "2026-12-28-15",
+   "rank": 15,
+   "title": "Japan executes man who stabbed 19 people in a care home",
+   "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
    "countries": [
     "392"
    ],
    "sources": [
     {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
      "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/fire-town-japans-hokkaido-leaves-dead-missing-139192447"
+     "url": "https://abcnews.com/International/wireStory/japan-executes-2-death-row-inmates-including-2016-139201601"
     },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/fire-in-a-town-in-japans-hokkaido-leaves-two-dead-three-missing/article71861387.ece"
+     "url": "https://www.thehindu.com/news/international/japan-executes-two-death-row-inmates-including-2016-care-home-killer/article71863844.ece"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-28-16",
+   "rank": 16,
+   "title": "An attack by gunmen kills at least 18 people in northwestern Nigeria, a lawmaker and residents say",
+   "summary": "Gunmen have killed at least 18 people in Nigeria's northwestern Zamfara state",
+   "countries": [
+    "508",
+    "566"
+   ],
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/attack-gunmen-kills-18-people-northwestern-nigeria-lawmaker-139219484"
     },
     {
      "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/asia/east-asia/article/3379454/fire-japans-hokkaido-leaves-3-dead-others-missing"
+     "url": "https://www.scmp.com/news/world/africa/article/3379585/gunmen-mozambique-kill-least-8-christmas-day-attack-market"
     }
    ],
-   "outlets": 3
+   "outlets": 2
   },
   {
-   "id": "2026-12-27-17",
+   "id": "2026-12-28-17",
    "rank": 17,
-   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-   "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+   "title": "Russia Frees Beach Soccer Star to Return to Brazil",
+   "summary": "In exchange, Moscow secured a Russian intelligence agent who had operated undercover in Brazil, according to a Brazilian official.",
    "countries": [
-    "804",
     "643",
-    "246"
+    "076"
    ],
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&amp;at_campaign=rss"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html"
     },
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/russia-strikes-ukraine-finland-airspace-9.7474971?cmp=rss"
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/27/russia-returns-beach-soccer-player-leticia-villar-pais-brazil-spy-sergey-cherkasov/"
     }
    ],
-   "outlets": 3
+   "outlets": 2
   },
   {
-   "id": "2026-12-27-18",
+   "id": "2026-12-28-18",
    "rank": 18,
-   "title": "Look Back at 2026: Photos of the year",
-   "summary": "\"Sunday Morning\" looks back at some of the most memorable news images of the past year.",
+   "title": "Building in Istanbul collapses onto highway during demolition",
+   "summary": "An 11-storey building collapsed onto a highway in Istanbul while it was undergoing controlled demolition.",
    "countries": [
-    "840"
+    "792"
    ],
    "sources": [
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/video/look-back-at-2026-photos-of-the-year/"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss"
     },
     {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/tv/news/trump-weirdest-moments-2026-video-b3107698.html"
+     "name": "Euronews",
+     "url": "https://www.euronews.com/video/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway"
     }
    ],
    "outlets": 2
   }
  ],
  "video": {
-  "edition": "2026-12-27",
-  "file": "videos/2026-12-27.mp4",
-  "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-  "credit": "Satellite view of Beirut, 2026-12-25. Contains modified Copernicus Sentinel data 2026.",
-  "storyId": "2026-12-27-01",
+  "edition": "2026-12-28",
+  "file": "videos/2026-12-28.mp4",
+  "title": "Why has the US launched an attack on Cuba?",
+  "credit": "",
+  "storyId": "2026-12-28-01",
   "tokens": [
-   "funeral",
-   "held",
-   "hezbollah",
-   "commander",
-   "killed",
-   "israeli",
-   "strike"
+   "launched",
+   "attack",
+   "cuba"
   ]
  },
  "videos": [
+  {
+   "edition": "2026-12-28",
+   "file": "videos/2026-12-28.mp4",
+   "title": "Why has the US launched an attack on Cuba?",
+   "credit": ""
+  },
   {
    "edition": "2026-12-27",
    "file": "videos/2026-12-27.mp4",
@@ -583,12 +556,6 @@
    "file": "videos/2026-12-22.mp4",
    "title": "Iran blames US for deadly drone strike in Iraq",
    "credit": "Satellite view of Kuwait City, 2026-12-15. Contains modified Copernicus Sentinel data 2026."
-  },
-  {
-   "edition": "2026-12-21",
-   "file": "videos/2026-12-21.mp4",
-   "title": "France’s foreign minister briefly visits Gaza",
-   "credit": "Satellite view of Gaza, 2026-12-20. Contains modified Copernicus Sentinel data 2026."
   }
  ]
 }
