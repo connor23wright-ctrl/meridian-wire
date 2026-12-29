@@ -1,520 +1,521 @@
 {
- "edition": "2026-12-28",
- "generated": "2026-12-28T23:22:18.620Z",
+ "edition": "2026-12-29",
+ "generated": "2026-12-29T20:47:04.105Z",
  "names": {
-  "120": "Cameroon",
+  "112": "Belarus",
   "156": "China",
   "158": "Taiwan",
   "192": "Cuba",
-  "231": "Ethiopia",
   "246": "Finland",
   "250": "France",
   "275": "Palestine",
+  "276": "Germany",
+  "336": "Vatican",
   "356": "India",
   "376": "Israel",
-  "392": "Japan",
+  "380": "Italy",
+  "484": "Mexico",
+  "496": "Mongolia",
   "508": "Mozambique",
   "566": "Nigeria",
   "643": "Russia",
-  "688": "Serbia",
   "702": "Singapore",
-  "706": "Somalia",
-  "729": "Sudan",
-  "764": "Thailand",
-  "792": "Turkey",
   "804": "Ukraine",
+  "826": "United Kingdom",
   "840": "United States",
-  "050": "Bangladesh",
-  "076": "Brazil"
+  "050": "Bangladesh"
  },
  "stories": [
   {
-   "id": "2026-12-28-01",
+   "id": "2026-12-29-01",
    "rank": 1,
-   "title": "Why has the US launched an attack on Cuba?",
-   "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
    "countries": [
     "840",
     "192",
+    "156",
     "250",
-    "729",
-    "231"
+    "158"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world"
+     "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump"
     },
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261228-strikes-on-cuba-met-with-scattered-support-but-widespread-doubt-in-the-united-states"
+     "url": "https://www.france24.com/en/americas/20261229-eyewitness-account-images-cuba-us-strikes"
     }
    ],
-   "outlets": 16
+   "outlets": 15
   },
   {
-   "id": "2026-12-28-02",
+   "id": "2026-12-29-02",
    "rank": 2,
-   "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
-   "summary": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident.",
+   "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+   "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
    "countries": [
     "643",
     "246",
+    "826",
     "804"
    ],
    "sources": [
     {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html"
     },
     {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568"
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
     }
    ],
-   "outlets": 10
+   "outlets": 11
   },
   {
-   "id": "2026-12-28-03",
+   "id": "2026-12-29-03",
    "rank": 3,
-   "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-   "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+   "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+   "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
    "countries": [
-    "120",
-    "250"
+    "336",
+    "840",
+    "380"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html"
+     "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/"
+     "url": "https://www.cbsnews.com/news/pope-leo-new-chow-chow-puppy-max/"
     },
     {
      "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/killed-stampede-ahead-french-rapper-tiakolas-concert-cameroon-139193605"
+     "url": "https://abcnews.com/International/wireStory/habemus-canem-vatican-confirms-chow-chow-puppy-part-139229695"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/pope-household-puppy-vatican-max-chow-chow-9.7476205?cmp=rss"
     }
    ],
    "outlets": 8
   },
   {
-   "id": "2026-12-28-04",
+   "id": "2026-12-29-04",
    "rank": 4,
-   "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-   "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+   "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+   "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+   "countries": [
+    "496",
+    "156"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/mongolia-enthrones-11-year-boy-new-spiritual-leader-139228708"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/asia/mongolia-spiritual-leader-china-dalai-lama-b3109446.html"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-29-05",
+   "rank": 5,
+   "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+   "summary": "Protests erupt across Bangladesh as Sheikh Hasina pledges another attempt to return despite facing a death sentence.",
    "countries": [
     "050",
     "356"
    ],
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
-    },
-    {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998"
-    }
-   ],
-   "outlets": 7
-  },
-  {
-   "id": "2026-12-28-05",
-   "rank": 5,
-   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-   "countries": [
-    "840",
-    "156",
-    "158"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/trump-export-control-bill-signature-9.7475394?cmp=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece"
-    }
-   ],
-   "outlets": 7
-  },
-  {
-   "id": "2026-12-28-06",
-   "rank": 6,
-   "title": "Serbia's student-led movement declares victory in presidential election",
-   "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-   "countries": [
-    "688"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261228-serbia-election-who-is-radomir-saicic-the-declared-winner"
+     "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss"
     },
     {
      "name": "DW",
-     "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf"
+     "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-rdf"
     },
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629"
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/trade-resumes-at-south-bengals-border-land-ports-day-after-hasinas-failed-bid-to-return-to-bangladesh/article71867721.ece"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3379713/deaths-rise-17-bangladesh-unrest-over-hasinas-failed-return"
     }
    ],
-   "outlets": 6
+   "outlets": 4
   },
   {
-   "id": "2026-12-28-07",
-   "rank": 7,
-   "title": "Damage and destruction at Cuban site after US strikes",
-   "summary": "Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard.",
+   "id": "2026-12-29-06",
+   "rank": 6,
+   "title": "Russian attack on Ukraine kills three people",
+   "summary": "At least three people were killed and four injured in Russian attacks on Ukraine's Zaporizhzhia Tuesday morning.",
    "countries": [
-    "840",
-    "192"
+    "643",
+    "804",
+    "566",
+    "508"
    ],
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss"
     },
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/cuban-president-rejects-us-justification-for-strike-says-military-ready-to-respond/article71865035.ece"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-28-08",
-   "rank": 8,
-   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-   "countries": [
-    "702",
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/singapore-megapseed-nvidia-charged-ai-chips/"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire"
     },
     {
      "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/singapore-charges-megaspeed-alleged-illegal-transfers-nvidia-ai-139204791"
+     "url": "https://abcnews.com/International/wireStory/attack-gunmen-kills-18-people-northwestern-nigeria-lawmaker-139219484"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/truck-crash-kills-at-least-41-in-nigeria/article71868066.ece"
     }
    ],
-   "outlets": 5
+   "outlets": 4
   },
   {
-   "id": "2026-12-28-09",
-   "rank": 9,
-   "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-   "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+   "id": "2026-12-29-07",
+   "rank": 7,
+   "title": "Protests erupt across US against attack on Cuba",
+   "summary": "Protests erupt across US against attack on Cuba",
    "countries": [
-    "804",
-    "643"
+    "192",
+    "840",
+    "826"
    ],
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&amp;at_campaign=rss"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html"
+     "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/article71866558.ece"
     },
     {
      "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/ukraine-fp-7-homemade-ballistic-missile-russia-strike-b3109038.html"
+     "url": "https://www.independent.co.uk/news/uk/politics/usa-trump-cuba-attacks-london-protests-corbyn-b3109313.html"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2026-12-29-08",
+   "rank": 8,
+   "title": "Several Cuban Activists Arrested After U.S. Strike",
+   "summary": "Human rights monitors said a monthslong wave of repression in Cuba continued this week as five people were arrested and more saw their houses surrounded by the police.",
+   "countries": [
+    "192",
+    "840",
+    "484"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261229-cuban-diaspora-in-miami-celebrates-us-strikes-on-havana"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/americas/article/3379730/several-cuban-dissidents-detained-after-us-strike-havana-rights-groups-say"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-28-10",
-   "rank": 10,
-   "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-   "summary": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
+   "id": "2026-12-29-09",
+   "rank": 9,
+   "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+   "summary": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday.",
    "countries": [
     "275",
     "376"
    ],
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss"
-    },
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/gaza-death-toll-israel-hamas-war-9.7475553?cmp=rss"
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
     },
     {
      "name": "The Hindu",
      "url": "https://www.thehindu.com/news/international/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-says-gazas-health-ministry/article71866242.ece"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-28-11",
-   "rank": 11,
-   "title": "Six injured in ‘targeted’ attack at a Sikh temple in California",
-   "summary": "Authorities in French Camp describe the shooting incident as isolated, with no ongoing threat to public safety.",
+   "id": "2026-12-29-10",
+   "rank": 10,
+   "title": "One dead and five injured after California Sikh temple shooting",
+   "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
    "countries": [
-    "840",
-    "250"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/shooting-at-gurdwara-in-california-one-arrested/article71864024.ece"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379597/shooting-california-sikh-temple-leaves-6-hospitalised"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-28-12",
-   "rank": 12,
-   "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
-   "summary": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.",
-   "countries": [
-    "764"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/thailands-supreme-court-suspends-25-senators-alleged-vote-139214072"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379570/thai-court-suspends-25-senators-vote-rigging-case"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-28-13",
-   "rank": 13,
-   "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
-   "summary": "Russian strikes on Ukraine killed at least four people and caused blackouts in the capital Kyiv, officials said Monday, ahead of the second of three planned holiday truces.",
-   "countries": [
-    "804",
-    "643",
-    "840",
-    "250"
-   ],
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/russian-strikes-ukraine-kill-4-bring-new-blackouts-139205793"
-    },
-    {
-     "name": "RFI",
-     "url": "https://www.rfi.fr/en/international/20261227-ukraine-warns-of-massive-russian-strikes-ahead-of-new-year-truce"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-28-14",
-   "rank": 14,
-   "title": "Trump seeks to ban remittances from U.S. to Somalia",
-   "summary": "Mr. Trump ‌has singled out Somali refugees ​for criticism repeatedly during his second term in the White House",
-   "countries": [
-    "840",
-    "706"
-   ],
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/trump-seeks-to-ban-remittances-from-us-to-somalia/article71862882.ece"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/africa/article/3379598/somalis-deeply-concerned-trump-plan-ban-money-transfers-us"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-28-15",
-   "rank": 15,
-   "title": "Japan executes man who stabbed 19 people in a care home",
-   "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
-   "countries": [
-    "392"
+    "840"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/japan-executes-2-death-row-inmates-including-2016-139201601"
+     "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/japan-executes-two-death-row-inmates-including-2016-care-home-killer/article71863844.ece"
+     "url": "https://www.thehindu.com/news/international/california-sikh-gurudwara-shooting-death-police-updates/article71867279.ece"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/crime/california-sikh-temple-shooting-french-camp-b3109425.html"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-28-16",
-   "rank": 16,
-   "title": "An attack by gunmen kills at least 18 people in northwestern Nigeria, a lawmaker and residents say",
-   "summary": "Gunmen have killed at least 18 people in Nigeria's northwestern Zamfara state",
+   "id": "2026-12-29-11",
+   "rank": 11,
+   "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+   "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
    "countries": [
-    "508",
-    "566"
+    "566",
+    "804"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/road-crash-northern-nigeria-leaves-41-people-dead-139229002"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/africa/plane-crash-nigeria-jay-jay-okocha-b3109529.html"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-29-12",
+   "rank": 12,
+   "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+   "summary": "Megaspeed International faces charges in Singapore over alleged illegal transfers of Nvidia AI chips",
+   "countries": [
+    "702",
+    "840"
    ],
    "sources": [
     {
      "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/attack-gunmen-kills-18-people-northwestern-nigeria-lawmaker-139219484"
+     "url": "https://abcnews.com/International/wireStory/singapore-charges-megaspeed-alleged-illegal-transfers-nvidia-ai-139204791"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/28/singapore-charges-megaspeed-case-linked-nvidia-chip-smuggling/"
     },
     {
      "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/africa/article/3379585/gunmen-mozambique-kill-least-8-christmas-day-attack-market"
+     "url": "https://www.scmp.com/week-asia/politics/article/3379690/megaspeed-charges-spotlight-singapores-powers-police-ai-chip-trade"
     }
    ],
-   "outlets": 2
+   "outlets": 3
   },
   {
-   "id": "2026-12-28-17",
-   "rank": 17,
-   "title": "Russia Frees Beach Soccer Star to Return to Brazil",
-   "summary": "In exchange, Moscow secured a Russian intelligence agent who had operated undercover in Brazil, according to a Brazilian official.",
+   "id": "2026-12-29-13",
+   "rank": 13,
+   "title": "Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight",
+   "summary": "The official, Bruno Rodríguez, said in the wake of U.S.",
    "countries": [
-    "643",
-    "076"
+    "840",
+    "192",
+    "156"
    ],
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html"
+     "url": "https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html"
     },
     {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/27/russia-returns-beach-soccer-player-leticia-villar-pais-brazil-spy-sergey-cherkasov/"
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/cuba-breaks-off-diplomatic-ties-with-us-foreign-minister/article71867160.ece"
     }
    ],
    "outlets": 2
   },
   {
-   "id": "2026-12-28-18",
-   "rank": 18,
-   "title": "Building in Istanbul collapses onto highway during demolition",
-   "summary": "An 11-storey building collapsed onto a highway in Istanbul while it was undergoing controlled demolition.",
+   "id": "2026-12-29-14",
+   "rank": 14,
+   "title": "Pup Max I: The Vatican Has a New Best Friend",
+   "summary": "Max, a 6-month-old chow chow, was a gift to Pope Leo XIV, but is being looked after by the entire papal household, the Vatican said.",
    "countries": [
-    "792"
+    "336"
    ],
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html"
     },
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/video/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway"
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/29/photos-released-max-new-papal-chow-chow/"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-29-15",
+   "rank": 15,
+   "title": "US strike on Havana in maps and images",
+   "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
+   "countries": [
+    "840",
+    "192"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-29-16",
+   "rank": 16,
+   "title": "Cuban Drones Photos Posted by Trump Don’t Indicate Immediate Security Risk, Weapons Experts Say",
+   "summary": "Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.",
+   "countries": [
+    "840",
+    "192"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/cuba-drone-strike-weapons-destroyed-abilities/"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-29-17",
+   "rank": 17,
+   "title": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
+   "summary": "Ukraine and Russia will exchange some 1,400 prisoners of war in Belarus.",
+   "countries": [
+    "804",
+    "643",
+    "840",
+    "112"
+   ],
+   "sources": [
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/29/trump-hails-final-stages-ukraine-russia-prisoner-swap-holiday-ceasefire/"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-29-18",
+   "rank": 18,
+   "title": "German police suspect deliberate blast after deadly building collapse",
+   "summary": "Authorities said they were investigating a 56-year-old resident on suspicion of causing a fatal explosion",
+   "countries": [
+    "276"
+   ],
+   "sources": [
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/germany-leverkusen-building-collapse-police-b3109674.html"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/europe/article/3379726/german-police-identify-suspect-building-collapse-killed-2"
     }
    ],
    "outlets": 2
   }
  ],
  "video": {
-  "edition": "2026-12-28",
-  "file": "videos/2026-12-28.mp4",
-  "title": "Why has the US launched an attack on Cuba?",
-  "credit": "",
-  "storyId": "2026-12-28-01",
+  "edition": "2026-12-29",
+  "file": "videos/2026-12-29.mp4",
+  "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+  "credit": "Satellite view of Vladimir, 2026-11-01. Contains modified Copernicus Sentinel data 2026.",
+  "storyId": "2026-12-29-02",
   "tokens": [
-   "launched",
-   "attack",
-   "cuba"
+   "finland",
+   "president",
+   "tell",
+   "bbc",
+   "putin",
+   "apologised",
+   "downed",
+   "russian",
+   "missile"
   ]
  },
  "videos": [
+  {
+   "edition": "2026-12-29",
+   "file": "videos/2026-12-29.mp4",
+   "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+   "credit": "Satellite view of Vladimir, 2026-11-01. Contains modified Copernicus Sentinel data 2026."
+  },
   {
    "edition": "2026-12-28",
    "file": "videos/2026-12-28.mp4",
@@ -550,12 +551,6 @@
    "file": "videos/2026-12-23.mp4",
    "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
    "credit": "Satellite view of Kyiv, 2026-11-15. Contains modified Copernicus Sentinel data 2026."
-  },
-  {
-   "edition": "2026-12-22",
-   "file": "videos/2026-12-22.mp4",
-   "title": "Iran blames US for deadly drone strike in Iraq",
-   "credit": "Satellite view of Kuwait City, 2026-12-15. Contains modified Copernicus Sentinel data 2026."
   }
  ]
 }
