@@ -1,515 +1,477 @@
 {
- "edition": "2026-12-29",
- "generated": "2026-12-29T20:47:04.105Z",
+ "edition": "2026-12-30",
+ "generated": "2026-12-30T20:14:39.454Z",
  "names": {
   "112": "Belarus",
   "156": "China",
   "158": "Taiwan",
   "192": "Cuba",
-  "246": "Finland",
   "250": "France",
   "275": "Palestine",
   "276": "Germany",
-  "336": "Vatican",
-  "356": "India",
+  "364": "Iran",
+  "368": "Iraq",
+  "372": "Ireland",
   "376": "Israel",
-  "380": "Italy",
-  "484": "Mexico",
-  "496": "Mongolia",
-  "508": "Mozambique",
-  "566": "Nigeria",
+  "408": "North Korea",
+  "422": "Lebanon",
+  "586": "Pakistan",
   "643": "Russia",
-  "702": "Singapore",
+  "784": "United Arab Emirates",
+  "792": "Turkey",
   "804": "Ukraine",
   "826": "United Kingdom",
   "840": "United States",
-  "050": "Bangladesh"
+  "036": "Australia"
  },
  "stories": [
   {
-   "id": "2026-12-29-01",
+   "id": "2026-12-30-01",
    "rank": 1,
-   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-   "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+   "title": "What reasons are US leaders giving for Cuba strikes?",
+   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
    "countries": [
     "840",
     "192",
-    "156",
-    "250",
-    "158"
+    "408",
+    "364",
+    "250"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump"
+     "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html"
     },
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261229-eyewitness-account-images-cuba-us-strikes"
+     "url": "https://www.france24.com/en/trump-s-cuba-strike-growing-doubts-over-weapons-claims"
     }
    ],
-   "outlets": 15
+   "outlets": 16
   },
   {
-   "id": "2026-12-29-02",
+   "id": "2026-12-30-02",
    "rank": 2,
-   "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-   "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
    "countries": [
     "643",
-    "246",
-    "826",
-    "804"
+    "804",
+    "840",
+    "112",
+    "784"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss"
     },
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire"
     },
     {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/russia-and-ukraine-exchange-prisoners-ahead-of-new-year-ceasefires-13628635"
     }
    ],
    "outlets": 11
   },
   {
-   "id": "2026-12-29-03",
+   "id": "2026-12-30-03",
    "rank": 3,
-   "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-   "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+   "title": "Lindsay Clancy will not have to undergo another psychiatric exam before murder retrial: judge",
+   "summary": "For now, Lindsay Clancy won't have to undergo another psychiatric examination by prosecutors before her second trial in the killings of her three children begins next year, a Massachusetts judge ruled…",
    "countries": [
-    "336",
-    "840",
-    "380"
+    "840"
    ],
    "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/pope-leo-new-chow-chow-puppy-max/"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/habemus-canem-vatican-confirms-chow-chow-puppy-part-139229695"
-    },
     {
      "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/pope-household-puppy-vatican-max-chow-chow-9.7476205?cmp=rss"
-    }
-   ],
-   "outlets": 8
-  },
-  {
-   "id": "2026-12-29-04",
-   "rank": 4,
-   "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-   "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-   "countries": [
-    "496",
-    "156"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/mongolia-enthrones-11-year-boy-new-spiritual-leader-139228708"
+     "url": "https://www.cbc.ca/news/world/psychiatric-exam-lindsay-clancy-murder-trial-9.7477397?cmp=rss"
     },
     {
      "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/asia/mongolia-spiritual-leader-china-dalai-lama-b3109446.html"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-29-05",
-   "rank": 5,
-   "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
-   "summary": "Protests erupt across Bangladesh as Sheikh Hasina pledges another attempt to return despite facing a death sentence.",
-   "countries": [
-    "050",
-    "356"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss"
-    },
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/trade-resumes-at-south-bengals-border-land-ports-day-after-hasinas-failed-bid-to-return-to-bangladesh/article71867721.ece"
+     "url": "https://www.independent.co.uk/news/world/americas/crime/lindsay-clancy-retrial-murder-b3110312.html"
     },
     {
      "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3379713/deaths-rise-17-bangladesh-unrest-over-hasinas-failed-return"
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379863/judge-rejects-jury-sequestration-pink-clothing-ban-lindsay-clancys-us-murder-retrial"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-31/lindsey-clancy-jury-tv-pink-judge/107546666"
     }
    ],
    "outlets": 4
   },
   {
-   "id": "2026-12-29-06",
-   "rank": 6,
-   "title": "Russian attack on Ukraine kills three people",
-   "summary": "At least three people were killed and four injured in Russian attacks on Ukraine's Zaporizhzhia Tuesday morning.",
+   "id": "2026-12-30-04",
+   "rank": 4,
+   "title": "Resident investigated after eight killed in German building collapse",
+   "summary": "A seven-year-old girl was among those killed.",
    "countries": [
-    "643",
-    "804",
-    "566",
-    "508"
+    "276"
    ],
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/attack-gunmen-kills-18-people-northwestern-nigeria-lawmaker-139219484"
+     "url": "https://abcnews.com/International/wireStory/german-police-seek-question-hospitalized-man-explosion-building-139256419"
     },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/truck-crash-kills-at-least-41-in-nigeria/article71868066.ece"
+     "url": "https://www.thehindu.com/news/international/germany-building-collapse-seven-killed-police-suspect-deliberate-explosion/article71871678.ece"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/germany-leverkusen-building-collapse-suspect-b3110188.html"
     }
    ],
    "outlets": 4
   },
   {
-   "id": "2026-12-29-07",
-   "rank": 7,
-   "title": "Protests erupt across US against attack on Cuba",
-   "summary": "Protests erupt across US against attack on Cuba",
+   "id": "2026-12-30-05",
+   "rank": 5,
+   "title": "Philomena Lee, whose search for son inspired Oscar-nominated film, dies",
+   "summary": "Tributes have been paid to Irish Mother and Baby Homes survivor and campaigner Philomena Lee, who has died at age 93.",
    "countries": [
-    "192",
-    "840",
+    "372",
     "826"
    ],
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/article71866558.ece"
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/philomena-lee-whose-search-for-son-inspired-oscar-nominated-film-dies-aged-93-13628620"
     },
     {
      "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/uk/politics/usa-trump-cuba-attacks-london-protests-corbyn-b3109313.html"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-29-08",
-   "rank": 8,
-   "title": "Several Cuban Activists Arrested After U.S. Strike",
-   "summary": "Human rights monitors said a monthslong wave of repression in Cuba continued this week as five people were arrested and more saw their houses surrounded by the police.",
-   "countries": [
-    "192",
-    "840",
-    "484"
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261229-cuban-diaspora-in-miami-celebrates-us-strikes-on-havana"
+     "url": "https://www.independent.co.uk/news/world/europe/irish-anthony-oscar-london-england-b3110201.html"
     },
     {
      "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/americas/article/3379730/several-cuban-dissidents-detained-after-us-strike-havana-rights-groups-say"
+     "url": "https://www.scmp.com/news/world/europe/article/3379861/philomena-lee-irish-mother-whose-search-son-inspired-oscar-nominated-film-dies-93"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-29-09",
+   "id": "2026-12-30-06",
+   "rank": 6,
+   "title": "Pentagon says China has advanced its military capabilities as Taiwan concerns grow",
+   "summary": "An annual Pentagon assessment says China's military increased its pace of operations around Taiwan and enhanced its combat ability in 2025",
+   "countries": [
+    "840",
+    "156",
+    "158"
+   ],
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan/article71873582.ece"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/asia/china/china-military-taiwan-pentagon-report-b3110062.html"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-30-07",
+   "rank": 7,
+   "title": "Turkey says offloaded Russian air defence systems, easing U.S. tensions",
+   "summary": "The move will also clear the way for Turkey to receive six US F-35 combat aircraft it purchased years ago but never obtained, while also potentially unblocking its readmission to the fighter jet programme",
+   "countries": [
+    "792",
+    "840",
+    "643"
+   ],
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/turkey-says-offloaded-russian-air-defence-systems-easing-us-tensions/article71873539.ece"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/europe/article/3379831/turkeys-russian-s-400-defence-systems-have-left-country-removing-hurdle-f-35s"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-30-08",
+   "rank": 8,
+   "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+   "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
+   "countries": [
+    "036"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/australasia/kailum-graves-australia-author-ai-use-awards-b3109912.html"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-30-09",
    "rank": 9,
-   "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
-   "summary": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday.",
+   "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+   "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
+   "countries": [
+    "192",
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/video/fidel-castros-daughter-says-cuba-needs-help-from-the-outside/"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-30-10",
+   "rank": 10,
+   "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
+   "summary": "The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say.",
+   "countries": [
+    "376",
+    "784"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-31/flydubai-pilot-uae-israel-to-go-on-trial/107546628"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-30-11",
+   "rank": 11,
+   "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+   "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+   "countries": [
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-30-12",
+   "rank": 12,
+   "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+   "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+   "countries": [
+    "372"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/philomena-lee-death-judi-dench-b3109946.html"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-30-13",
+   "rank": 13,
+   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+   "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+   "countries": [],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/business/20261230-kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-30-14",
+   "rank": 14,
+   "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+   "summary": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
+   "countries": [
+    "804",
+    "643"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-30-15",
+   "rank": 15,
+   "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+   "summary": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
+   "countries": [
+    "422",
+    "368",
+    "364"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss"
+    },
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-world-4025-rdf"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-30-16",
+   "rank": 16,
+   "title": "Israel to advance settlement expansion plans in the occupied West Bank",
+   "summary": "New Prime Minister Gadi Eisenkot ‌has promised to confront a surge of settler attacks on Palestinians in the West Bank",
    "countries": [
     "275",
     "376"
    ],
    "sources": [
     {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
-    },
-    {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-says-gazas-health-ministry/article71866242.ece"
-    },
-    {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-29-10",
-   "rank": 10,
-   "title": "One dead and five injured after California Sikh temple shooting",
-   "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
-   "countries": [
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/california-sikh-gurudwara-shooting-death-police-updates/article71867279.ece"
+     "url": "https://www.thehindu.com/news/international/israel-to-advance-settlement-expansion-plans-in-the-occupied-west-bank/article71873617.ece"
     },
     {
      "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/crime/california-sikh-temple-shooting-french-camp-b3109425.html"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-29-11",
-   "rank": 11,
-   "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-   "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
-   "countries": [
-    "566",
-    "804"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/road-crash-northern-nigeria-leaves-41-people-dead-139229002"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/africa/plane-crash-nigeria-jay-jay-okocha-b3109529.html"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-29-12",
-   "rank": 12,
-   "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-   "summary": "Megaspeed International faces charges in Singapore over alleged illegal transfers of Nvidia AI chips",
-   "countries": [
-    "702",
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/singapore-charges-megaspeed-alleged-illegal-transfers-nvidia-ai-139204791"
-    },
-    {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/28/singapore-charges-megaspeed-case-linked-nvidia-chip-smuggling/"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/week-asia/politics/article/3379690/megaspeed-charges-spotlight-singapores-powers-police-ai-chip-trade"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-29-13",
-   "rank": 13,
-   "title": "Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight",
-   "summary": "The official, Bruno Rodríguez, said in the wake of U.S.",
-   "countries": [
-    "840",
-    "192",
-    "156"
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/cuba-breaks-off-diplomatic-ties-with-us-foreign-minister/article71867160.ece"
+     "url": "https://www.independent.co.uk/news/world/middle-east/israel-settler-palestine-eisenkot-west-bank-b3110136.html"
     }
    ],
    "outlets": 2
   },
   {
-   "id": "2026-12-29-14",
-   "rank": 14,
-   "title": "Pup Max I: The Vatican Has a New Best Friend",
-   "summary": "Max, a 6-month-old chow chow, was a gift to Pope Leo XIV, but is being looked after by the entire papal household, the Vatican said.",
-   "countries": [
-    "336"
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html"
-    },
-    {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/29/photos-released-max-new-papal-chow-chow/"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-29-15",
-   "rank": 15,
-   "title": "US strike on Havana in maps and images",
-   "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
-   "countries": [
-    "840",
-    "192"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-29-16",
-   "rank": 16,
-   "title": "Cuban Drones Photos Posted by Trump Don’t Indicate Immediate Security Risk, Weapons Experts Say",
-   "summary": "Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.",
-   "countries": [
-    "840",
-    "192"
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/cuba-drone-strike-weapons-destroyed-abilities/"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-29-17",
+   "id": "2026-12-30-17",
    "rank": 17,
-   "title": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
-   "summary": "Ukraine and Russia will exchange some 1,400 prisoners of war in Belarus.",
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
    "countries": [
-    "804",
-    "643",
-    "840",
-    "112"
+    "840"
    ],
    "sources": [
     {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/29/trump-hails-final-stages-ukraine-russia-prisoner-swap-holiday-ceasefire/"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"
+     "url": "https://www.abc.net.au/news/2026-12-31/meta-ai-chief-alexandr-wang-uses-ableist-slur-/107546568"
     }
    ],
    "outlets": 2
   },
   {
-   "id": "2026-12-29-18",
+   "id": "2026-12-30-18",
    "rank": 18,
-   "title": "German police suspect deliberate blast after deadly building collapse",
-   "summary": "Authorities said they were investigating a 56-year-old resident on suspicion of causing a fatal explosion",
+   "title": "Pakistan central bank says financial firms may suspend online services due to cyber risks",
+   "summary": "The State ⁠Bank of Pakistan said banks and payment service providers were upgrading systems and installing security patches in response to increased ‌cybersecurity risks",
    "countries": [
-    "276"
+    "586"
    ],
    "sources": [
     {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/germany-leverkusen-building-collapse-police-b3109674.html"
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/pakistan-central-bank-says-financial-firms-may-suspend-online-services-due-to-cyberrisks/article71872300.ece"
     },
     {
      "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/europe/article/3379726/german-police-identify-suspect-building-collapse-killed-2"
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3379841/pakistan-central-bank-says-financial-firms-may-suspend-online-services-over-cyber-risks"
     }
    ],
    "outlets": 2
   }
  ],
  "video": {
-  "edition": "2026-12-29",
-  "file": "videos/2026-12-29.mp4",
-  "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-  "credit": "Satellite view of Vladimir, 2026-11-01. Contains modified Copernicus Sentinel data 2026.",
-  "storyId": "2026-12-29-02",
+  "edition": "2026-12-30",
+  "file": "videos/2026-12-30.mp4",
+  "title": "What reasons are US leaders giving for Cuba strikes?",
+  "credit": "Satellite view of Havana, 2026-12-23. Contains modified Copernicus Sentinel data 2026.",
+  "storyId": "2026-12-30-01",
   "tokens": [
-   "finland",
-   "president",
-   "tell",
-   "bbc",
-   "putin",
-   "apologised",
-   "downed",
-   "russian",
-   "missile"
+   "reason",
+   "leader",
+   "giving",
+   "cuba",
+   "strike"
   ]
  },
  "videos": [
+  {
+   "edition": "2026-12-30",
+   "file": "videos/2026-12-30.mp4",
+   "title": "What reasons are US leaders giving for Cuba strikes?",
+   "credit": "Satellite view of Havana, 2026-12-23. Contains modified Copernicus Sentinel data 2026."
+  },
   {
    "edition": "2026-12-29",
    "file": "videos/2026-12-29.mp4",
@@ -545,12 +507,6 @@
    "file": "videos/2026-12-24.mp4",
    "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
    "credit": ""
-  },
-  {
-   "edition": "2026-12-23",
-   "file": "videos/2026-12-23.mp4",
-   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-   "credit": "Satellite view of Kyiv, 2026-11-15. Contains modified Copernicus Sentinel data 2026."
   }
  ]
 }
