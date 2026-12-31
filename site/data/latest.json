@@ -1,471 +1,501 @@
 {
- "edition": "2026-12-30",
- "generated": "2026-12-30T20:14:39.454Z",
+ "edition": "2026-12-31",
+ "generated": "2026-12-31T20:31:58.553Z",
  "names": {
-  "112": "Belarus",
   "156": "China",
-  "158": "Taiwan",
+  "170": "Colombia",
   "192": "Cuba",
+  "231": "Ethiopia",
   "250": "France",
-  "275": "Palestine",
-  "276": "Germany",
+  "268": "Georgia",
+  "296": "Kiribati",
+  "344": "Hong Kong",
+  "348": "Hungary",
+  "356": "India",
   "364": "Iran",
   "368": "Iraq",
-  "372": "Ireland",
   "376": "Israel",
   "408": "North Korea",
-  "422": "Lebanon",
+  "484": "Mexico",
+  "554": "New Zealand",
   "586": "Pakistan",
+  "591": "Panama",
   "643": "Russia",
-  "784": "United Arab Emirates",
+  "729": "Sudan",
   "792": "Turkey",
   "804": "Ukraine",
-  "826": "United Kingdom",
   "840": "United States",
-  "036": "Australia"
+  "036": "Australia",
+  "076": "Brazil"
  },
  "stories": [
   {
-   "id": "2026-12-30-01",
+   "id": "2026-12-31-01",
    "rank": 1,
-   "title": "What reasons are US leaders giving for Cuba strikes?",
-   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+   "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
    "countries": [
     "840",
     "192",
-    "408",
     "364",
-    "250"
+    "408",
+    "376"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html"
+     "url": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html"
     },
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/trump-s-cuba-strike-growing-doubts-over-weapons-claims"
+     "url": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes"
     }
    ],
-   "outlets": 16
+   "outlets": 12
   },
   {
-   "id": "2026-12-30-02",
+   "id": "2026-12-31-02",
    "rank": 2,
-   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-   "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+   "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
    "countries": [
-    "643",
-    "804",
-    "840",
-    "112",
-    "784"
+    "356"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html"
     },
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire"
-    },
-    {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/russia-and-ukraine-exchange-prisoners-ahead-of-new-year-ceasefires-13628635"
+     "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
     }
    ],
    "outlets": 11
   },
   {
-   "id": "2026-12-30-03",
+   "id": "2026-12-31-03",
    "rank": 3,
-   "title": "Lindsay Clancy will not have to undergo another psychiatric exam before murder retrial: judge",
-   "summary": "For now, Lindsay Clancy won't have to undergo another psychiatric examination by prosecutors before her second trial in the killings of her three children begins next year, a Massachusetts judge ruled…",
+   "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+   "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+   "countries": [
+    "643",
+    "804"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+    },
+    {
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815"
+    }
+   ],
+   "outlets": 9
+  },
+  {
+   "id": "2026-12-31-04",
+   "rank": 4,
+   "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+   "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+   "countries": [
+    "792",
+    "268"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/bus-crash-highway-eastern-turkey-kills-23-people-139277022"
+    }
+   ],
+   "outlets": 9
+  },
+  {
+   "id": "2026-12-31-05",
+   "rank": 5,
+   "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
+   "summary": "Kiribati leads the way as celebrations move across time zones, from Sydney Harbour to New York’s Times Square.",
+   "countries": [
+    "554",
+    "036",
+    "344",
+    "296",
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/culture/20261231-the-world-ushers-in-2027-with-fireworks-and-festivities"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/video/2026/12/31/new-zealand-welcomes-2027-with-fireworks-over-aucklands-sky-tower"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/article/3379995/fireworks-australia-and-new-zealand-world-welcomes-2027"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-31-06",
+   "rank": 6,
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "countries": [
+    "840",
+    "156"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/article71875274.ece"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/politics/2026/12/31/trump-signs-bill-banning-chinese-car-sales-until-least-2042/"
+    }
+   ],
+   "outlets": 5
+  },
+  {
+   "id": "2026-12-31-07",
+   "rank": 7,
+   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+   "countries": [
+    "729",
+    "368",
+    "231"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-31-08",
+   "rank": 8,
+   "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+   "summary": "Former leader sentenced for taking bribes from Brazilian construction giant Odebrecht during tenure from 2009 to 2014.",
+   "countries": [
+    "591",
+    "076",
+    "170"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/panamas-president-martinelli-sentenced-10-years-prison-odebrecht-139273589"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/ex-panama-president-hit-with-10-year-jail-term-for-money-laundering/article71875121.ece"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-31-09",
+   "rank": 9,
+   "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+   "summary": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
+   "countries": [
+    "364",
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/iran-united-states-donald-trump-tehran-israel-b3110587.html"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2026-12-31-10",
+   "rank": 10,
+   "title": "New Year celebrations LIVE: India rings in 2027",
+   "summary": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
+   "countries": [
+    "356",
+    "586",
+    "036"
+   ],
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/new-year-world-celebration-2027-kiribati-island-b3110525.html"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-31-11",
+   "rank": 11,
+   "title": "Could the war in Sudan spread beyond its borders?",
+   "summary": "Tensions between Khartoum and Addis Ababa are surging.",
+   "countries": [
+    "729",
+    "231"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/article71873456.ece"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-31-12",
+   "rank": 12,
+   "title": "Trump mulling new attacks on Iran: reports",
+   "summary": "According to the Times, U.S.",
+   "countries": [
+    "840",
+    "364",
+    "192"
+   ],
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/trump-mulling-new-attacks-on-iran-reports/article71875075.ece"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-dsa-cuba-communist-control-act-b3110731.html"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-31-13",
+   "rank": 13,
+   "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
+   "summary": "Revelations include that Epstein exploited sex offender registry loopholes.",
+   "countries": [
+    "484"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/epstein-new-mexico-zorro-ranch-report-b3110555.html"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-31-14",
+   "rank": 14,
+   "title": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
+   "summary": "A 56-year-old man has shot and killed a 9-year-old Roma girl in southwestern Hungary",
+   "countries": [
+    "348"
+   ],
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/man-fatally-shoots-9-year-roma-girl-hungary-139270268"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/europe/article/3379980/man-shoots-dead-girl-9-hungary-shocking-nation"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-31-15",
+   "rank": 15,
+   "title": "Trump slaps 15% tariff on refined copper starting tomorrow in ‘New Year’s Eve ambush’",
+   "summary": "President Donald Trump on Wednesday imposed a ​tariff of 15% on refined copper imports starting on January 1, 2027",
+   "countries": [
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-refined-copper-import-tariffs-b3110514.html"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "id": "2026-12-31-16",
+   "rank": 16,
+   "title": "Flood, avalanche warnings posted as California braces for year-end storms",
+   "summary": "Los Angeles cancelled its main New Year's Eve celebration, and northern California ski resorts closed their lifts and slopes as a powerful, multi-day El Nino-fuelled storm system drenched the state and…",
    "countries": [
     "840"
    ],
    "sources": [
     {
      "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/psychiatric-exam-lindsay-clancy-murder-trial-9.7477397?cmp=rss"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/crime/lindsay-clancy-retrial-murder-b3110312.html"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379863/judge-rejects-jury-sequestration-pink-clothing-ban-lindsay-clancys-us-murder-retrial"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-31/lindsey-clancy-jury-tv-pink-judge/107546666"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-30-04",
-   "rank": 4,
-   "title": "Resident investigated after eight killed in German building collapse",
-   "summary": "A seven-year-old girl was among those killed.",
-   "countries": [
-    "276"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/german-police-seek-question-hospitalized-man-explosion-building-139256419"
+     "url": "https://www.cbc.ca/news/world/california-storm-snow-flood-9.7477861?cmp=rss"
     },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/germany-building-collapse-seven-killed-police-suspect-deliberate-explosion/article71871678.ece"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/germany-leverkusen-building-collapse-suspect-b3110188.html"
-    }
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "2026-12-30-05",
-   "rank": 5,
-   "title": "Philomena Lee, whose search for son inspired Oscar-nominated film, dies",
-   "summary": "Tributes have been paid to Irish Mother and Baby Homes survivor and campaigner Philomena Lee, who has died at age 93.",
-   "countries": [
-    "372",
-    "826"
-   ],
-   "sources": [
-    {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/philomena-lee-whose-search-for-son-inspired-oscar-nominated-film-dies-aged-93-13628620"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/irish-anthony-oscar-london-england-b3110201.html"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/europe/article/3379861/philomena-lee-irish-mother-whose-search-son-inspired-oscar-nominated-film-dies-93"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-30-06",
-   "rank": 6,
-   "title": "Pentagon says China has advanced its military capabilities as Taiwan concerns grow",
-   "summary": "An annual Pentagon assessment says China's military increased its pace of operations around Taiwan and enhanced its combat ability in 2025",
-   "countries": [
-    "840",
-    "156",
-    "158"
-   ],
-   "sources": [
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan/article71873582.ece"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/asia/china/china-military-taiwan-pentagon-report-b3110062.html"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-30-07",
-   "rank": 7,
-   "title": "Turkey says offloaded Russian air defence systems, easing U.S. tensions",
-   "summary": "The move will also clear the way for Turkey to receive six US F-35 combat aircraft it purchased years ago but never obtained, while also potentially unblocking its readmission to the fighter jet programme",
-   "countries": [
-    "792",
-    "840",
-    "643"
-   ],
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/turkey-says-offloaded-russian-air-defence-systems-easing-us-tensions/article71873539.ece"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/europe/article/3379831/turkeys-russian-s-400-defence-systems-have-left-country-removing-hurdle-f-35s"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-30-08",
-   "rank": 8,
-   "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-   "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
-   "countries": [
-    "036"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/australasia/kailum-graves-australia-author-ai-use-awards-b3109912.html"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-30-09",
-   "rank": 9,
-   "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
-   "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
-   "countries": [
-    "192",
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/video/fidel-castros-daughter-says-cuba-needs-help-from-the-outside/"
+     "url": "https://www.thehindu.com/news/international/flood-avalanche-warnings-posted-as-california-braces-for-year-end-storms/article71875238.ece"
     }
    ],
    "outlets": 2
   },
   {
-   "id": "2026-12-30-10",
-   "rank": 10,
-   "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
-   "summary": "The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say.",
-   "countries": [
-    "376",
-    "784"
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-31/flydubai-pilot-uae-israel-to-go-on-trial/107546628"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-30-11",
-   "rank": 11,
-   "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-   "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+   "id": "2026-12-31-17",
+   "rank": 17,
+   "title": "Rapper Future accused of raping and assaulting pregnant ex-girlfriend",
+   "summary": "The lawsuit alleges the rapper carried out years of ‘vicious violence’",
    "countries": [
     "840"
    ],
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-30-12",
-   "rank": 12,
-   "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-   "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-   "countries": [
-    "372"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
      "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/philomena-lee-death-judi-dench-b3109946.html"
+     "url": "https://www.independent.co.uk/news/world/americas/crime/future-lawsuit-abuse-assault-girlfriend-b3110503.html"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-31/us-rapper-future-accused-of-raping-ex-girlfriend/107548552"
     }
    ],
    "outlets": 2
   },
   {
-   "id": "2026-12-30-13",
-   "rank": 13,
+   "id": "2026-12-31-18",
+   "rank": 18,
    "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
    "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-   "countries": [],
+   "countries": [
+    "250"
+   ],
    "sources": [
     {
      "name": "BBC",
      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/business/20261230-kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-30-14",
-   "rank": 14,
-   "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-   "summary": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
-   "countries": [
-    "804",
-    "643"
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-30-15",
-   "rank": 15,
-   "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
-   "summary": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
-   "countries": [
-    "422",
-    "368",
-    "364"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss"
-    },
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-world-4025-rdf"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-30-16",
-   "rank": 16,
-   "title": "Israel to advance settlement expansion plans in the occupied West Bank",
-   "summary": "New Prime Minister Gadi Eisenkot ‌has promised to confront a surge of settler attacks on Palestinians in the West Bank",
-   "countries": [
-    "275",
-    "376"
-   ],
-   "sources": [
-    {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/israel-to-advance-settlement-expansion-plans-in-the-occupied-west-bank/article71873617.ece"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/middle-east/israel-settler-palestine-eisenkot-west-bank-b3110136.html"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-30-17",
-   "rank": 17,
-   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-   "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-   "countries": [
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-31/meta-ai-chief-alexandr-wang-uses-ableist-slur-/107546568"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-30-18",
-   "rank": 18,
-   "title": "Pakistan central bank says financial firms may suspend online services due to cyber risks",
-   "summary": "The State ⁠Bank of Pakistan said banks and payment service providers were upgrading systems and installing security patches in response to increased ‌cybersecurity risks",
-   "countries": [
-    "586"
-   ],
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/pakistan-central-bank-says-financial-firms-may-suspend-online-services-due-to-cyberrisks/article71872300.ece"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3379841/pakistan-central-bank-says-financial-firms-may-suspend-online-services-over-cyber-risks"
+     "url": "https://www.thehindu.com/news/international/kering-ceo-apologises-for-saying-guccis-biggest-spenders-were-milked-like-cows/article71875380.ece"
     }
    ],
    "outlets": 2
   }
  ],
  "video": {
-  "edition": "2026-12-30",
-  "file": "videos/2026-12-30.mp4",
-  "title": "What reasons are US leaders giving for Cuba strikes?",
+  "edition": "2026-12-31",
+  "file": "videos/2026-12-31.mp4",
+  "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
   "credit": "Satellite view of Havana, 2026-12-23. Contains modified Copernicus Sentinel data 2026.",
-  "storyId": "2026-12-30-01",
+  "storyId": "2026-12-31-01",
   "tokens": [
-   "reason",
-   "leader",
-   "giving",
-   "cuba",
+   "iran",
+   "warn",
+   "locked",
+   "loaded",
+   "trump",
+   "reportedly",
+   "weigh",
+   "major",
    "strike"
   ]
  },
  "videos": [
+  {
+   "edition": "2026-12-31",
+   "file": "videos/2026-12-31.mp4",
+   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+   "credit": "Satellite view of Havana, 2026-12-23. Contains modified Copernicus Sentinel data 2026."
+  },
   {
    "edition": "2026-12-30",
    "file": "videos/2026-12-30.mp4",
@@ -500,12 +530,6 @@
    "edition": "2026-12-25",
    "file": "videos/2026-12-25.mp4",
    "title": "Finland says it likely shot down an armed Russian cruise missile",
-   "credit": ""
-  },
-  {
-   "edition": "2026-12-24",
-   "file": "videos/2026-12-24.mp4",
-   "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
    "credit": ""
   }
  ]
