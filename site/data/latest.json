@@ -1,102 +1,103 @@
 {
- "edition": "2026-12-31",
- "generated": "2026-12-31T20:31:58.553Z",
+ "edition": "2027-01-01",
+ "generated": "2027-01-01T20:52:18.234Z",
  "names": {
+  "124": "Canada",
   "156": "China",
-  "170": "Colombia",
+  "158": "Taiwan",
   "192": "Cuba",
-  "231": "Ethiopia",
   "250": "France",
-  "268": "Georgia",
-  "296": "Kiribati",
+  "275": "Palestine",
+  "276": "Germany",
+  "336": "Vatican",
   "344": "Hong Kong",
-  "348": "Hungary",
   "356": "India",
+  "360": "Indonesia",
   "364": "Iran",
-  "368": "Iraq",
   "376": "Israel",
-  "408": "North Korea",
-  "484": "Mexico",
+  "422": "Lebanon",
   "554": "New Zealand",
   "586": "Pakistan",
-  "591": "Panama",
+  "634": "Qatar",
   "643": "Russia",
-  "729": "Sudan",
-  "792": "Turkey",
+  "756": "Switzerland",
   "804": "Ukraine",
-  "840": "United States",
-  "036": "Australia",
-  "076": "Brazil"
+  "826": "United Kingdom",
+  "840": "United States"
  },
  "stories": [
   {
-   "id": "2026-12-31-01",
+   "id": "2027-01-01-01",
    "rank": 1,
-   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-   "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
    "countries": [
-    "840",
-    "192",
-    "364",
-    "408",
-    "376"
+    "275",
+    "376",
+    "840"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html"
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
     },
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes"
+     "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/israeli-strikes-gaza-january-1-9.7478867?cmp=rss"
     }
    ],
-   "outlets": 12
+   "outlets": 8
   },
   {
-   "id": "2026-12-31-02",
+   "id": "2027-01-01-02",
    "rank": 2,
-   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-   "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+   "title": "In pictures: World rings in new year with spectacular celebrations",
+   "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
    "countries": [
-    "356"
+    "276",
+    "250",
+    "826",
+    "554",
+    "344"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss"
+     "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html"
+     "url": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html"
     },
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
+     "url": "https://www.france24.com/en/video/20270101-the-world-ushers-in-2027-with-fireworks-and-festivities"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/"
     }
    ],
-   "outlets": 11
+   "outlets": 8
   },
   {
-   "id": "2026-12-31-03",
+   "id": "2027-01-01-03",
    "rank": 3,
-   "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-   "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+   "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+   "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
    "countries": [
     "643",
-    "804"
+    "804",
+    "840",
+    "250"
    ],
    "sources": [
     {
@@ -104,86 +105,372 @@
      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations"
     },
     {
      "name": "Sky News",
-     "url": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815"
+     "url": "https://news.sky.com/story/ukraine-and-russia-accuse-each-other-of-thousands-of-new-year-truce-violations-13629101"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/"
     }
    ],
-   "outlets": 9
+   "outlets": 8
   },
   {
-   "id": "2026-12-31-04",
+   "id": "2027-01-01-04",
    "rank": 4,
-   "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-   "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
    "countries": [
-    "792",
-    "268"
+    "840",
+    "124",
+    "156"
    ],
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&amp;at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html"
+     "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html"
     },
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/bus-crash-highway-eastern-turkey-kills-23-people-139277022"
+     "url": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs"
     }
    ],
-   "outlets": 9
+   "outlets": 8
   },
   {
-   "id": "2026-12-31-05",
+   "id": "2027-01-01-05",
    "rank": 5,
-   "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
-   "summary": "Kiribati leads the way as celebrations move across time zones, from Sydney Harbour to New York’s Times Square.",
+   "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
+   "summary": "At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community.",
    "countries": [
-    "554",
-    "036",
-    "344",
-    "296",
-    "840"
+    "356"
    ],
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html"
     },
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/culture/20261231-the-world-ushers-in-2027-with-fireworks-and-festivities"
+     "url": "https://www.france24.com/en/avalache-in-indian-kashmir-buries-himalaya-village"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/rescuers-search-survivors-after-avalanche-buries-village-kashmir-139295534"
     },
     {
      "name": "Euronews",
-     "url": "https://www.euronews.com/video/2026/12/31/new-zealand-welcomes-2027-with-fireworks-over-aucklands-sky-tower"
+     "url": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor"
+    }
+   ],
+   "outlets": 6
+  },
+  {
+   "id": "2027-01-01-06",
+   "rank": 6,
+   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "countries": [
+    "840",
+    "192"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/article/3379995/fireworks-australia-and-new-zealand-world-welcomes-2027"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense/article71881458.ece"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/cuba-trump-strikes-havana-live-updates-b3110941.html"
     }
    ],
    "outlets": 5
   },
   {
-   "id": "2026-12-31-06",
-   "rank": 6,
-   "title": "Trump signs legislation to ban Chinese cars from US market",
-   "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "id": "2027-01-01-07",
+   "rank": 7,
+   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+   "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+   "countries": [
+    "756"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/swiss-nightclub-fire-one-year-crans-montana-investigation/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/mourners-gather-swiss-alpine-ski-resort-mark-anniversary-139295723"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/switzerland-bar-fire-ski-resort-le-constellation-b3111012.html"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2027-01-01-08",
+   "rank": 8,
+   "title": "Macron says in farewell NYE address that 'history will judge' his 10 years in power",
+   "summary": "French President Emmanuel Macron says that \"history will judge\" his 10 years in office and that it was \"the greatest honor\" of his life to serve France",
+   "countries": [
+    "250"
+   ],
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/macron-farewell-new-years-eve-address-history-judge-139287021"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/macron-says-in-his-farewell-new-years-eve-address-that-history-will-judge-his-10-years-in-power/article71878014.ece"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2027/01/01/history-will-judge-my-years-in-office-french-president-emmanuel-macron-says-in-final-new-y"
+    },
+    {
+     "name": "RFI",
+     "url": "https://www.rfi.fr/en/france/20270101-france-s-macron-says-history-will-judge-his-record-in-final-new-year-s-address"
+    }
+   ],
+   "outlets": 4
+  },
+  {
+   "id": "2027-01-01-09",
+   "rank": 9,
+   "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+   "summary": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
+   "countries": [
+    "364",
+    "840",
+    "586",
+    "634",
+    "826"
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/iran-to-host-regional-summit-as-us-weighs-new-attacks/article71879716.ece"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/middle-east/trump-iran-uk-diplomatic-staff-strikes-b3111152.html"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2027-01-01-10",
+   "rank": 10,
+   "title": "'The toughest year for Cubans' - BBC reports from Havana",
+   "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+   "countries": [
+    "192",
+    "840",
+    "156"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/video/days-after-us-strikes-havana-cubans-enter-2027-trepidation/"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/cuba-military-drones-china-congress-briefing-trump-b3111124.html"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2027-01-01-11",
+   "rank": 11,
+   "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+   "summary": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one-year anniversary of a deadly fire that broke out in a bar, killing 41 people gathered to celebrate the New Year.",
+   "countries": [
+    "756"
+   ],
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/video/2027/01/01/switzerland-remembers-41-victims-of-crans-montana-bar-fire"
+    },
+    {
+     "name": "RFI",
+     "url": "https://www.rfi.fr/en/international/20261231-a-year-after-swiss-bar-fire-survivors-rebuild-their-lives-and-await-justice-crans-montana-fire"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2027-01-01-12",
+   "rank": 12,
+   "title": "California's Rose Parade postponed for first time ever over relentless storm",
+   "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+   "countries": [
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/powerful-storm-batters-california"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/rose-bowl-game-postponed-moved-saturday-california-b3111164.html"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2027-01-01-13",
+   "rank": 13,
+   "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+   "summary": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
+   "countries": [
+    "422",
+    "376",
+    "840",
+    "250"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/peacekeepers-50-year-mandate-lebanon-ending-mideast-news-139278281"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/un-force-begins-orderly-withdrawal-from-lebanon/article71881411.ece"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2027-01-01-14",
+   "rank": 14,
+   "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+   "summary": "Attacks come despite a U.S.-brokered ceasefire to mark the New Year holiday.",
+   "countries": [
+    "804",
+    "643",
+    "840"
+   ],
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/ukraine-russian-attacks-kill-6-sides-trade-accusations-139296576"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906?cmp=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/article71879908.ece"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2027-01-01-15",
+   "rank": 15,
+   "title": "New Year floods and landslides hit Indonesia",
+   "summary": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
+   "countries": [
+    "360"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/flash-floods-hit-indonesias-sulawesi-island-leaving-4-139296098"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/flash-floods-hit-indonesias-sulawesi-island-leaving-at-least-4-people-dead-and-13-missing/article71879636.ece"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2027-01-01-16",
+   "rank": 16,
+   "title": "Taiwan's Lai calls for peace with China as Xi urges reunification",
+   "summary": "Taiwan's President Lai Ching-te calls for peace with China and preservation of the status quo in his New Year's address",
+   "countries": [
+    "158",
+    "156"
+   ],
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/taiwans-lai-calls-peace-china-xi-urges-reunification-139294734"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/maintain-the-peaceful-status-quo-taiwans-lai-calls-for-peace-with-china-says-island-must-strengthen-defences/articleshow/137229609.cms"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894"
+    }
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "2027-01-01-17",
+   "rank": 17,
+   "title": "Why has the US banned Chinese cars?",
+   "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
    "countries": [
     "840",
     "156"
@@ -191,305 +478,67 @@
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years"
+     "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/article71875274.ece"
+     "url": "https://www.thehindu.com/news/international/china-vows-countermeasures-over-us-law-banning-chinese-cars/article71879122.ece"
     },
     {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/politics/2026/12/31/trump-signs-bill-banning-chinese-car-sales-until-least-2042/"
-    }
-   ],
-   "outlets": 5
-  },
-  {
-   "id": "2026-12-31-07",
-   "rank": 7,
-   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-   "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-   "countries": [
-    "729",
-    "368",
-    "231"
-   ],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html"
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/cars-made-in-china-retaliation-trump-us-law-b3111074.html"
     }
    ],
    "outlets": 3
   },
   {
-   "id": "2026-12-31-08",
-   "rank": 8,
-   "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
-   "summary": "Former leader sentenced for taking bribes from Brazilian construction giant Odebrecht during tenure from 2009 to 2014.",
-   "countries": [
-    "591",
-    "076",
-    "170"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/panamas-president-martinelli-sentenced-10-years-prison-odebrecht-139273589"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/ex-panama-president-hit-with-10-year-jail-term-for-money-laundering/article71875121.ece"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-31-09",
-   "rank": 9,
-   "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-   "summary": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
-   "countries": [
-    "364",
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html"
-    },
-    {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/iran-united-states-donald-trump-tehran-israel-b3110587.html"
-    }
-   ],
-   "outlets": 3
-  },
-  {
-   "id": "2026-12-31-10",
-   "rank": 10,
-   "title": "New Year celebrations LIVE: India rings in 2027",
-   "summary": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
-   "countries": [
-    "356",
-    "586",
-    "036"
-   ],
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/new-year-world-celebration-2027-kiribati-island-b3110525.html"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-31-11",
-   "rank": 11,
-   "title": "Could the war in Sudan spread beyond its borders?",
-   "summary": "Tensions between Khartoum and Addis Ababa are surging.",
-   "countries": [
-    "729",
-    "231"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/article71873456.ece"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-31-12",
-   "rank": 12,
-   "title": "Trump mulling new attacks on Iran: reports",
-   "summary": "According to the Times, U.S.",
-   "countries": [
-    "840",
-    "364",
-    "192"
-   ],
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/trump-mulling-new-attacks-on-iran-reports/article71875075.ece"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-dsa-cuba-communist-control-act-b3110731.html"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-31-13",
-   "rank": 13,
-   "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
-   "summary": "Revelations include that Epstein exploited sex offender registry loopholes.",
-   "countries": [
-    "484"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/epstein-new-mexico-zorro-ranch-report-b3110555.html"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-31-14",
-   "rank": 14,
-   "title": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
-   "summary": "A 56-year-old man has shot and killed a 9-year-old Roma girl in southwestern Hungary",
-   "countries": [
-    "348"
-   ],
-   "sources": [
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/man-fatally-shoots-9-year-roma-girl-hungary-139270268"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/europe/article/3379980/man-shoots-dead-girl-9-hungary-shocking-nation"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-31-15",
-   "rank": 15,
-   "title": "Trump slaps 15% tariff on refined copper starting tomorrow in ‘New Year’s Eve ambush’",
-   "summary": "President Donald Trump on Wednesday imposed a ​tariff of 15% on refined copper imports starting on January 1, 2027",
-   "countries": [
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-refined-copper-import-tariffs-b3110514.html"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-31-16",
-   "rank": 16,
-   "title": "Flood, avalanche warnings posted as California braces for year-end storms",
-   "summary": "Los Angeles cancelled its main New Year's Eve celebration, and northern California ski resorts closed their lifts and slopes as a powerful, multi-day El Nino-fuelled storm system drenched the state and…",
-   "countries": [
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/world/california-storm-snow-flood-9.7477861?cmp=rss"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/flood-avalanche-warnings-posted-as-california-braces-for-year-end-storms/article71875238.ece"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-31-17",
-   "rank": 17,
-   "title": "Rapper Future accused of raping and assaulting pregnant ex-girlfriend",
-   "summary": "The lawsuit alleges the rapper carried out years of ‘vicious violence’",
-   "countries": [
-    "840"
-   ],
-   "sources": [
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/crime/future-lawsuit-abuse-assault-girlfriend-b3110503.html"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-31/us-rapper-future-accused-of-raping-ex-girlfriend/107548552"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "2026-12-31-18",
+   "id": "2027-01-01-18",
    "rank": 18,
-   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-   "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+   "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+   "summary": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
    "countries": [
-    "250"
+    "336"
    ],
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&amp;at_campaign=rss"
+     "name": "NPR",
+     "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message"
     },
     {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/kering-ceo-apologises-for-saying-guccis-biggest-spenders-were-milked-like-cows/article71875380.ece"
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/pope-leo-xiv-world-day-of-peace-b3111034.html"
     }
    ],
-   "outlets": 2
+   "outlets": 3
   }
  ],
  "video": {
-  "edition": "2026-12-31",
-  "file": "videos/2026-12-31.mp4",
-  "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-  "credit": "Satellite view of Havana, 2026-12-23. Contains modified Copernicus Sentinel data 2026.",
-  "storyId": "2026-12-31-01",
+  "edition": "2027-01-01",
+  "file": "videos/2027-01-01.mp4",
+  "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+  "credit": "Satellite view of Gaza, 2026-12-25. Contains modified Copernicus Sentinel data 2026.",
+  "storyId": "2027-01-01-01",
   "tokens": [
-   "iran",
-   "warn",
-   "locked",
-   "loaded",
-   "trump",
-   "reportedly",
-   "weigh",
-   "major",
-   "strike"
+   "israeli",
+   "attack",
+   "kill",
+   "palestinian",
+   "gaza",
+   "medic",
+   "witnesse"
   ]
  },
  "videos": [
+  {
+   "edition": "2027-01-01",
+   "file": "videos/2027-01-01.mp4",
+   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+   "credit": "Satellite view of Gaza, 2026-12-25. Contains modified Copernicus Sentinel data 2026."
+  },
   {
    "edition": "2026-12-31",
    "file": "videos/2026-12-31.mp4",
@@ -525,12 +574,6 @@
    "file": "videos/2026-12-26.mp4",
    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
    "credit": "Satellite view of Kyiv, 2026-11-15. Contains modified Copernicus Sentinel data 2026."
-  },
-  {
-   "edition": "2026-12-25",
-   "file": "videos/2026-12-25.mp4",
-   "title": "Finland says it likely shot down an armed Russian cruise missile",
-   "credit": ""
   }
  ]
 }
